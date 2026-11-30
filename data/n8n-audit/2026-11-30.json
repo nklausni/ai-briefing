@@ -1,0 +1,2483 @@
+{
+  "schema_version": 2,
+  "pipeline": "n8n-visible-v2",
+  "date": "2026-11-30",
+  "run_id": "2026-11-30",
+  "policy": "news-editorial-v2",
+  "sources": [
+    {
+      "unit_id": "simonwillison-net",
+      "kind": "source",
+      "name": "Simon Willison",
+      "domain": "simonwillison.net",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/358 Links gesichtet",
+        "Alle Kandidaten stützen sich auf den vorgelegten frei zugänglichen Beitrag von Simon Willison. Die verlinkten Herstellerseiten und Plugin-Repositories liegen nicht als gelesene Originale vor; Herstellerangaben sind entsprechend gekennzeichnet.",
+        "Für Inkling 2 Mini wird das Veröffentlichungsdatum des tragenden Artikels verwendet, nicht das darin genannte Vorstellungsdatum vom 20. November.",
+        "Der Beitrag vom 26. November zur New York Times enthält eine persönliche Anekdote über fotografische Bearbeitungsregeln, aber keinen tragenden Bericht über die im Titel erwähnte Photoshop-Update-Warnung. Der zugrunde liegende Bericht liegt nicht vor; daraus wird kein Kandidat abgeleitet.",
+        "Bloße Artikelverweise in Navigation und Empfehlungslisten wurden nicht als Belege für weitere Entwicklungen verwendet."
+      ],
+      "candidates": 3,
+      "search_ok": true
+    },
+    {
+      "unit_id": "testingcatalog-com",
+      "kind": "source",
+      "name": "TestingCatalog",
+      "domain": "testingcatalog.com",
+      "warnings": [],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "the-decoder-com",
+      "kind": "source",
+      "name": "The Decoder",
+      "domain": "the-decoder.com",
+      "warnings": [
+        "Die drei vorgelegten Artikel enthalten lesbare Nachrichtentexte; die anschließende Abonnementwerbung wurde nicht als Zugriffsschranke des Artikeltexts gewertet.",
+        "Verlinkte Herstellerseiten, X-Beiträge, das Podcastvideo und der Reuters-Artikel lagen nicht als gelesene Originaltexte vor. Aussagen daraus werden ausschließlich anhand der vorgelegten Berichte und mit entsprechender Zuschreibung wiedergegeben.",
+        "Reine Linkteaser und Archivverweise wurden nicht als zusätzliche Artikelbelege verwendet. Private Safety Processing und Googles Private AI Compute werden lediglich als ältere Hintergrundentwicklungen erwähnt und nicht als neue Kandidaten aufgenommen.",
+        "Für GLM-5.4 wird das Veröffentlichungsdatum des vorgelegten Artikels verwendet; dessen relative Angabe zum Veröffentlichungstag wurde nicht in ein zusätzliches Datum umgerechnet. Eine konkrete Freigabestufe oder offene Modellgewichte sind im Text nicht belegt.",
+        "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/ — Veröffentlicht am 2026-11-28 und damit im Zeitfenster. Der vorgelegte Text enthält nur einen frei sichtbaren Einstieg zu „Humanity's First Exam“; der Hauptartikel liegt hinter der Bezahlschranke „Continue reading with THE DECODER+“. Ohne weiteren frei zugänglichen Artikelbeleg wurde kein Kandidat abgeleitet.",
+        "https://the-decoder.com/dozens-of-insiders-say-openai-and-anthropics-unreleased-models-have-outgrown-their-safety-measures/ — Veröffentlicht am 2026-11-24 und damit im Zeitfenster. Zum Bericht über Sicherheitsbedenken bei unveröffentlichten Modellen von OpenAI und Anthropic sind nur ein Einstieg und ein Verweis auf Axios sichtbar; der Hauptartikel ist kostenpflichtig. Der verlinkte Axios-Artikel wurde nicht als Originaltext vorgelegt und kann das Thema daher nicht tragen. Kein Kandidat abgeleitet.",
+        "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/ — Veröffentlicht am 2026-11-27 und damit im Zeitfenster. Der frei sichtbare Einstieg kündigt drei Studien zu JEPA-Weltmodellen an, enthält aber nicht deren konkrete Ergebnisse; der Hauptartikel liegt hinter einer Bezahlschranke. Keine frei zugänglichen Studienoriginale wurden vorgelegt. Kein Kandidat abgeleitet.",
+        "Die auf den Seiten eingeblendeten Empfehlungslisten und Artikelüberschriften wurden nicht als eigenständige Artikelbelege verwendet.",
+        "Der vorgelegte Decoder-Artikel enthält einen vollständigen Bericht; die Abonnementwerbung stellt hier keine erkennbare Zugriffsschranke für den Artikeltext dar.",
+        "Der verlinkte Originalbericht von Mark Humphries und die historischen Dokumente liegen nicht als gelesene Quellen vor. Ergebnisse und Überprüfung werden deshalb als Angaben des Historikers wiedergegeben, nicht als unabhängig verifizierter Forschungsnachweis.",
+        "Aus verlinkten früheren Meldungen und Empfehlungslisten wurden keine zusätzlichen Kandidaten abgeleitet, da deren Artikeltexte nicht vorliegen."
+      ],
+      "candidates": 6,
+      "search_ok": true
+    },
+    {
+      "unit_id": "marktechpost-com",
+      "kind": "source",
+      "name": "MarkTechPost",
+      "domain": "marktechpost.com",
+      "warnings": [
+        "Original nicht lesbar: https://www.marktechpost.com/2026/11/05/together-ai-together-compiler-continual-compilation-ai-inference",
+        "Original nicht lesbar: https://www.marktechpost.com/2026/11/05/baidu-ernie-5-5-flash-base-280b-moe",
+        "Original nicht lesbar: https://www.marktechpost.com/2026/11/08/google-elephant-goldfish-model-plugin-spec-review-coding-agents",
+        "Original nicht lesbar: https://www.marktechpost.com/2026/11/14/stanford-memorilla-memory-system-16-memory-tokens",
+        "Original nicht lesbar: https://www.marktechpost.com/2026/11/24/openai-cisco-shirudo-ebpf-linux-runtime/",
+        "Original nicht lesbar: https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/?amp=1",
+        "Der nexos.ai-Beitrag ist ausdrücklich als gesponsert gekennzeichnet. Funktions-, Sicherheits- und Compliance-Angaben sind Anbieterbehauptungen; der Text belegt keinen konkreten Launch oder Versionswechsel.",
+        "Beim nexos.ai-Beitrag widersprechen sich sichtbares Artikeldatum und Metadaten: Die Autorenzeile nennt den 26. November 2026, article:published_time den 27. November 2026. Verwendet wurde das sichtbare Artikeldatum.",
+        "Zu Tofu-1 liegt nur der vollständige MarkTechPost-Bericht vor, nicht der Inhalt der verlinkten Herstellerseite. Der dort beschriebene TV-Test ist ausdrücklich illustrativ und keine aufgezeichnete Modellausgabe; der Artikel nennt außerdem eine Januar-Verfügbarkeit ohne eindeutige Jahresangabe, aus der keine zusätzliche Freigabestufe abgeleitet wurde.",
+        "Verlinkte verwandte Artikel, Navigation, Vergleichstabellen zu bestehenden Konkurrenzprodukten und Werbeteaser wurden nicht als eigenständige neue Entwicklungen behandelt. Zu den nur angeteaserten Themen liegen keine tragenden Artikeltexte vor."
+      ],
+      "candidates": 2,
+      "search_ok": true
+    },
+    {
+      "unit_id": "venturebeat-com",
+      "kind": "source",
+      "name": "VentureBeat",
+      "domain": "venturebeat.com",
+      "warnings": [],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "anthropic-com",
+      "kind": "source",
+      "name": "Anthropic",
+      "domain": "anthropic.com",
+      "warnings": [
+        "Als tragender Artikel liegt nur die vollständige Anthropic-Modellankündigung vor. Leistungs-, Sicherheits- und Kundenangaben stammen vom Hersteller; verlinkte Forschungsarbeiten, System Card und Produktdokumentationen wurden nicht als eigenständige Originale mitgeliefert.",
+        "Die Newsroom-Einträge zur IPO-Roadshow am 10. November, Preisfestsetzung am 18. November und zum Abschluss am 20. November 2026 sind lediglich Teaser. Die vollständigen Artikel fehlen; daraus wurden keine Kandidaten abgeleitet.",
+        "Veröffentlichungsdatum der Modellankündigung ist der 9. November 2026, nicht das Datum im URL-Parameter oder der Aktualitätsstand des Newsroom-Index. Der Artikel enthält außerdem einen Änderungshinweis vom 11. November zur Beschreibung der Fermat-Formalisierung.",
+        "Forschungsdemonstrationen, Benchmarks, Fast Mode und modellspezifische Schutzmaßnahmen wurden mit den jeweiligen Modellankündigungen gebündelt. Die bereits zuvor erweiterten Verifizierungsprogramme wurden nicht als neue eigenständige Ereignisse gewertet.",
+        "Das separate Datum des als kürzlich beschriebenen Claude-Security-Updates ist nicht belegt. Der entsprechende Kandidat wird durch die ausdrücklich neue Mythos-5.2-Integration getragen, nicht durch eine angenommene Datierung der übrigen Funktionen.",
+        "Die übrigen datierten Newsroom-Teaser liegen außerhalb des vorgegebenen Zeitfensters."
+      ],
+      "candidates": 5,
+      "search_ok": true
+    },
+    {
+      "unit_id": "openai-com",
+      "kind": "source",
+      "name": "OpenAI",
+      "domain": "openai.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/831 Links gesichtet",
+        "Für das Zeitfenster 2026-11-02 bis 2026-11-30 liegen keine tragenden Artikeltexte oder datierten Changelog-Einträge vor.",
+        "https://openai.com/news/ enthält lediglich verlinkte Artikelteaser, keine Artikeltexte. Die neun angezeigten Beiträge vom 18. bis 24. November 2026 betreffen Protein-Design mit GPT-6, Planetensuche mit Astra, Shirudo, „Perplexity and Intelligence“, MedChemBench, Performance Factory, „The Silent Consensus“, Forschungsbeschleunigung und die Codex-Sandbox. Die verlinkten Originalartikel wurden nicht als Belege vorgelegt; deshalb wurden daraus keine Kandidaten abgeleitet.",
+        "Der vorgelegte Inhalt von https://developers.openai.com/api/docs/changelog ist abgeschnitten und enthält nur Navigation, keine eigentlichen Changelog-Einträge mit Veröffentlichungsdatum. Produktnamen und Dokumentationslinks in der Navigation belegen keine Entwicklung im angegebenen Zeitfenster.",
+        "Originaltext nur teilweise im AI-Kontext: https://developers.openai.com/api/docs/changelog"
+      ],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "openrouter-ai",
+      "kind": "source",
+      "name": "OpenRouter Blog",
+      "domain": "openrouter.ai",
+      "warnings": [
+        "Die Kennzahlen und ihre Interpretation stammen vom Plattformanbieter OpenRouter; eine unabhängige Überprüfung ist durch die vorgelegten Belege nicht möglich.",
+        "Die verlinkten verwandten Beiträge liegen außerhalb des Zeitfensters und wurden nicht als Originaltexte vorgelegt."
+      ],
+      "candidates": 1,
+      "search_ok": true
+    },
+    {
+      "unit_id": "blog-google",
+      "kind": "source",
+      "name": "Google AI Blog",
+      "domain": "blog.google",
+      "warnings": [],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "microsoft-ai",
+      "kind": "source",
+      "name": "Microsoft AI",
+      "domain": "microsoft.ai",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/144 Links gesichtet",
+        "Alle drei vorgelegten Originale sind als gekürzt markiert. Die Extraktion beruht auf den enthaltenen lesbaren Artikelpassagen; möglicherweise nachfolgende Details und Fußnoten fehlen.",
+        "Als Veröffentlichungsdatum wurde jeweils das sichtbare Artikeldatum „Nov 17, 2026“ verwendet, nicht der Änderungszeitstempel vom 18. November.",
+        "Sämtliche Leistungs-, Kosten- und Nutzungszahlen stammen von Microsoft und sind durch die vorgelegten Belege nicht unabhängig bestätigt.",
+        "Die enthaltenen Login-Elemente gehören zur Seitennavigation; die tragenden Artikelpassagen sind im gelieferten Material lesbar. Eine Artikel-Zugriffsschranke ist daraus nicht erkennbar.",
+        "Für MAI Cyber 2 Flash, MAI Realtime 1, Dragon Copilot Transcribe, Decision 1.1 und Maia 200 trägt die Ignite-Sammelquelle die Kandidaten. Die dort verlinkten Detailseiten wurden nicht als gelesene Originale behandelt.",
+        "Nur bei den Bildmodellen ist im lesbaren Artikeltext die öffentliche Preview ausdrücklich belegt. Für die übrigen Modellankündigungen wird keine konkrete Preview-, Beta- oder GA-Stufe aus Linknamen oder URLs abgeleitet.",
+        "Der Maia-200-Kandidat betrifft die am 17. November berichtete Produktionsnutzung. Die verlinkte ältere Ankündigung wurde nicht als zusätzliche Entwicklung im Zeitfenster ausgewertet.",
+        "Die Varianten der jeweiligen Code- und Bildmodellankündigung wurden gebündelt; Canvas wurde als eigenständiges Produkt separat erfasst. Eine zusätzliche Sammelmeldung zu denselben Modellveröffentlichungen wurde zur Vermeidung von Doppelungen nicht angelegt.",
+        "Der vorgelegte Originaltext ist abgeschnitten; die Auswertung beschränkt sich auf den lesbaren Artikelteil.",
+        "Als Veröffentlichungsdatum wurde die sichtbare Artikelangabe 2026-11-23 verwendet, nicht der Änderungszeitstempel vom 2026-11-24.",
+        "Der Beleg beschreibt interne Infrastruktur und laufendes Posttraining, keine öffentliche Modell- oder Framework-Freigabe. Die frühere Vorstellung von MAI Base 2 und die lediglich verlinkten Modelle wurden nicht als zusätzliche aktuelle Entwicklungen gewertet.",
+        "Originaltext nur teilweise im AI-Kontext: https://microsoft.ai/news/microsoft-ignite-2026/",
+        "Originaltext nur teilweise im AI-Kontext: https://microsoft.ai/news/introducing-mai-image-2-7/",
+        "Originaltext nur teilweise im AI-Kontext: https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
+        "Originaltext nur teilweise im AI-Kontext: https://microsoft.ai/news/rl-infrastructure-at-microsoft-ai/"
+      ],
+      "candidates": 9,
+      "search_ok": true
+    },
+    {
+      "unit_id": "arxiv-org",
+      "kind": "source",
+      "name": "arXiv",
+      "domain": "arxiv.org",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/462 Links gesichtet",
+        "Das vorgelegte Original „Measuring AI Agents as Teammates with Collaborative Intelligence“ (https://arxiv.org/html/2611.02633v1) weist das Datum „arXiv:2611.02633v1 [cs.AI] 02 Nov 2026“ aus. Es liegt damit außerhalb des Zeitfensters vom 2026-11-03 bis 2026-11-30 und wird nicht als Kandidat aufgenommen.",
+        "Der gelieferte Paper-Text ist gekürzt. Ein im Zeitfenster liegendes Aktualisierungsdatum ist im vorgelegten Beleg nicht ausgewiesen.",
+        "Originaltext nur teilweise im AI-Kontext: https://arxiv.org/html/2611.02633v1"
+      ],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "llm-stats-com",
+      "kind": "source",
+      "name": "LLM Stats",
+      "domain": "llm-stats.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/84 Links gesichtet"
+      ],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "ollama-com",
+      "kind": "source",
+      "name": "Ollama",
+      "domain": "ollama.com",
+      "warnings": [],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "huggingface-co",
+      "kind": "source",
+      "name": "Hugging Face",
+      "domain": "huggingface.co",
+      "warnings": [],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "techcrunch-com",
+      "kind": "source",
+      "name": "TechCrunch",
+      "domain": "techcrunch.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/100 Links gesichtet",
+        "Alle drei tragenden Artikel liegen vollständig vor und innerhalb des Zeitfensters; erkennbare Login- oder Bezahlschranken bestehen in den gelieferten Texten nicht.",
+        "Für Genie nennt der Artikel keine eindeutige Preview-, Beta- oder GA-Freigabestufe.",
+        "Code Review wird im Claude-Ship-Artikel als bereits allgemein verfügbar beschrieben; daraus wird kein neuer eigenständiger GA-Schritt abgeleitet. Die neuen Beta-Komponenten bleiben als Teil derselben Produktankündigung gebündelt.",
+        "Unity Gateway wird als bestehende Möglichkeit zur Kostenkontrolle erwähnt, nicht als eigenständige neue Ankündigung.",
+        "Verlinkte Herstellerseiten und der ShellBench-Forschungsbeitrag wurden nicht als Volltexte vorgelegt; die Kandidaten beruhen ausschließlich auf den gelieferten TechCrunch-Artikeln.",
+        "Reine Link- und Teaserhinweise, darunter die Muse-Integration in Instagram-Direktnachrichten sowie Meldungen in den Empfehlungslisten, liefern keine ausreichenden Artikelbelege. Die jeweiligen Volltexte fehlen; daraus wurden keine zusätzlichen Kandidaten abgeleitet.",
+        "Alle Kandidaten beruhen ausschließlich auf den drei vorgelegten TechCrunch-Artikeltexten und deren ausgewiesenen Veröffentlichungsdaten.",
+        "Verlinkte Originalmitteilungen und Produktseiten liegen nicht als gelesene Belege vor. Aussagen des NCSC sowie Produkt- und Datenschutzversprechen werden entsprechend zugeschrieben.",
+        "Die Angaben zu Maple Work und zum geplanten Cloud-Agenten stammen aus dem Artikel vom 24. November; ein gesondertes Startdatum für Maple Work und ein Veröffentlichungstermin des Cloud-Agenten sind nicht ausgewiesen.",
+        "Themen aus Navigations-, Footer- und Empfehlungslinks wurden nicht als Kandidaten übernommen, da nur Titel beziehungsweise Teaser und keine tragenden Artikeltexte vorliegen.",
+        "Die frühere Ankündigung der ChatGPT-Zusammenführung vom 2. November liegt außerhalb des Zeitfensters; erfasst wurde der im vorgelegten Artikel berichtete begrenzte Rollout, nicht eine allgemeine Verfügbarkeit.",
+        "Tidals Löschaktion ist im Zeitfenster angekündigt, soll aber erst im Dezember beginnen. Der Artikel nennt sowohl 27 Millionen vollständig KI-generierte Titel im Bestand als auch mehr als 29 Millionen geplante Löschungen bis Jahresende, ohne diese unterschiedlichen Mengen näher zu erklären.",
+        "Verlinkte Hintergrundartikel und reine Teaser, insbesondere unter „Most Popular“ und im Seitenfuß, liegen nicht als gelesene Artikeltexte vor und tragen keine zusätzlichen Kandidaten."
+      ],
+      "candidates": 10,
+      "search_ok": true
+    },
+    {
+      "unit_id": "theverge-com",
+      "kind": "source",
+      "name": "The Verge",
+      "domain": "theverge.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/217 Links gesichtet"
+      ],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "heise-de",
+      "kind": "source",
+      "name": "heise online",
+      "domain": "heise.de",
+      "warnings": [
+        "Alle drei vorgelegten Seiten enthalten vollständige Artikeltexte bis zum redaktionellen Abschluss. Zusätzlich enthalten sie gleichlautende Hinweise auf ungültige Geschenklinks und ein erforderliches heise+-Paket; diese erscheinen hier nicht als den gelieferten Artikeltext tatsächlich begrenzende Zugriffsschranke.",
+        "Verlinkte Herstellerseiten, System Cards, Forschungsberichte und Behördenwarnungen wurden nicht als eigenständig gelesene Belege behandelt. Leistungs- und Forschungsergebnisse sind daher als Herstellerangaben beziehungsweise über heise berichtete Aussagen gekennzeichnet.",
+        "Frühere Modellveröffentlichungen und historische Angriffsbeispiele wurden nicht als zusätzliche Kandidaten aufgenommen, da dafür keine eigenständigen vorgelegten Artikel mit belastbarem Veröffentlichungsdatum vorliegen.",
+        "https://www.heise.de/en/news/OS-integrated-AI-agents-raise-surveillance-fears-among-privacy-advocates-11541388.html: Erkennbares Veröffentlichungsdatum 2026-11-27. Trotz enthaltenem Artikeltext weist die Vorlage ausdrücklich auf einen ungültigen Geschenklink und ein zum Lesen benötigtes heise+-Paket hin. Wegen dieser Zugriffsschranke nicht als tragenden Artikelbeleg verwendet.",
+        "https://www.heise.de/en/news/OpenAI-corrects-billing-error-GPT-6-2-limits-arrive-sooner-11539518.html: Erkennbares Veröffentlichungsdatum 2026-11-26. Trotz enthaltenem Artikeltext weist die Vorlage ausdrücklich auf einen ungültigen Geschenklink und ein zum Lesen benötigtes heise+-Paket hin. Wegen dieser Zugriffsschranke nicht als tragenden Artikelbeleg verwendet.",
+        "https://www.heise.de/en/news/Google-launches-new-search-page-with-AI-sidebar-no-Search-button-11536607.html: Erkennbares Veröffentlichungsdatum 2026-11-24. Trotz enthaltenem Artikeltext weist die Vorlage ausdrücklich auf einen ungültigen Geschenklink und ein zum Lesen benötigtes heise+-Paket hin. Wegen dieser Zugriffsschranke nicht als tragenden Artikelbeleg verwendet.",
+        "Es wurden keine frei zugänglichen unabhängigen Originale als alternative Belege vorgelegt. Die in den Artikeln verlinkten Quellen liegen nicht als gelesene Originale vor und wurden nicht zur Kandidatenbildung herangezogen.",
+        "Die einzige vorgelegte Quelle, https://www.heise.de/en/news/China-s-AI-labs-under-pressure-as-U-S-measures-slow-model-development-11539684.html, trägt das Veröffentlichungsdatum 2026-11-26 und liegt damit im Zeitfenster. Sie enthält jedoch ausdrücklich einen Hinweis auf einen ungültigen Geschenklink sowie eine heise+-Bezahl- und Anmeldeschranke. Trotz des mitgelieferten Artikeltexts wird sie gemäß Vorgabe nicht als tragender Beleg verwendet.",
+        "Die im Artikel verlinkten Berichte von Reuters und The Information sowie weitere verlinkte Artikel liegen nicht als gelesene Originale vor. Ein frei zugänglicher unabhängiger Beleg für die berichteten Modellverzögerungen und US-Beschränkungen ist damit nicht vorgelegt."
+      ],
+      "candidates": 3,
+      "search_ok": true
+    },
+    {
+      "unit_id": "arstechnica-com",
+      "kind": "source",
+      "name": "Ars Technica",
+      "domain": "arstechnica.com",
+      "warnings": [
+        "Alle Kandidaten beruhen auf den drei vorgelegten, vollständig enthaltenen Ars-Technica-Artikeln. Verlinkte Herstellerseiten, Datensätze und Benchmark-Seiten wurden nicht zusätzlich gelesen.",
+        "Beim Microsoft-Artikel wurde das sichtbare Veröffentlichungsdatum 2026-11-17 verwendet. Die Metadaten nennen denselben Veröffentlichungszeitpunkt als 2026-11-18T00:27:29+00:00; das spätere Änderungsdatum wurde nicht als Veröffentlichungsdatum verwendet.",
+        "Die im Hydrogen-Artikel erwähnte Preiserhöhung für Gemini Carbon und Argon soll erst im Folgemonat gelten und wurde nicht als im Zeitfenster vollzogene Änderung aufgenommen.",
+        "Frühere Modellstarts, die frühere Copilot-Neugestaltung, der bereits bestehende Workspaces-Frühzugang, der zurückliegende Microsoft-Ausfall und der zuvor vorgestellte Infrastrukturplan wurden nicht als neue eigenständige Entwicklungen ausgegeben.",
+        "Keine tragende Zugriffslücke in den gelieferten Artikeltexten erkennbar; Anmeldedialoge und Abonnementhinweise betreffen hier nicht den vollständig vorliegenden Artikelinhalt.",
+        "Alle drei vorgelegten Artikel enthalten vollständige tragende Texte; eine Artikel-Zugriffsschranke ist daraus nicht erkennbar.",
+        "Verlinkte Forschungsberichte und Herstellerseiten wurden nicht zusätzlich gelesen. Aussagen von Amazon, Palo Alto Networks, HD Moore und DeepMind sind entsprechend den vorgelegten Artikeln zugeschrieben.",
+        "Für den OpenRouter-Kandidaten wird das ursprüngliche Veröffentlichungsdatum des Artikels verwendet; die betreffende Entwicklung steht im ausdrücklich auf den 21. November datierten Nachtrag. Die Kundenmitteilung liegt nicht selbst vor.",
+        "Der Signal-Beitrag ist eine bei Ars Technica vorgelegte Übernahme eines WIRED-Artikels. Verwendet werden ausschließlich der gelieferte Text und dessen ausgewiesenes Veröffentlichungsdatum.",
+        "Grundlage sind ausschließlich die beiden vorgelegten vollständigen Ars-Technica-Artikel; verlinkte Forschungsbeiträge und Herstellerseiten wurden nicht separat geprüft.",
+        "Die Angaben zu Grok Builds Voreinstellungen sind im Artikel strittig: Clarocs Tests widersprechen der Unternehmensdarstellung.",
+        "Die Gemini-Änderung befindet sich laut Artikel im laufenden Rollout; eine bereits abgeschlossene Verfügbarkeit für alle Nutzer ist nicht belegt."
+      ],
+      "candidates": 17,
+      "search_ok": true
+    },
+    {
+      "unit_id": "computerworld-com",
+      "kind": "source",
+      "name": "Computerworld",
+      "domain": "computerworld.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/84 Links gesichtet",
+        "Grundlage sind ausschließlich die drei vorgelegten Computerworld-Volltexte. Verlinkte Herstellerseiten, Behördenmitteilungen, Klageschrift und Repositorien lagen nicht als gelesene Originale vor.",
+        "Der Claude-Beitrag bezeichnet die Freigabe als laufenden Beta-Rollout; eine allgemeine Verfügbarkeit oder genaue Zugangsvoraussetzungen sind nicht belegt.",
+        "Der ShellBench-Artikel nennt widersprüchliche Ausbauziele von 24 beziehungsweise 26 Modellen. Als bestehender Umfang wurden deshalb nur die ausdrücklich genannten 13 Modelle übernommen; der angekündigte Ausbau wurde nicht als bereits erfolgte Freigabe behandelt.",
+        "Die im Claude-Beitrag erwähnte Änderung an Apples Mac-Berechtigungseinstellungen ist nur mit „earlier this month“ datiert. Ihre Zugehörigkeit zum Zeitfenster ab dem 3. November lässt sich damit nicht sicher feststellen; kein eigener Kandidat.",
+        "Die älteren Sicherheitsvorfälle im OpenAI-Artikel dienen als Hintergrund der aktuellen Klage und wurden nicht als neue November-Ereignisse ausgegeben. Die Vorwürfe sind keine gerichtlich festgestellten Tatsachen.",
+        "Aus den verlinkten Artikel-, Podcast- und Video-Teasern wurden mangels tragender Volltexte keine zusätzlichen Kandidaten abgeleitet.",
+        "Tragende Belege sind ausschließlich die beiden vollständig vorgelegten Computerworld-Artikel vom 11. November 2026. Verlinkte Herstellerbeiträge und andere Artikel wurden nicht gelesen.",
+        "Die Computerworld-Startseite und die Empfehlungslisten enthalten lediglich Teaser weiterer Artikel. Dafür fehlen die vollständigen Artikelbelege; daraus wurden keine zusätzlichen Kandidaten abgeleitet.",
+        "Claude Meetings, Adobes Desktop-MCP-Integration und die dauerhaft aktiven Firefly-Agenten sind angekündigt, nicht bereits als Beta oder allgemein verfügbar belegt. Ihre angekündigten späteren Freigaben wurden nicht als erfolgte Ereignisse behandelt.",
+        "Für Firefly Design nennt der Artikel lediglich einen Beta-Status, ohne den Zugang näher zu bestimmen; deshalb als Preview eingeordnet. Firefly Builder ist ausdrücklich eine private Beta.",
+        "Die im September angekündigten Claude Docs und Slides sowie frühere Konnektor-Integrationen werden nur als Hintergrund erwähnt und nicht als neue Entwicklungen im Zeitfenster erfasst."
+      ],
+      "candidates": 12,
+      "search_ok": true
+    },
+    {
+      "unit_id": "cnbc-com",
+      "kind": "source",
+      "name": "CNBC",
+      "domain": "cnbc.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/254 Links gesichtet",
+        "Original nicht lesbar: https://cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html?taid=6b09b2f3fa5bee0001a132c3",
+        "Original nicht lesbar: https://cnbc.com/2026/11/20/cursor-chinese-ai-models-geopolitical-risk.html?taid=6b0054c3f6426c0001cc9a31",
+        "Original nicht lesbar: https://cnbc.com/2026/11/23/amazon-decarts-ai-acquisition.html",
+        "Original nicht lesbar: https://cnbc.com/amp/2026/11/30/us-chip-curbs-china-ai-models.html",
+        "Original nicht lesbar: https://cnbc.com/2026/11/17/congress-ai-china-jensen-huang-chips.html",
+        "Der vorgelegte CNBC-Auszug unter https://cnbc.com/2026/11/24/signal-airlines-banks-ai-limit.html trägt das Veröffentlichungsdatum 24. November 2026 und liegt damit im Zeitfenster. Er enthält jedoch nur eine Überschrift, Metadaten und einen teaserartigen Hinweis auf Einschränkungen für KI-Agenten bei Signal und weiteren Unternehmen. Der tragende Artikeltext mit konkreten Maßnahmen fehlt; eine Login- oder Bezahlschranke ist aus dem Auszug nicht feststellbar. Deshalb wurden daraus keine Kandidaten abgeleitet."
+      ],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "github-blog",
+      "kind": "source",
+      "name": "GitHub Blog",
+      "domain": "github.blog",
+      "warnings": [
+        "Die Copilot-Fusion-Quelle wurde ausgeschlossen: Der Artikel weist ausdrücklich „October 28, 2026“ als Veröffentlichungsdatum aus und liegt damit außerhalb des Zeitfensters 2026-11-03 bis 2026-11-30, obwohl die gelieferte URL den 26. November enthält.",
+        "Bei Gemini 4 Neon wurde das sichtbare Artikeldatum 2026-11-18 statt des URL-Datums 2026-11-20 verwendet; bei Gemini 4 Carbon das sichtbare Artikeldatum 2026-11-10 statt des URL-Datums 2026-11-09. Die Quellen-URLs wurden unverändert übernommen.",
+        "Die unter „Related Posts“ aufgeführten Meldungen liegen nur als verlinkte Teaser ohne Artikeltext vor. Daraus wurden keine weiteren Kandidaten abgeleitet; die vollständigen Originalbelege fehlen.",
+        "Die Copilot-Changelog-Übersicht und die Bereiche „Related Posts“ enthalten zu weiteren Entwicklungen nur verlinkte Überschriften beziehungsweise Teaser. Die zugehörigen Artikelvolltexte liegen nicht vor; daraus wurden keine weiteren Kandidaten abgeleitet.",
+        "Die verlinkte Microsoft-Ankündigung zu MAI Code 2 und MAI Code 2 Flash liegt nicht als Originaltext vor. Weiterführende Angaben zu Vision-Unterstützung, Leistungsverbesserungen und Effizienz wurden deshalb nicht übernommen.",
+        "Beide Kandidaten liegen im Zeitfenster vom 2026-11-03 bis 2026-11-30. Als Veröffentlichungsdatum wurde jeweils das sichtbare Artikeldatum verwendet.",
+        "Beim MDASH-Artikel wurden das sichtbare Veröffentlichungsdatum und article:published_time vom 17. November 2026 verwendet, nicht das abweichende Datum im gelieferten URL-Pfad.",
+        "Der MDASH-Artikel ist im gelieferten Text am Ende des Seitenfußes abgeschnitten; der redaktionelle Haupttext liegt vor.",
+        "Die verlinkte Microsoft-Ankündigung zu MAI Cyber 2 liegt nicht als Originaltext vor. Der entsprechende Kandidat stützt sich ausschließlich auf die ausdrückliche Meldung im GitHub-Haupttext; technische Details oder eine Freigabestufe lassen sich daraus nicht ableiten.",
+        "Verwandte Beiträge, Navigationslinks und Artikelteaser wurden nicht als eigenständige Artikelbelege verwendet. Die verlinkten Volltexte liegen nicht vor.",
+        "Die vorgelegten Belege enthalten keine erkennbare Login- oder Bezahlschranke. Ergebnisse und Leistungsangaben stammen von GitHub beziehungsweise den beteiligten Herstellern und sind nicht unabhängig bestätigt.",
+        "Originaltext nur teilweise im AI-Kontext: https://github.blog/2026/11/18/maintainers-dont-need-more-ai-bug-reports-they-need-fixes"
+      ],
+      "candidates": 8,
+      "search_ok": true
+    },
+    {
+      "unit_id": "thenewstack-io",
+      "kind": "source",
+      "name": "The New Stack",
+      "domain": "thenewstack.io",
+      "warnings": [],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "embracethered-com",
+      "kind": "source",
+      "name": "Embrace The Red",
+      "domain": "embracethered.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/244 Links gesichtet"
+      ],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "importai-substack-com",
+      "kind": "source",
+      "name": "Import AI",
+      "domain": "importai.substack.com",
+      "warnings": [],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "interconnects-ai",
+      "kind": "source",
+      "name": "Interconnects",
+      "domain": "interconnects.ai",
+      "warnings": [],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "latent-space",
+      "kind": "source",
+      "name": "Latent Space",
+      "domain": "latent.space",
+      "warnings": [
+        "Es wurden ausschließlich die vorgelegten Texte ausgewertet. Verlinkte Herstellerseiten, Papers, Repositories und Social-Media-Beiträge wurden nicht separat gelesen; als Artikelbelege dienen deshalb die tatsächlich gelieferten Latent-Space-URLs.",
+        "Beim Astra/Sol-Artikel widersprechen sich die Datumsstellen: Der Untertitel nennt „November 17, 2026“, die Veröffentlichungszeile „Nov 18·7 min read“. Für published_at wurde die Veröffentlichungszeile vom 18. November verwendet.",
+        "Der Neon-Artikel ist abgeschnitten. Entwicklungen in nicht gelieferten Teilen können nicht extrahiert werden.",
+        "Die Anmelde- und Abonnementelemente im Astra/Sol-Text verdecken den gelieferten Hauptartikel nicht erkennbar. Reine Newsletter-, Podcast- und Weiterlese-Teaser wurden nicht als Artikelbelege verwendet.",
+        "Die NVIDIAAI-Profilseite enthält keine erkennbaren Veröffentlichungsdaten der einzelnen Beiträge. Daraus wurden keine Kandidaten abgeleitet, insbesondere nicht zu PearlQuant, dem VeRL-vLLM-Container, CodeRabbit-Routing oder Vera-DevKits; ihre Einordnung in das Zeitfenster ist mit den gelieferten Belegen nicht möglich.",
+        "SenseNova-Loop-9B wurde wegen der bereits im Artikel vom 18. November beschriebenen Veröffentlichung nur einmal erfasst. Die Wiederholung am 24. November ist keine zusätzliche Freigabestufe.",
+        "Die Sichtungen von Claude Opus 5.6, behauptete VP-≠-VNP-Beweise sowie Gerüchte über kryptografische Durchbrüche wurden nicht als bestätigte Modellfreigaben oder Forschungsergebnisse übernommen. Der Text enthält dafür nur unbestätigte beziehungsweise mittelbare Angaben, keine geprüften Beweise.",
+        "Die Axios-Berichterstattung über angeblich zu mächtige interne Modelle liegt nur als Zusammenfassung aus zweiter Hand vor; der verlinkte Axios-Artikel selbst wurde nicht geliefert. Daraus wurde kein eigenständiger Kandidat abgeleitet.",
+        "Zur Cline-Android-App liegt lediglich die Beschreibung eines Screenshots ohne belastbare Angaben zu Veröffentlichung, Herkunft oder Verfügbarkeit vor. Daraus wurde keine Produktfreigabe abgeleitet.",
+        "Historische Übersichten zur KV-Cache-Effizienz und zum US-chinesischen Architekturtransfer sowie bloße Meinungsäußerungen wurden nicht als neue eigenständige Entwicklungen behandelt.",
+        "Einzige vorgelegte gelesene URL ist die frei zugängliche ALGOIT-Profilseite. Die Kandidaten beruhen auf ihren ausführlicheren Einzelbeiträgen, nicht auf eigenständig gelesenen Herstellerseiten. Deshalb wird durchgehend diese URL angegeben; verlinkte Dokumentationen, Repositorys und Blogartikel wurden nicht als gelesen ausgegeben.",
+        "Die Veröffentlichungsdaten stammen aus den sichtbaren Zeitangaben der jeweiligen Einzelbeiträge. Sie belegen den Berichtszeitpunkt, nicht zwingend das Veröffentlichungsdatum der darin erwähnten Herstellerquelle oder den ursprünglichen Produktstart.",
+        "Die knappen DAILY-AI-BRIEF-Aufzählungen wurden als reine Teaser nicht zu zusätzlichen Kandidaten ausgebaut. Für ausschließlich dort genannte Entwicklungen fehlen vorgelegte tragende Artikeltexte, insbesondere zu den zahlreichen Meldungen vom 26. und 27. November.",
+        "Die kurzen Hinweise auf geplante Antigravity Bundles, die noch verborgene Agentenerstellung in der Antigravity-Oberfläche und kommende Spaced-Repetition-Karteikarten in Gemini Notebook wurden als Teaser ohne hinreichenden tragenden Originalbeleg nicht aufgenommen.",
+        "Bei den Leitfäden und Demonstrationen wird keine neue Produktfreigabe unterstellt. Für die verlinkten Originale liegen weder deren Artikeltexte noch gesondert erkennbare Veröffentlichungsdaten vor.",
+        "Herstellerseitige Leistungs-, Kosten- und Qualitätsangaben sind nicht unabhängig überprüft. Wiederholungen derselben Meldungen in Tagesübersichten wurden nicht als eigene Entwicklungen gezählt.",
+        "Im gelieferten Text ist keine Login- oder Bezahlschranke erkennbar. Die wesentliche Zugriffslücke betrifft die nicht mitgelieferten Inhalte der verlinkten Originalquellen.",
+        "Originaltext nur teilweise im AI-Kontext: https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/"
+      ],
+      "candidates": 98,
+      "search_ok": true
+    },
+    {
+      "unit_id": "chinatalk-media",
+      "kind": "source",
+      "name": "ChinaTalk",
+      "domain": "chinatalk.media",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/98 Links gesichtet",
+        "Beide vorgelegten ChinaTalk-Beiträge enthalten ausführliche, zugängliche Transkripte; eine tragende Login- oder Bezahlschranke ist darin nicht erkennbar.",
+        "Verwendet wurden die sichtbaren Veröffentlichungsdaten der Artikel, nicht die Metadaten zur letzten Änderung. Die Datumsfelder bezeichnen die Artikelveröffentlichung, nicht zwingend den Ereignistag.",
+        "Amtliche Regeltexte, der Entity-List-Eintrag, die Kongressunterlagen und eine Nvidia-Mitteilung wurden nicht als eigene Originale vorgelegt. Entsprechende Angaben sind deshalb als Berichte beziehungsweise Einschätzungen aus den ChinaTalk-Transkripten formuliert.",
+        "Die mögliche Nichtanwendung der Foreign Direct Product Rule wird im Gespräch zunächst ausdrücklich unter Bestätigungsvorbehalt gestellt und ist durch die vorgelegten Belege nicht abschließend geklärt.",
+        "Spekulationen über Begnadigungen, Vergleiche, politische Motive und künftige Gesetzgebung wurden nicht als eigenständige Entwicklungen behandelt.",
+        "Die erwähnte Geldbuße gegen Applied Materials und weitere frühere Vorgänge besitzen im vorgelegten Text kein hinreichend bestimmtes Ereignisdatum innerhalb des Zeitfensters; daraus wurden keine zusätzlichen Kandidaten abgeleitet. Leserkommentare wurden nicht als tragende Artikelbelege verwendet."
+      ],
+      "candidates": 4,
+      "search_ok": true
+    },
+    {
+      "unit_id": "artificialanalysis-ai",
+      "kind": "source",
+      "name": "Artificial Analysis",
+      "domain": "artificialanalysis.ai",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/102 Links gesichtet",
+        "Alle Kandidaten beruhen auf den vorgelegten, frei lesbaren Artikeltexten von Artificial Analysis und liegen im Zeitfenster vom 3. bis 30. November 2026. Benchmark-Ergebnisse sind Messungen dieser Quelle, keine allgemeingültigen Leistungszusagen.",
+        "GPT-6.2 Astra und GPT-6.2 Sol wurden als unterschiedliche Produkte getrennt erfasst; die jeweiligen Preis-, Leistungs- und Benchmarkdetails sind pro Modell gebündelt. Einen ausdrücklich als GA bezeichneten Freigabestatus nennt der vorgelegte Artikel für diese beiden Modelle nicht.",
+        "Zu AA-Robotics-Sim v0.1 liegt ausschließlich ein verlinkter Teaser vom 25. November 2026 vor, nicht der vollständige Artikel. Wegen dieser Beleglücke wurde daraus kein eigener Kandidat abgeleitet.",
+        "Die drei vorgelegten Artikel enthalten frei zugängliche Volltexte; die Login-Verweise in der Navigation stellen keine erkennbare Zugriffsschranke für diese Texte dar.",
+        "AA-Robotics-Sim v0.1, Inkling 2 Mini und Gemini 4 Neon erscheinen ausschließlich als verlinkte Teaser im Abschnitt „Read the latest“. Die zugehörigen Artikeltexte wurden nicht vorgelegt; deshalb wurden daraus keine Kandidaten abgeleitet.",
+        "Benchmark-Ergebnisse und Kostenvergleiche sind Messungen von Artificial Analysis und keine hier unabhängig nachgeprüften Leistungszusagen.",
+        "Die Messungen für den Endpoint Accuracy Index stammen aus dem Zeitraum 8. Oktober bis 4. November 2026. Maßgeblich für die Aufnahme ist die Veröffentlichung des Updates am 9. November 2026; die Ergebnisse sind zeitpunktbezogene Momentaufnahmen.",
+        "Die beiden vorgelegten Hauptartikel sind vollständig und ohne erkennbare Zugriffsschranke lesbar; ihre sichtbaren Veröffentlichungsdaten liegen im angegebenen Zeitfenster.",
+        "Die unter „Read the latest“ eingeblendeten Hinweise zu AA-Robotics-Sim v0.1, Inkling 2 Mini und Gemini 4 Neon sind lediglich Teaser. Da die verlinkten Originalartikel nicht vorliegen, wurden daraus keine Kandidaten abgeleitet.",
+        "Benchmarkwerte, Kosten und Leistungsvergleiche stammen aus den Auswertungen von Artificial Analysis und wurden nicht unabhängig überprüft. Die Erwähnung einzelner Modelle in diesen Auswertungen belegt keine eigenständige Modellveröffentlichung im Zeitfenster."
+      ],
+      "candidates": 9,
+      "search_ok": true
+    },
+    {
+      "unit_id": "ai-meta-com",
+      "kind": "source",
+      "name": "Meta AI",
+      "domain": "ai.meta.com",
+      "warnings": [],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "mistral-ai",
+      "kind": "source",
+      "name": "Mistral",
+      "domain": "mistral.ai",
+      "warnings": [],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "x-ai",
+      "kind": "source",
+      "name": "xAI",
+      "domain": "x.ai",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/260 Links gesichtet",
+        "Die News-Übersicht https://x.ai/news/ enthält im Zeitfenster nur Teaser zu „Introducing Grok Bot 1.0“ vom 11. November 2026 und „Building an accounting team with Grok Bot“ vom 16. November 2026. Die verlinkten Artikeltexte wurden nicht vorgelegt; wegen dieser Beleglücke wurden daraus keine Kandidaten abgeleitet.",
+        "Die beiden vorgelegten Fassungen der API-Release-Notes enthalten dieselben Entwicklungen und wurden dedupliziert. Für den Kandidaten wurde das Datum des Changelog-Eintrags verwendet, nicht der allgemeine Aktualisierungshinweis vom 24. November 2026.",
+        "Die Umstellung von grok-imagine-image-quality und grok-imagine-image-pro ist auf den 2. November 2026 datiert und liegt damit außerhalb des Zeitfensters vom 3. bis 30. November 2026. Auch alle weiteren datierten Changelog-Einträge liegen außerhalb des Zeitfensters."
+      ],
+      "candidates": 1,
+      "search_ok": true
+    },
+    {
+      "unit_id": "openclaw-ai",
+      "kind": "source",
+      "name": "OpenClaw Blog",
+      "domain": "openclaw.ai",
+      "warnings": [],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "shopify-engineering",
+      "kind": "source",
+      "name": "Shopify Engineering",
+      "domain": "shopify.engineering",
+      "warnings": [],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "technologyreview-com",
+      "kind": "source",
+      "name": "MIT Technology Review",
+      "domain": "technologyreview.com",
+      "warnings": [
+        "Ausgewertet wurden ausschließlich die drei vorgelegten Artikeltexte. Sie enthalten vollständige Artikelkörper; eine Login- oder Bezahlschranke ist darin nicht erkennbar.",
+        "Alle Datumsangaben beziehen sich auf die sichtbaren Veröffentlichungsdaten der Artikel innerhalb des Zeitfensters 2026-11-03 bis 2026-11-30.",
+        "Die beiden Forschungsansätze sind getrennte Vorschläge innerhalb eines Überblicksartikels. Die verlinkten arXiv-Paper-Seiten und deren Veröffentlichungs- oder Aktualisierungsdaten liegen nicht vor; die Kandidaten behaupten deshalb keine erstmalige Paper-Veröffentlichung im Zeitfenster.",
+        "Der erwähnte METR-Bericht liegt nicht als Original vor. Die im Wiener-Artikel wiedergegebene Interpretation als rekursive Selbstverbesserung bei Anthropic wird nicht als bestätigter Forschungsbefund oder eigener Kandidat übernommen.",
+        "Fleet Intelligence und die Einführung des Chip Security Act werden im Nvidia-Artikel als ältere Vorgeschichte beschrieben, nicht als neue Produktfreigabe beziehungsweise erstmalige Gesetzesvorlage im Zeitfenster.",
+        "Die im Nvidia-Artikel erwähnten Personalereignisse und Ermittlungen dienen dort als Kontext und werden nicht zu eigenständigen Kandidaten ausgebaut; zugrunde liegende Berichte und belastbare Ereignisdatierungen liegen nicht vor.",
+        "Verlinkte Empfehlungen, darunter der Teaser über Haushaltsroboter von Tau Robotics, wurden mangels vorgelegten Artikelkörpers nicht als tragende Belege verwendet.",
+        "Alle drei vorgelegten Artikel enthalten tragfähigen Volltext und erkennbare Veröffentlichungsdaten innerhalb des Zeitfensters. In den gelieferten Texten ist keine den Artikelzugang blockierende Login- oder Bezahlschranke erkennbar.",
+        "Die Kandidaten verwenden die Veröffentlichungsdaten der gelesenen Artikel. Darin genannte frühere Entwicklungen sind nicht als im November neu erfolgte Beschlüsse, Finanzierungsrunden oder Inbetriebnahmen dargestellt.",
+        "Bereits im März, Juli oder September erfolgte Beschränkungen von Aktenanfragen sowie der texanische Genehmigungsstopp vom September wurden nicht als eigenständige neue November-Ereignisse aufgenommen.",
+        "Verlinkte Unternehmensberichte, Studien und weitere Artikel wurden nicht separat gelesen. Unternehmensangaben sind entsprechend zugeschrieben; Kraftwerks- und Rechenzentrumsplanungen werden nicht als realisierte Kapazitäten behandelt.",
+        "Aus bloßen Empfehlungen und Teasern, darunter dem Beitrag über Tau Robotics, wurden keine Kandidaten abgeleitet, weil die zugehörigen Artikeltexte nicht vorliegen."
+      ],
+      "candidates": 12,
+      "search_ok": true
+    },
+    {
+      "unit_id": "cohere-com",
+      "kind": "source",
+      "name": "Cohere",
+      "domain": "cohere.com",
+      "warnings": [],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "qwen-ai",
+      "kind": "source",
+      "name": "Qwen",
+      "domain": "qwen.ai",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/1006 Links gesichtet"
+      ],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "aws-amazon-com",
+      "kind": "source",
+      "name": "AWS Machine Learning",
+      "domain": "aws.amazon.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/98 Links gesichtet"
+      ],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "deepmind-google",
+      "kind": "source",
+      "name": "Google DeepMind",
+      "domain": "deepmind.google",
+      "warnings": [],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "research-google",
+      "kind": "source",
+      "name": "Google Research",
+      "domain": "research.google",
+      "warnings": [
+        "Die vorgelegte Quelle https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/ ist als gekürzt markiert. Der Auszug enthält den Titel „Verifiable Social Reasoning for LLM Assistants“, jedoch keinen inhaltlichen Artikeltext und kein erkennbares Veröffentlichungsdatum. Damit lassen sich weder eine konkrete Entwicklung noch deren Einordnung in das Zeitfenster 2026-11-24 bis 2026-11-30 belegen; es wurde kein Kandidat abgeleitet.",
+        "Originaltext nur teilweise im AI-Kontext: https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/"
+      ],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "nist-gov",
+      "kind": "source",
+      "name": "NIST AI",
+      "domain": "nist.gov",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/140 Links gesichtet"
+      ],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "discovery-0",
+      "kind": "discovery",
+      "name": "AI News",
+      "domain": null,
+      "warnings": [],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "discovery-1",
+      "kind": "discovery",
+      "name": "Lokale LLMs",
+      "domain": null,
+      "warnings": [
+        "Der Compunity-Bericht beschreibt einen offiziellen Start, nennt aber keine ausdrückliche Beta- oder GA-Einstufung. Preise und Lizenzbedingungen wurden laut Bericht nicht offengelegt; die dort erwähnte Show-HN-Ankündigung und die Produktseite liegen nicht als gelesene Belege vor.",
+        "Der vorgelegte AI News Hub Digest ist eine gekürzte Linksammlung mit Kurztexten, kein tragender Originalartikel zu den verlinkten Entwicklungen. Daraus wurden keine weiteren Kandidaten und keine Veröffentlichungsdaten der verlinkten Artikel abgeleitet.",
+        "Die im Digest verlinkten Originalartikel liegen nicht im Volltext vor. Ob bei einzelnen Zielen Login- oder Bezahlschranken bestehen, lässt sich anhand der gelieferten Daten nicht feststellen.",
+        "Navigationslinks und reine Artikelteaser auf der Emergent-Seite wurden nicht als eigenständige Entwicklungen gewertet.",
+        "Originaltext nur teilweise im AI-Kontext: https://aienews.org/digest/2026-11-28"
+      ],
+      "candidates": 1,
+      "search_ok": true
+    },
+    {
+      "unit_id": "discovery-2",
+      "kind": "discovery",
+      "name": "Agentic Engineering / Vibe Coding",
+      "domain": null,
+      "warnings": [
+        "Die Kandidaten beruhen auf den eigenständig datierten Kurzberichten der vorgelegten Nachrichtensammelseiten. Die darin verlinkten Herstellerseiten, Repository-Inhalte, Product-Hunt-Seiten und Social-Media-Beiträge wurden nicht als gelesene Belege behandelt; ihre Originaltexte liegen nicht vor.",
+        "Beim Perplexity-Kandidaten ist der vorgelegte Bericht auf den 30. November datiert; er nennt für die zugrunde liegende Social-Media-Ankündigung den 29. November. Die allgemeine Verfügbarkeit ist nicht belegt.",
+        "Der JetBrains-Artikel zu Mellum2.1 Instruct enthält kein erkennbares Veröffentlichungsdatum. Lediglich og:updated_time nennt 2026-11-25T12:01:55+01:00, außerhalb des Zeitfensters; deshalb kein Kandidat.",
+        "Der Pi-OAuth-Entwurf wurde laut vorgelegtem Bericht bereits am 27. November eröffnet. Eine eigenständige Änderung zwischen dem 28. und 30. November ist nicht belegt; der Entwurf ist zudem nicht zusammengeführt.",
+        "Weitere datierte Entwicklungen in den Sammelseiten liegen außerhalb des Zeitfensters. Verlinkte Empfehlungen und reine Artikelteaser wurden nicht als tragende Belege verwendet.",
+        "DailyCited und VibeCodingWiki liegen nur als abgeschnittene Auszüge vor. Nicht enthaltene Einträge konnten nicht ausgewertet werden.",
+        "Die drei vorgelegten Seiten sind Release-Tracker beziehungsweise Sammelübersichten mit Kurzfassungen und Links zu externen Release Notes. Die verlinkten Originaltexte wurden nicht vorgelegt; aus den Übersichtsteasern allein wurden keine Kandidaten abgeleitet.",
+        "Im Zeitfenster 2026-11-28 bis 2026-11-30 nennt AgentVera unter anderem Qwen Code 0.29.0 und Hermes Agent 0.23.5. Zu Qwen Code sind nur ausgewählte Änderungen mit Verweis auf weitere GitHub-Einträge enthalten; zu Hermes Agent stehen lediglich Update- und Installationshinweise ohne konkrete Produktänderung.",
+        "Die Glyph-Übersicht nennt für den 2026-11-28 Qwen Code Desktop 0.29.0, liefert aber ebenfalls nur eine Kurzfassung statt der zugrunde liegenden Release Notes.",
+        "AgentGid enthält für den 2026-11-28 und 2026-11-29 zahlreiche weitere Release-Kurzfassungen. Der vorgelegte Seitentext ist abgeschnitten, und teilweise sind mehrere Veröffentlichungen hinter Sammelverweisen verborgen; eine vollständige Extraktion aller Entwicklungen ist damit nicht möglich.",
+        "Die Aktualisierungsangaben der Übersichtsseiten wurden nicht als Veröffentlichungsdatum einzelner Artikel oder Releases verwendet. Login- oder Bezahlschranken sind aus den vorgelegten Texten nicht als Ursache der Beleglücken erkennbar.",
+        "Originaltext nur teilweise im AI-Kontext: https://dailycited.com/updates/agents-coding/",
+        "Originaltext nur teilweise im AI-Kontext: https://vibecodingwiki.com/news",
+        "Originaltext nur teilweise im AI-Kontext: https://agentgid.com/releases/"
+      ],
+      "candidates": 5,
+      "search_ok": true
+    },
+    {
+      "unit_id": "discovery-3",
+      "kind": "discovery",
+      "name": "AI Tools",
+      "domain": null,
+      "warnings": [
+        "Original nicht lesbar: https://streetinsider.com/Globe+Newswire/Viddo+AI+Launches+Remote+MCP+Server%2C+Putting+76+Video%2C+Image+and+Audio+Models+Inside+ChatGPT%2C+Claude%2C+Cursor+and+Gemini/27409822.html",
+        "Der vorgelegte Originalartikel ist eine AWS-Herstellerankündigung; unabhängige Belege für die beschriebenen Funktionen liegen nicht vor.",
+        "Die Preview ist laut Artikel in ausgewählten AWS-Regionen verfügbar. Die konkrete Regionsliste steht nur in einer verlinkten, nicht vorgelegten Dokumentation."
+      ],
+      "candidates": 1,
+      "search_ok": true
+    },
+    {
+      "unit_id": "discovery-4",
+      "kind": "discovery",
+      "name": "Context Engineering",
+      "domain": null,
+      "warnings": [
+        "Der SD-Times-Artikel zu Digital.ai Release 26.3 ist auf den 20. November 2026 datiert und liegt außerhalb des Zeitfensters vom 28. bis 30. November 2026; daraus wurde kein Kandidat abgeleitet.",
+        "Die vorgelegte YouTube-Seite https://www.youtube.com/watch?v=qHhJ_loVuTY enthält weder verwertbaren Videoinhalt noch Titel oder Veröffentlichungsdatum. Wegen dieser Zugriffslücke wurde kein Kandidat abgeleitet.",
+        "Der vollständige InfoQ-Artikel ist im vorgelegten Text trotz allgemeiner Login-Hinweise lesbar. Die verlinkte Google-Ankündigung liegt nicht als gelesener Originaltext vor; Leistungsangaben wurden deshalb ausdrücklich Google zugeschrieben.",
+        "Verlinkte Empfehlungen und Teaser auf den Seiten wurden nicht als eigenständige Artikelbelege verwendet.",
+        "Einziger vorgelegter und gelesener Artikel ist der frei zugängliche Sammelbericht von Ran Isenberg. Sein erkennbares Veröffentlichungsdatum ist der 29. November 2026; die Metadaten und die sichtbare Datumszeile stimmen überein.",
+        "Alle Kandidaten verwenden das Veröffentlichungsdatum des Sammelartikels im angefragten Zeitfenster. Der Bericht behandelt ausdrücklich auch Ankündigungen aus vorangegangenen Wochen; die konkreten Einführungstage der einzelnen Funktionen sind mit dem vorgelegten Text nicht durchgehend belegt.",
+        "Die verlinkten AWS- und Kiro-Seiten wurden nicht als gelesene Belege behandelt. Einige Linkpfade verweisen auf Oktober 2026; daraus wurden weder exakte Veröffentlichungstage noch zusätzliche Artikelinhalte abgeleitet.",
+        "Die Quelle ist ein unabhängiger Bericht über Anbieterankündigungen, nicht die jeweilige Herstellerveröffentlichung. Leistungs-, Kostenersparnis- und Schutzversprechen sind keine unabhängig bestätigten Ergebnisse; der ausdrücklich beschriebene AWS-Emulator-Test ist eine Erfahrung des Autors.",
+        "Python 3.15 für Event Functions und seine öffentliche Preview für Web Functions wurden als getrennte Freigabestufen erfasst. Developer Previews wurden nicht als produktionsreif oder allgemein verfügbar eingeordnet.",
+        "Web Answer und Web Search API sind getrennte Angebote mit unterschiedlichen Schnittstellen und Ergebnistypen. API Portal und WAF AI Security wurden als Inventarisierungsprodukt beziehungsweise eigenständige Schutzregelgruppe getrennt, ihre gemeinsamen Erkennungsfunktionen aber nicht als weiteres Ereignis gezählt.",
+        "Die angekündigte Konferenzsession des Autors, Newsletter-Werbung und verwandte Artikel wurden nicht als eigenständige Produkt- oder Forschungsentwicklungen aufgenommen. Es gab im vorgelegten Artikel keine erkennbare Login- oder Bezahlschranke."
+      ],
+      "candidates": 51,
+      "search_ok": true
+    },
+    {
+      "unit_id": "discovery-5",
+      "kind": "discovery",
+      "name": "AI Security",
+      "domain": null,
+      "warnings": [
+        "Die Kandidaten beruhen ausschließlich auf dem vorgelegten, inhaltlich zugänglichen Enterprise-Times-Sammelartikel vom 30. November 2026. Verlinkte Primärquellen wurden nicht gelesen; die Aussagen sind daher nur durch die Darstellung dieses Artikels belegt.",
+        "Als published_at wird das erkennbare Veröffentlichungsdatum des Sammelartikels verwendet. Separate Ereignis- oder Veröffentlichungsdaten der darin behandelten Meldungen sind im vorgelegten Text nicht ausgewiesen.",
+        "Der SD-Times-Artikel zu Digital.ai Release 26.3 ist ausdrücklich auf den 20. November 2026 datiert und liegt außerhalb des Zeitfensters vom 28. bis 30. November 2026.",
+        "Die unter „In Case You Missed It“ verlinkten Beiträge sind auf den 23. bis 27. November 2026 datiert und wurden nicht als neue Entwicklungen innerhalb des Zeitfensters aufgenommen.",
+        "Der TrustScale-Kandidat bezeichnet eine Besprechung bereits älterer Forschung, keine neu im Zeitfenster veröffentlichte Studie. Das Studienoriginal liegt nicht vor.",
+        "Reine Teaser und Empfehlungen, darunter die Opengear-Studie und der Beitrag zur Enterprise-AI-Transformation, wurden mangels vorgelegter tragender Artikeltexte nicht als Kandidaten aufgenommen.",
+        "Allgemeine Sicherheitsmeldungen ohne erkennbaren KI-Bezug sowie Ranglisten- und Preisnominierungen ohne eigenständige technische oder geschäftliche KI-Entwicklung wurden nicht aufgenommen."
+      ],
+      "candidates": 6,
+      "search_ok": true
+    },
+    {
+      "unit_id": "discovery-6",
+      "kind": "discovery",
+      "name": "AI Governance",
+      "domain": null,
+      "warnings": [
+        "Es liegen ausschließlich eine Digest-Seite und zwei Nachrichtenübersichten vor, keine tragenden Artikelvolltexte. Die verlinkten Artikel und Primärquellen wurden nicht mitgeliefert. Aus den Überschriften und Teasern wurden daher keine Kandidaten abgeleitet.",
+        "https://aienews.org/digest/2026-11-28: Die vorgelegte Fassung enthält aggregierte Meldungen mit kurzen Anreißern und ist zudem abgeschnitten. Das Digest-Datum und die angezeigten Feed-Uhrzeiten belegen nicht die Veröffentlichungsdaten der verlinkten Artikel; die Übersicht enthält auch Verweise auf Artikel vom 27. November.",
+        "https://aigov.solutions/stories: Die Kurzmeldungen verweisen auf nicht vorgelegte externe Belege. Das Aktualisierungsdatum der Übersicht und ihre Listendaten wurden nicht als Artikel-Veröffentlichungsdaten übernommen. Mehrere Einträge betreffen ausdrücklich frühere Vorgänge, etwa das Ende von Konsultationen am 15. beziehungsweise 20. November.",
+        "https://aigovernance.com/news: Vorgelegt sind verlinkte Artikelanreißer, nicht die zugehörigen vollständigen Beiträge oder Forschungs- und Behördenoriginale. Die angezeigten Listendaten reichen nicht aus, um Veröffentlichungsdaten der Artikel im Zeitfenster vom 28. bis 30. November 2026 zu belegen.",
+        "Ob die nicht vorgelegten Zielartikel frei zugänglich oder durch Login beziehungsweise Bezahlschranken geschützt sind, lässt sich aus den gelieferten Texten nicht feststellen.",
+        "Originaltext nur teilweise im AI-Kontext: https://aienews.org/digest/2026-11-28"
+      ],
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "discovery-7",
+      "kind": "discovery",
+      "name": "Enterprise",
+      "domain": null,
+      "warnings": [
+        "Die Teilfunktionen des Changelog-Eintrags zu v1.10.3 wurden in einem Kandidaten gebündelt. Die Angaben stammen aus den Hersteller-Release-Notes; unabhängige Belege liegen nicht vor.",
+        "Die weiteren sichtbaren Release-Einträge liegen vor dem Zeitfenster 2026-11-28 bis 2026-11-30 und wurden ausgeschlossen.",
+        "Der vorgelegte Seitentext ist am Ende abgeschnitten; der relevante Eintrag vom 28. November ist vollständig enthalten.",
+        "Originaltext nur teilweise im AI-Kontext: https://docs.kore.ai/agent-platform/release-notes/recent-updates"
+      ],
+      "candidates": 1,
+      "search_ok": true
+    },
+    {
+      "unit_id": "optional-semianalysis",
+      "kind": "optional",
+      "name": "SemiAnalysis",
+      "domain": "semianalysis.com",
+      "warnings": [],
+      "candidates": 0,
+      "search_ok": true
+    }
+  ],
+  "selected_count": 29,
+  "held_count": 14,
+  "decisions": [
+    {
+      "id": "f22861446881c0859f856919",
+      "decision": "duplicate",
+      "reason": "Derselbe GLM-5.4-Start mit Loop-Transformer-Architektur und Coding-Plan-Zugang ist bereits anhand desselben Willison-Berichts erfasst. Die weiterhin ausstehenden offenen Gewichte und der fehlende reguläre API-Zugang begründen keine neue Freigabestufe.",
+      "duplicate_of": "h-1c33dc9afd76ca4d8d9b72a6"
+    },
+    {
+      "id": "3711d4b86d6f7c752b5ff8e3",
+      "decision": "duplicate",
+      "reason": "Die Vorstellung von Inkling 2 Mini am 20. November ist bereits ressortübergreifend unter lokale-llms erfasst. Die Beschreibung der dreifach durchlaufenen Mittelschichten und die zugehörigen Herstellerbehauptungen sind eine Architekturperspektive derselben Veröffentlichung, kein neuer Entwicklungsschritt.",
+      "duplicate_of": "h-8daab770469b65fc075c9f3c"
+    },
+    {
+      "id": "68fa50b73ada36c2905cda45",
+      "decision": "duplicate",
+      "reason": "Derselbe Bericht über agentengesteuerte Rechenkapazität für Gemini-Experimente ist bereits erfasst, einschließlich Kavukcuoglus Aussagen zur fehlenden vollständigen rekursiven Selbstverbesserung und zur Behandlung interner Gedankenketten im Training.",
+      "duplicate_of": "h-73c74f18ba34669afee57c3b"
+    },
+    {
+      "id": "8b80a80a83b12303f3f26deb",
+      "decision": "duplicate",
+      "reason": "Der Artikel berichtet rückblickend über denselben GLM-5.4-Start vom 23. November. Parameterzahl und Positionierung als Zwischenlösung ergänzen die Perspektive auf die bereits erfasste Ankündigung; eine zusätzliche Veröffentlichung oder neue Zugangsstufe ist nicht belegt.",
+      "duplicate_of": "h-4a205a4e57f5b2f66a6d50d9"
+    },
+    {
+      "id": "4bbffdf33d488c4afd6af333",
+      "decision": "duplicate",
+      "reason": "Die KI-gestützte Zuschreibung des Skizzenbuchs von 1808 durch Mark Humphries samt anschließender Quellenprüfung ist bereits in der Kategorie agents erfasst. Der Wiederholungsversuch mit Claude Fable 5.2 und die Einschätzungen weiterer Historiker ergänzen denselben Fall, statt eine eigenständige neue Entwicklung zu belegen.",
+      "duplicate_of": "h-c60e099caf9913f4dd66630f"
+    },
+    {
+      "id": "2e2ec96decf37d0128b492f5",
+      "decision": "duplicate",
+      "reason": "Blands Research Preview von Tofu-1 für Full-Duplex-Telefongespräche ist bereits erfasst. Die zusätzlichen Angaben zu Unternehmenszielgruppen und angekündigten Audiofunktionen beschreiben dieselbe Preview; ein Wechsel zu Beta oder allgemeiner Verfügbarkeit liegt nicht vor.",
+      "duplicate_of": "h-d3efc58d0eb091b5686f0ef7"
+    },
+    {
+      "id": "37dcab476ca6994b2db0577c",
+      "decision": "duplicate",
+      "reason": "Die allgemeine Verfügbarkeit von Claude Fable 5.2 am 9. November einschließlich Plattformen, Preisen und Geschwindigkeitsversprechen gehört zur bereits erfassten gemeinsamen Modellankündigung. Die Herstellerbeispiele für technische Aufgaben sind zusätzliche Leistungsdarstellungen derselben Veröffentlichung.",
+      "duplicate_of": "h-a0e2d8fedcf341b5b7a6d97c"
+    },
+    {
+      "id": "e564e651957e3012a11de30b",
+      "decision": "duplicate",
+      "reason": "Die Bereitstellung von Claude Mythos 5.2 für verifizierte Organisationen ist bereits gemeinsam mit Fable 5.2 erfasst. Verifizierungsprogramme, abweichende Schutzfilter und Herstellerangaben zu Cybersecurity und Biomedizin sind Perspektiven derselben Ankündigung, keine neue Zugangsstufe.",
+      "duplicate_of": "h-a0e2d8fedcf341b5b7a6d97c"
+    },
+    {
+      "id": "35f26aee412023e2f7e50104",
+      "decision": "duplicate",
+      "reason": "Die öffentliche Foundry-Preview von MAI Image 2.7 und MAI Image 2.7 Flash am 17. November ist bereits mit denselben Preisen und Microsofts Ranglistenbehauptungen erfasst. Maßgeblich ist dieser konkrete Historieneintrag, nicht die ältere Playground-Preview.",
+      "duplicate_of": "h-887f00aaf8b82df5ee605598"
+    },
+    {
+      "id": "3ebf0772afe988571d3684cb",
+      "decision": "duplicate",
+      "reason": "Die Ankündigung von MAI Realtime 1 am 17. November mit einem Einstiegspreis von 0,01 US-Dollar pro Audiominute und dem Herstellervergleich zu GPT Realtime 2.1 ist bereits erfasst. Der Ignite-Sammelbeitrag belegt hier keinen weiteren Freigabeschritt.",
+      "duplicate_of": "h-e328d2d2ca851f7281fd60a4"
+    },
+    {
+      "id": "a9668b5f044be4540a760e78",
+      "decision": "duplicate",
+      "reason": "Die Ignite-Ankündigung von Decision 1.1 einschließlich Microsofts Geschwindigkeits- und Kostenvergleich ist bereits erfasst; ein neuer Entwicklungsschritt ist nicht belegt.",
+      "duplicate_of": "h-4395fe2fec9a6b5163bb7fa6"
+    },
+    {
+      "id": "bebcdf900480124227ebb0cb",
+      "decision": "duplicate",
+      "reason": "Der historische Eintrag beschreibt bereits Rocket für das laufende RL-Posttraining von MAI Base 2 samt asynchronem GRPO, Ray, Kubernetes beziehungsweise Slurm und angepasstem SGLang-Fork.",
+      "duplicate_of": "h-ebe12cc858f1fa8071448869"
+    },
+    {
+      "id": "73654cfc2907af2cf77326b7",
+      "decision": "duplicate",
+      "reason": "Der Rollout der chatoptimierten GPT-6.2-Sol-Variante für dieselben kostenpflichtigen ChatGPT-Tarife ist bereits erfasst. Ergänzende Herstellerbefunde zu Fehlern und Verweigerungen sind eine weitere Perspektive auf dasselbe Update, kein eigener Einführungsschritt.",
+      "duplicate_of": "h-f40c026235e176104deb8f76"
+    },
+    {
+      "id": "815837ece417c200c2c4675d",
+      "decision": "duplicate",
+      "reason": "Die allgemeine Verfügbarkeit von Gemini 4 Hydrogen als Nachfolger von Gemini 3.8 Flash mit vier Denkstufen und unveränderten API-Preisen ist bereits anhand desselben Berichts erfasst.",
+      "duplicate_of": "h-be0ab609f43776271a8d0cdf"
+    },
+    {
+      "id": "4489894e61d3b20345b9aa6c",
+      "decision": "duplicate",
+      "reason": "Die Partnerfreigabe von Gemini Robotics 2.5 einschließlich der Apollo-2-Tests und der fehlenden allgemeinen Verfügbarkeit ist bereits erfasst; es liegt keine neue Freigabestufe vor.",
+      "duplicate_of": "h-318d1ad9431caff0aaedd25d"
+    },
+    {
+      "id": "7e169a06e084b0fb2cccaf1f",
+      "decision": "duplicate",
+      "reason": "Die Veröffentlichung von ShellBench ist bereits erfasst. Angaben zu öffentlichen und privaten Aufgaben, Reproduzierbarkeit und unabhängiger Replikation ergänzen dieselbe Benchmark-Ankündigung, belegen aber keinen neuen Versions- oder Veröffentlichungsschritt.",
+      "duplicate_of": "h-4e0fa680a12788dc6a6e1ece"
+    },
+    {
+      "id": "f9bf7ba99fa18ca4ddd65de1",
+      "decision": "held",
+      "reason": "Die Historie enthält bereits die Ankündigung von MAI Cyber 2 Flash für Codename MDASH. Der vorgelegte GitHub-Auszug nennt lediglich MAI Cyber 2, ohne Eigenschaften oder Verfügbarkeit; damit lässt sich nicht klären, ob eine eigenständige Modellankündigung oder dieselbe Entwicklung gemeint ist."
+    },
+    {
+      "id": "084bc4d9207b36e5fa508df1",
+      "decision": "duplicate",
+      "reason": "Der Preprint zum Proteindesign mit GPT-6 und sämtliche genannten Laborergebnisse sind bereits anhand derselben Sammelquelle erfasst.",
+      "duplicate_of": "h-d1de3c1ddb7b8e00d9658a2c"
+    },
+    {
+      "id": "f0c66317810ec09cab5f86dd",
+      "decision": "duplicate",
+      "reason": "Die Suche mit Codex und GPT-6.2 Astra in Kepler- und TESS-Daten einschließlich des Signals mit 13,8 Tagen Periode und der 49 TESS-Kandidaten ist bereits erfasst.",
+      "duplicate_of": "h-a01d73a15292f1142c133209"
+    },
+    {
+      "id": "8b97e753447bf48a0e25daa1",
+      "decision": "duplicate",
+      "reason": "Die Einstellung von RoboDojo nach den gemeldeten 97 Prozent für GPT-6.2 Astra auf RoboDojo-RC Tier 1 bei 120 realen Roboterversuchen ist bereits erfasst, dort in der Kategorie agents.",
+      "duplicate_of": "h-f0f600f6ad015a1f6b0f6829"
+    },
+    {
+      "id": "6a862c268132cc554cb1a7eb",
+      "decision": "duplicate",
+      "reason": "Die Veröffentlichung von RoboUniverse-10K samt 10.807 Isaac-Sim-Aufgaben und den genannten Modellergebnissen ist bereits im Historieneintrag erfasst, dort unter der Kategorie agents.",
+      "duplicate_of": "h-6276cbbf33607e422384fa14"
+    },
+    {
+      "id": "6c54e524a8b4295da869d8d8",
+      "decision": "duplicate",
+      "reason": "Mercors Proxy aus sechs Multiple-Choice-Benchmarks, die Kosten von 37 Dollar und die offene Frage der laborübergreifenden Korrelation sind bereits dokumentiert.",
+      "duplicate_of": "h-bdccf2444d0f88b12f242524"
+    },
+    {
+      "id": "d2a50867d996bab7b9564d1d",
+      "decision": "duplicate",
+      "reason": "Die Veröffentlichung von Humanity’s First Exam durch Google DeepMind mit Kaggle ist bereits erfasst. Aufgabenfamilien und Konsistenzmessungen ergänzen die Perspektive auf denselben Benchmark, belegen aber keinen neuen Veröffentlichungsschritt.",
+      "duplicate_of": "h-10180fbc9e92a65301e0413f"
+    },
+    {
+      "id": "4b87e84064cff85078ad130f",
+      "decision": "duplicate",
+      "reason": "Die Ranglistenführung von Fable 5.2 mit 134 Punkten Vorsprung beziehungsweise 1.933 Punkten und die Verhaltensauswertung zu Fable 5.1 sind bereits vollständig im Historieneintrag unter agents enthalten.",
+      "duplicate_of": "h-da105dc46b98e6b6d9fccd24"
+    },
+    {
+      "id": "2747e6ff1bca8794e241efb0",
+      "decision": "duplicate",
+      "reason": "Die Veröffentlichung der ungefähr 2.000 bereinigten RL-Umgebungen ist bereits als Teil des Hugging-Face-Trainingsrezepts erfasst; der Kandidat nennt keinen eigenständigen weiteren Schritt.",
+      "duplicate_of": "h-583c9de347008948fa99de1f"
+    },
+    {
+      "id": "b177c37104e470c8feb1fce9",
+      "decision": "duplicate",
+      "reason": "Model Carving mit lernbaren Gates, bis zu 34 Prozent weniger FLOPs und dem Vergleich zu dichter trainierten Modellen ist bereits dokumentiert. Die zusätzliche Decoding-Geschwindigkeit gehört zur selben Forschungsvorstellung.",
+      "duplicate_of": "h-b71449c0e9512762563d0f25"
+    },
+    {
+      "id": "0674f9737f3ccef0a3ebd880",
+      "decision": "duplicate",
+      "reason": "Die GLM-5.4-Ankündigung mit doppelt durchlaufenem 28-Schichten-Block und zunächst angekündigten offenen Gewichten ist bereits erfasst. Vision-Fähigkeiten und Coding-Plan-Kontingent sind Teilfunktionen derselben Ankündigung, kein belegter neuer Freigabeschritt.",
+      "duplicate_of": "h-4a205a4e57f5b2f66a6d50d9"
+    },
+    {
+      "id": "5ab2a10904967198a09557e8",
+      "decision": "duplicate",
+      "reason": "Der Start von GPT-6.2 Astra in ChatGPT Work, Codex und API einschließlich der Preise und der gemischten unabhängigen Bewertung ist bereits dokumentiert. Der Kandidat belegt keine nachfolgende Freigabestufe.",
+      "duplicate_of": "h-fb04947e9526ce5ef5c8e2a9"
+    },
+    {
+      "id": "87be6b96b2ad05b2e66ebdb7",
+      "decision": "duplicate",
+      "reason": "GPT-6.2 Sol wurde zusammen mit Astra bereits mit denselben Vertriebskanälen und Tokenpreisen erfasst. Der zusätzliche Kostenvergleich ist eine weitere Bewertung derselben Veröffentlichung.",
+      "duplicate_of": "h-fb04947e9526ce5ef5c8e2a9"
+    },
+    {
+      "id": "8af9ab3777afdeb3aa1c72c7",
+      "decision": "held",
+      "reason": "Datum oder Meilenstein verändert",
+      "proposal": {
+        "id": "8af9ab3777afdeb3aa1c72c7",
+        "decision": "selected",
+        "reason": "Die gestiegene Zahl formal verifizierter FrontierMath-Erdős-Lösungen ist ein eigenständiges Forschungsergebnis. Die Historieneinträge zu anderen Lean-Beweisen und Mathematik-Benchmarks erfassen diesen Fortschritt nicht.",
+        "item": {
+          "title": "Epoch verifiziert sieben Lösungen von FrontierMath Erdős in Lean",
+          "summary": "Epoch hat laut Bericht sieben Lösungen aus einem Satz von 68 FrontierMath-Erdős-Problemen in Lean verifiziert. Der zuvor beste Wert lag dem Bericht zufolge bei drei Lösungen.",
+          "category": "modelle",
+          "impact": 4,
+          "date": "2026-11-18",
+          "change_type": "unverändert"
+        }
+      }
+    },
+    {
+      "id": "6f65978473fbe46099dc1c60",
+      "decision": "held",
+      "reason": "Duplikatziel wurde nicht veröffentlicht",
+      "duplicate_of": "a9668b5f044be4540a760e78"
+    },
+    {
+      "id": "37770b87a0dc4624236a6783",
+      "decision": "duplicate",
+      "reason": "Der ressortübergreifende Historieneintrag erfasst bereits denselben Trainingsvergleich über vier Modellgrößen mit jeweils 22 Billionen Tokens und den vom Team beschriebenen Decoding-Adapter mit beanspruchter 2,2-facher Beschleunigung.",
+      "duplicate_of": "h-ae2b9cda1d88345f701cbe54"
+    },
+    {
+      "id": "82e6ab8e4c309d96df3d97d6",
+      "decision": "duplicate",
+      "reason": "Die Vorstellung von miHoYo Gamer einschließlich Bildschirmbeobachtung mit fünf Hertz, Eingaben mit 30 Hertz und Evaluation an zurückgehaltenen Honkai-Rätseln ist bereits erfasst.",
+      "duplicate_of": "h-3067a82710ba170083b9859f"
+    },
+    {
+      "id": "090207ea2c6482d31d8c14db",
+      "decision": "duplicate",
+      "reason": "Dieselbe Verfügbarkeit von d1.3-ultra in Liquid Console ist bereits dokumentiert, ebenso Ranglisten, multimodale Extraktion und Audiozeitmarken. Weitere Herstellerangaben zum Modellverhalten begründen keine eigenständige Entwicklung; OpenRouter und Vercel bleiben angekündigt.",
+      "duplicate_of": "h-005fe608e99eb0c47027ad6f"
+    },
+    {
+      "id": "5e1621493f24d72f3de2a71a",
+      "decision": "duplicate",
+      "reason": "Die Veröffentlichung von GPT-6.2 Astra mit niedrigeren Preisen sowie unabhängigen Ergebnissen zu Effizienz, Wissenschaftsleistung und stagnierender Coding-Leistung ist bereits erfasst. Die detaillierteren Benchmarkwerte sind eine weitere Perspektive derselben Veröffentlichung.",
+      "duplicate_of": "h-fb04947e9526ce5ef5c8e2a9"
+    },
+    {
+      "id": "bed381107fe1c86dfa92615d",
+      "decision": "duplicate",
+      "reason": "Die Veröffentlichung von GPT-6.2 Sol mit unveränderten Tokenpreisen, höherer Kosteneffizienz und Rückschritten bei Coding-Tests ist bereits gemeinsam mit Astra dokumentiert. Die zusätzlichen Messwerte bilden keine gesonderte Freigabe oder neue Entwicklung.",
+      "duplicate_of": "h-fb04947e9526ce5ef5c8e2a9"
+    },
+    {
+      "id": "8351a8cded089aca898185bc",
+      "decision": "duplicate",
+      "reason": "Der Start von Gemini 4 Neon über API, Enterprise-Plattform und Abonnements mit einer Million Tokens Kontext und denselben Tokenpreisen ist bereits erfasst. Die ergänzenden Artificial-Analysis-Messungen sind eine weitere Bewertung dieses Starts, keine zusätzliche Freigabestufe.",
+      "duplicate_of": "h-5896a1611b5b4389d441dd7b"
+    },
+    {
+      "id": "9403f6fec295f1453f72107c",
+      "decision": "duplicate",
+      "reason": "Dieselbe Artificial-Analysis-Auswertung ist bereits dokumentiert: 36 Indexpunkte bei 0,14 US-Dollar je Aufgabe, 46 Coding-Agent-Punkte sowie die genannten Wissens-, Verweigerungs- und Halluzinationswerte.",
+      "duplicate_of": "h-2a2edf93012378d30ac61150"
+    },
+    {
+      "id": "c3e62902ddd4e5c7cafb87ae",
+      "decision": "duplicate",
+      "reason": "Decision Index v2 mit Decision Score, 45 Prozent privaten Datensätzen, AA-Paperclip, AA-Symmetry und den führenden Modellen ist bereits erfasst. Die ergänzende Kostenspanne gehört zur selben Benchmark-Aktualisierung.",
+      "duplicate_of": "h-68859893fc81585496235824"
+    },
+    {
+      "id": "5b4494a1c78d5a1c1a31ba0e",
+      "decision": "duplicate",
+      "reason": "Die Veröffentlichung von VIALS-AA mit 161 dreifach ausgeführten Aufgaben im Stirrup-Harness und der Konsistenzauswertung ist bereits dokumentiert. Werkzeugnutzung und Aufgabenkosten sind zusätzliche Auswertungsaspekte derselben Veröffentlichung.",
+      "duplicate_of": "h-973203415da41ef600fdef74"
+    },
+    {
+      "id": "3f51a1cc16cc9867be0bccdc",
+      "decision": "selected",
+      "reason": "Vier neu integrierte Verfahren zur Kontextparallelisierung erweitern MaxText für Langkontext-Training. Dies ist eine eigenständige Entwicklung gegenüber dem historischen DiLoCo-Bericht zu bandbreitenarmem verteiltem Training.",
+      "item": {
+        "title": "MaxText erweitert Langkontext-Training auf Cloud TPU auf bis zu 14 Millionen Token",
+        "summary": "Laut InfoQ hat Google All-Gather, All-to-All (Ulysses), P2P (Ring Attention) und A2A + P2P (USP) in sein quelloffenes JAX-Trainingsframework MaxText integriert. Google berichtet für Llama 3.1 8B von bis zu 14 Millionen Token Kontext auf TPU 5p und TPU 7 sowie 70 Prozent Model FLOPs Utilization bei Sequenzen bis vier Millionen Token auf TPU 5p; dies sind Herstellerergebnisse. MaxText 0.2.4 ist über PyPI, DockerHub und GitHub verfügbar.",
+        "category": "tools",
+        "impact": 3,
+        "date": "2026-11-28",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "befdb8f8be13a4ce74a4e5cd",
+      "decision": "selected",
+      "reason": "GPU-Unterstützung für Lambda Managed Instances ist eine eigenständige Infrastrukturentwicklung für KI-Inferenz. In der vorgelegten Historie und den Vergleichskandidaten findet sich keine entsprechende Meldung.",
+      "item": {
+        "title": "AWS Lambda Managed Instances erhalten GPUs und Images mit vLLM, SGLang und PyTorch",
+        "summary": "Laut dem vorgelegten Bericht laufen GPU-beschleunigte Lambda-Funktionen auf EC2-G-Instanzen; bereitgestellte Basisimages enthalten vLLM, SGLang und PyTorch. Die Umgebungen unterstützen mehrere Aufrufe und skalieren anhand der GPU- und CPU-Auslastung. Der Bericht nennt den EC2-On-Demand-Preis zuzüglich 9,75 Prozent Verwaltungsgebühr und 0,20 US-Dollar je Million Anfragen; Savings Plans und Reserved Instances sind anwendbar.",
+        "category": "tools",
+        "impact": 4,
+        "date": "2026-11-29",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "cc8929e286f0d1ee151120d5",
+      "decision": "duplicate",
+      "reason": "LoopCD mit dem Vergleich des dritten und ersten Schleifendurchlaufs sowie dem AA-Omniscience-Anstieg von −9,0 auf −3,4 ist bereits in der Historie erfasst.",
+      "duplicate_of": "h-78013e513a3b24699a4160ad"
+    },
+    {
+      "id": "a543046a78718f1df56b17af",
+      "decision": "duplicate",
+      "reason": "Die Unsloth-Angaben zu bis zu dreifach schnellerem Fine-Tuning von Inkling 2 Mini und 50 Prozent weniger VRAM sind bereits mit identischem Datum und derselben Quelle erfasst.",
+      "duplicate_of": "h-d941a6d57b07e62f1487ac1c"
+    },
+    {
+      "id": "9f5e7f15b78404ee0fc50fb0",
+      "decision": "duplicate",
+      "reason": "Die Vorstellung von ERNIE 5.5 Flash Preview mit 280 Milliarden Gesamtparametern, 14 Milliarden aktiven Parametern und einer Million Kontexttokens ist bereits erfasst. Die ergänzenden vLLM-/DSpark-Angaben beschreiben eine Teilfunktion derselben Modellvorstellung; eine neue Freigabestufe ist nicht belegt.",
+      "duplicate_of": "h-1f665c0c5b7b5aa194ff1b84"
+    },
+    {
+      "id": "31fd02a7ea5c3f02fb7dac8e",
+      "decision": "duplicate",
+      "reason": "Die Veröffentlichung von Ling-3.2-air einschließlich Parameterzahlen, 256K-Kontext, SGLang-/vLLM-Bereitstellung und GPU-Speicherrichtwerten ist bereits erfasst.",
+      "duplicate_of": "h-b9932c3e91d2e491289a7fe4"
+    },
+    {
+      "id": "1b95eb7ce7f48c892a5872ab",
+      "decision": "duplicate",
+      "reason": "AsyncGRPOTrainer mit entkoppelter Trainingsarchitektur, laufenden NCCL-Gewichtsupdates und dem behaupteten Tree-Packing-Vorteil ist bereits in der Historie enthalten.",
+      "duplicate_of": "h-c5e2a898683f84ce7b6b38f3"
+    },
+    {
+      "id": "d440f45e59e943f220eb3465",
+      "decision": "duplicate",
+      "reason": "Engrams Ableitung des benötigten LoRA-Rangs aus SFT-Daten und der berichtete Vorhersagefehler unter fünf Prozent sind bereits erfasst, dort unter einer anderen Kategorie.",
+      "duplicate_of": "h-0960af8c1ad41287af0c78a3"
+    },
+    {
+      "id": "1e0eb5e3219556920fb5a48d",
+      "decision": "duplicate",
+      "reason": "Der SemiAnalysis-Vergleich offizieller SPEC-CPU-2026-Ergebnisse mit elf bis 21 Prozent Pro-Thread-Vorsprung für AMD Venice-HF gegenüber Nvidia Vera ist bereits im Enterprise-Ressort erfasst.",
+      "duplicate_of": "h-767c6b34777ed80dd3141a50"
+    },
+    {
+      "id": "03f9501786ecec3dc7e442a3",
+      "decision": "duplicate",
+      "reason": "Die standardmäßige Aktivierung des erweiterbaren KV-Caches in vLLM 0.34.0 ist bereits erfasst. Die Beschreibung über virtuelle GPU-Speicherverwaltung begründet keinen separaten Release-Schritt.",
+      "duplicate_of": "h-76c8c23101135d90ae3883f5"
+    },
+    {
+      "id": "e3d84df1e08a273859769375",
+      "decision": "duplicate",
+      "reason": "Die Verfügbarkeit von Apple Depth Pro 2 ist bereits ressortübergreifend erfasst. Modellgrößen, Videoverarbeitung und Forschungslizenz ergänzen dieselbe Veröffentlichung, ohne einen neuen Entwicklungsschritt zu belegen.",
+      "duplicate_of": "h-9b17e06cc36d00ece4335a3a"
+    },
+    {
+      "id": "de6d9acbb6fb8ab67fda1058",
+      "decision": "duplicate",
+      "reason": "Songes Veröffentlichung als lokaler Proxy für LoRA-Training aus Agentenfehlern einschließlich MLX-/PyTorch-Unterstützung und Regressionsprüfungen ist bereits mit derselben Quelle und demselben Datum erfasst.",
+      "duplicate_of": "h-44976e33ab3dd2e73c6e2397"
+    },
+    {
+      "id": "748cf26b92da3c6ad5ef1bd1",
+      "decision": "duplicate",
+      "reason": "Die Veröffentlichung der 57 Zwischencheckpoints von Mochi 535B-A23B ist bereits in der Historie erfasst; der Kandidat belegt keinen weiteren Veröffentlichungsschritt.",
+      "duplicate_of": "h-3c622410272db2e13b1a43b6"
+    },
+    {
+      "id": "f8da52d25657fda6ab254041",
+      "decision": "duplicate",
+      "reason": "Der Sliding-Window-Draft für Kimi K3.1 Pro und die vom Projekt gemeldete Steigerung der akzeptierten Draft-Länge um bis zu 30 Prozent sind bereits erfasst.",
+      "duplicate_of": "h-ef0b61b844febc575358b1a2"
+    },
+    {
+      "id": "9ac3fa0b959fcb68f9e76e42",
+      "decision": "duplicate",
+      "reason": "Nvidias Draft-Modell mit vier Milliarden Parametern für Qwen3.8-27B ist bereits Gegenstand des Historieneintrags. Neue Messwerte oder eine zusätzliche Freigabestufe sind nicht belegt.",
+      "duplicate_of": "h-1a83937f1d37420f2972b9be"
+    },
+    {
+      "id": "8ea3892594ab237522b91d67",
+      "decision": "duplicate",
+      "reason": "Der Historieneintrag behandelt bereits die gegenüber der Preview überarbeitete Veröffentlichung samt Schleifenarchitektur und GAIA-Anstieg. Die ergänzenden Lizenz- und Größenangaben belegen keinen weiteren Freigabeschritt.",
+      "duplicate_of": "h-19e59ea76d9891c123c2e0c2"
+    },
+    {
+      "id": "06bc6c66d8eda049f106c62d",
+      "decision": "duplicate",
+      "reason": "Die Ankündigung von Maxwell V1 Flash einschließlich Parameterzahlen, beanspruchter Attention-Beschleunigung und vollständigem KV-Verlauf ist bereits erfasst.",
+      "duplicate_of": "h-a20f6f48ed487e91a7fd2ddc"
+    },
+    {
+      "id": "d922dfdea03523a54b8cb02f",
+      "decision": "duplicate",
+      "reason": "Die Preview von OVHcloud Olala mini 7A1B mit einer Milliarde aktiven Parametern und 32K Kontext ist bereits erfasst. Eine nachfolgende Gewichtsfreigabe wird weiterhin nicht belegt.",
+      "duplicate_of": "h-5d87d1111a215702933e652c"
+    },
+    {
+      "id": "b3e9c2dd6d9310acc5515e91",
+      "decision": "duplicate",
+      "reason": "Die frühen Crescent-Island-Messungen samt Abgrenzung der FP64-Aufgaben und Intels LLM-Vergleich mit der RTX PRO 6000 Blackwell Server Edition sind bereits erfasst.",
+      "duplicate_of": "h-cad7a324221c29995374d921"
+    },
+    {
+      "id": "f7fc28810c73d1eaf4157a76",
+      "decision": "below_threshold",
+      "reason": "Die einzelne Bastlerdemo belegt weder eine neue Modellfreigabe noch einen belastbaren Fortschritt für praktische lokale Inferenz; Angaben zu Geschwindigkeit und Nutzbarkeit fehlen."
+    },
+    {
+      "id": "3bdc317a33059cdf572237ef",
+      "decision": "held",
+      "reason": "Datum oder Meilenstein verändert",
+      "proposal": {
+        "id": "3bdc317a33059cdf572237ef",
+        "decision": "selected",
+        "reason": "Die konkreten CPU- und GPU-Optimierungen für Intel-Hardware sind eine eigenständige Erweiterung der SGLang-Inferenzunterstützung. Die Historie enthält andere Hardwareintegrationen und eine allgemeine Versionsankündigung, aber nicht diese Entwicklung.",
+        "item": {
+          "title": "SGLang erweitert Inferenz auf Intel Xeon und Intel Xe2 um quantisierte Pfade",
+          "summary": "Der Bericht beschreibt Upstream-Arbeiten von RadixArk und Intel mit AMX-Beschleunigung, NUMA-gerechter Thread-Platzierung und W8A8-INT8-Unterstützung für geeignete Intel-Xeon-Systeme. Für Intel-GPUs kommen spezialisierte Attention- und MoE-Kernel sowie FP8- und MXFP4-Expertenpfade hinzu; auf Intel Xe2 bleiben MXFP4-Expertengewichte komprimiert im Gerätespeicher. Einige Pfade sind weiterhin experimentell und müssen ausdrücklich aktiviert werden; Expertenparallelität ist für den Xe2-MXFP4-Pfad noch nicht validiert.",
+          "category": "lokal",
+          "impact": 3,
+          "date": "2026-11-28",
+          "change_type": "unverändert"
+        }
+      }
+    },
+    {
+      "id": "ffcd5a8e02181db830485522",
+      "decision": "duplicate",
+      "reason": "Die Veröffentlichung von Inkling 2 Mini mit offenen Gewichten und Schleifenarchitektur ist bereits erfasst. Auch die Aufnahme in den Artificial Analysis Intelligence Index mit 20 Punkten steht bereits ressortübergreifend in der Historie; zusätzliche Architektur- und Effizienzdetails begründen keinen neuen Veröffentlichungsschritt.",
+      "duplicate_of": "h-8daab770469b65fc075c9f3c"
+    },
+    {
+      "id": "6909dc225b48f5b76725d96b",
+      "decision": "duplicate",
+      "reason": "Dieselbe Modellveröffentlichung und dieselben Benchmark-Ergebnisse von Artificial Analysis sind bereits im Historieneintrag erfasst. Angaben zu Kontextfenster, Lizenz und Halluzinationsrate ergänzen diese Ankündigung, belegen aber keinen eigenständigen neuen Entwicklungsschritt.",
+      "duplicate_of": "h-1dd984f600dc4bcaf23a0d35"
+    },
+    {
+      "id": "645bbc98f139a113527f0d64",
+      "decision": "selected",
+      "reason": "Neue, konkret datierte Veröffentlichung eines Monitoring-Werkzeugs für lokale LLM-Installationen mit Betriebs- und Ressourcenmetriken; kein Duplikat in den vorgelegten Vergleichseinträgen.",
+      "item": {
+        "title": "Compunity startet Monitoring für lokale LLM-Installationen",
+        "summary": "Laut dem vorgelegten Bericht ist Compunity am 29. November als Monitoring-Plattform für lokale LLM-Installationen gestartet. Nach Anbieterangaben erfasst die Plattform ohne Cloud-Abhängigkeit unter anderem Anfragen, Latenzen, Token-Durchsatz, Fehler und die Auslastung von CPU, GPU und Arbeitsspeicher; die Anbindung soll über SDKs oder REST-APIs erfolgen. Die beschriebenen Produktfunktionen sind durch die vorgelegten Belege nicht unabhängig verifiziert.",
+        "category": "lokal",
+        "impact": 2,
+        "date": "2026-11-29",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "927a3d880f0468e03e02e934",
+      "decision": "duplicate",
+      "reason": "Die Vorstellung beider Coding-Modelle samt Aufgabenprofilen, Microsofts Benchmark- und Kostenvergleich sowie Einschränkungen bei Forschung und langen Agentenaufgaben ist bereits erfasst. Die zusätzlichen Vergleichswerte begründen keinen neuen Veröffentlichungsschritt.",
+      "duplicate_of": "h-6725feb5e877b0f0b5f24479"
+    },
+    {
+      "id": "000c5225169d4a18aff40852",
+      "decision": "duplicate",
+      "reason": "Der Start von Claude Ship mit PR Steward und Claude Approvals in Beta für Team- und Enterprise-Kunden ist bereits dokumentiert, einschließlich CI-Reparaturen, richtlinienbasierter Freigaben und Beobachtungsmodus. Es liegt keine weitere Freigabestufe vor.",
+      "duplicate_of": "h-7c41acf6d9282aea0bfa66cf"
+    },
+    {
+      "id": "7165870f7229db598dbff435",
+      "decision": "duplicate",
+      "reason": "Firefly Builder ist bereits als private Beta für per Prompt erstellte interaktive Website- und App-Prototypen erfasst. Der spätere Bericht belegt keine neue Zugangsstufe oder Produktänderung.",
+      "duplicate_of": "h-3643eadda960721fda72c7c3"
+    },
+    {
+      "id": "b26020733334249cabc7b61e",
+      "decision": "duplicate",
+      "reason": "Die allgemeine Verfügbarkeit von Gemini 4 Neon in GitHub Copilot mit schrittweisem Rollout, nutzungsbasierter Abrechnung und administrativen Modellrichtlinien ist bereits erfasst; die abweichende URL bezeichnet keinen belegten neuen Schritt.",
+      "duplicate_of": "h-9bd7d76edbcf7fab36deefd1"
+    },
+    {
+      "id": "50859778949d1e970b6c1789",
+      "decision": "duplicate",
+      "reason": "Der schrittweise GA-Rollout von Gemini 4 Carbon in GitHub Copilot für dieselben Tarife und Oberflächen ist bereits dokumentiert. Die Angaben zum Aufgabenprofil sind eine weitere Perspektive auf dieselbe Integration.",
+      "duplicate_of": "h-c70a374f098d8728a3093148"
+    },
+    {
+      "id": "436a938424a95298cc0a8c13",
+      "decision": "duplicate",
+      "reason": "Die Copilot-Integration von MAI Code 2 und MAI Code 2 Flash ist anhand derselben Quelle bereits erfasst, einschließlich Tarifzugang, Aufgabenprofilen und nutzungsabhängiger Abrechnung. Die ergänzten Verwaltungsdetails bilden keine eigene Meldung.",
+      "duplicate_of": "h-5a16aefaf8a0098968789221"
+    },
+    {
+      "id": "8089873b4d9450b066e32c24",
+      "decision": "duplicate",
+      "reason": "Die öffentliche Preview von GitHub Copilot Evals mit Vally, wiederholbaren Tests für Skills, Agenten und MCP-Werkzeuge sowie Freigabe jedes Testlaufs ist bereits vollständig erfasst.",
+      "duplicate_of": "h-454e1198e9b28ebbd1bba8df"
+    },
+    {
+      "id": "7a34ea8672db8490df6f2566",
+      "decision": "duplicate",
+      "reason": "Die Veröffentlichung des experimentellen Frontend-Design-Skills für Gemini 4 Neon ist bereits aus demselben Sammelbericht dokumentiert. Eine neue Version oder Freigabestufe ist nicht belegt.",
+      "duplicate_of": "h-daf3777c25495a9bff69d560"
+    },
+    {
+      "id": "03c6e33bba8ada012dde2b3f",
+      "decision": "duplicate",
+      "reason": "SWE-2.1 auf Basis von Kimi K3, Cognitions Angaben zum Reinforcement-Learning-Training und FrontierCode-Ergebnis sowie der zweiwöchige Zugang ohne Zusatzkosten in bezahlten Devin-Tarifen sind bereits erfasst.",
+      "duplicate_of": "h-9e4b362a8c153861dd659d75"
+    },
+    {
+      "id": "e97ac4626fed9e96c9c61178",
+      "decision": "duplicate",
+      "reason": "Derselbe Artificial-Analysis-Vergleich ist bereits dokumentiert: GPT-6 Luna erzielt sein bestes Ergebnis in Codex, GLM-5.3-Flash in Claude Code; auch die Kostenspanne für Luna und der unterschiedliche Tokenverbrauch sind erfasst.",
+      "duplicate_of": "h-26d4666ac226313a45167aa2"
+    },
+    {
+      "id": "d15c64c341706bd6b9479567",
+      "decision": "duplicate",
+      "reason": "Dieselbe Vals-Swarm-Speed-Auswertung ist bereits erfasst: Vier Agenten liefern nur geringe Beschleunigung bei ungefähr dreifachem Tokenverbrauch. Kein neuer Test oder Befund belegt.",
+      "duplicate_of": "h-509c87a56d3090ac6d154e7c"
+    },
+    {
+      "id": "91e963c3ae7459c62f57e5c0",
+      "decision": "duplicate",
+      "reason": "Die Veröffentlichung des wiederverwendbaren Trainingsrezepts und die gemeldeten 38 Prozent weniger Ausgabetokens für Qwen3.8-27B-think-pi-adapted sind bereits gemeinsam erfasst.",
+      "duplicate_of": "h-583c9de347008948fa99de1f"
+    },
+    {
+      "id": "ec720dc623c09af8ec3edd0e",
+      "decision": "duplicate",
+      "reason": "Sitzungsbudgets und verwaltete, vorgewärmte Sandboxes der OpenAI Agents API sind bereits als dasselbe Update vom 24. November erfasst.",
+      "duplicate_of": "h-05867943bd5de572bcfe6fe0"
+    },
+    {
+      "id": "b1c11d817e1c85f3f1b3d555",
+      "decision": "duplicate",
+      "reason": "Die Einführung von MAI Code 2 und MAI Code 2 Flash in Copilot sowie die Foundry-Preview sind bereits erfasst. Der Sammelbericht belegt keinen zusätzlichen Freigabeschritt; seine pauschale Foundry-Verfügbarkeitsaussage rechtfertigt keine neue GA-Meldung.",
+      "duplicate_of": "h-6725feb5e877b0f0b5f24479"
+    },
+    {
+      "id": "568d8f8b63b23e4e242bbe43",
+      "decision": "duplicate",
+      "reason": "Die Herstellerangabe von 71,2 Prozent auf Terminal-Bench 4.1 und der Kostenvergleich mit Fable 5.2 gehören zum bereits erfassten Copilot-Fusion-Update. Der Kandidat liefert keine separate neue Evaluation.",
+      "duplicate_of": "h-5a3eb62fddc9acc22af56b23"
+    },
+    {
+      "id": "e936664bd3c89c6f71a4cb9b",
+      "decision": "duplicate",
+      "reason": "Die Demonstration des Antigravity-Robotikplugins mit MuJoCo ist bereits erfasst, einschließlich der nicht bestätigten allgemeinen Verfügbarkeit. Das abweichende Berichtsdatum belegt keinen neuen Preview-Schritt.",
+      "duplicate_of": "h-13129a2b9a98c979661c56e3"
+    },
+    {
+      "id": "883f60634fdfc2a9a10badf9",
+      "decision": "duplicate",
+      "reason": "Der Kandidat wiederholt die ursprünglichen Pi-Adapter-Ergebnisse von 15 gegenüber 32 gelösten Aufgaben. Die Historie erfasst bereits deren Korrektur auf 20 gegenüber 33 nach Wiederholung beeinträchtigter Basisläufe; die zusätzliche Toolaufruf-Kennzahl ist eine Teilperspektive desselben Tests, kein neues Ereignis.",
+      "duplicate_of": "h-d8e00186c7cc0f4ded8b5158"
+    },
+    {
+      "id": "6392c34d7aec548248b35184",
+      "decision": "duplicate",
+      "reason": "Basetens Vergleich von 22 Harnesses mit fünf offenen Modellen und bis zu 4,4-fachen Kostenunterschieden je gelöster Aufgabe ist bereits erfasst.",
+      "duplicate_of": "h-73249cff5f7090edcacafc5e"
+    },
+    {
+      "id": "08493a28c11f00576cd497c1",
+      "decision": "duplicate",
+      "reason": "Derselbe Google-SIM-Versuch ist bereits erfasst: Das auf Opus optimierte Harness erzielt mit Gemini 68,41 statt 73,89 Punkten. Keine neue Studie oder zusätzliche Entwicklungsstufe belegt.",
+      "duplicate_of": "h-57af889ea794a5b7063dc13a"
+    },
+    {
+      "id": "fd057e235c746b442cdc9ccc",
+      "decision": "duplicate",
+      "reason": "Die Einführung persistenter Devin Bots durch Cognition ist bereits erfasst. Der Kandidat ergänzt weder einen neuen Verfügbarkeitsstatus noch eine weitere Produktentwicklung.",
+      "duplicate_of": "h-d43c122e8d23ccf846cb5133"
+    },
+    {
+      "id": "a8ee8cd90a5f49263b85f741",
+      "decision": "duplicate",
+      "reason": "Der Vergleich gemischter Modellteams mit vier Instanzen des Leitmodells auf Terminal-Bench und WANDR ist bereits mit denselben Ergebnissen erfasst.",
+      "duplicate_of": "h-23e07c48f57eaf0e7a77e517"
+    },
+    {
+      "id": "9a42a0669619b21ea891a3a2",
+      "decision": "duplicate",
+      "reason": "Replits Untersuchung zum abnehmenden Zusatznutzen von 32 statt 16 Agenten bei NumPy-Aufgaben ist bereits erfasst; der Kandidat belegt keinen weiteren Forschungsschritt.",
+      "duplicate_of": "h-c0343fa1d90b094b9fc33a6a"
+    },
+    {
+      "id": "8d28800277f55a4438e4c31f",
+      "decision": "duplicate",
+      "reason": "Der historische PyBot-Eintrag enthält bereits die Auswertung des 1.000-Agenten-Laufs einschließlich 40 bis 60 gleichzeitiger Modellaufrufe, Tokenverhältnis und Koordinationsengpässen.",
+      "duplicate_of": "h-6c5cc01e9a30b5cefa858939"
+    },
+    {
+      "id": "5d2ee0690f2bf8b08a82a4b7",
+      "decision": "selected",
+      "reason": "Die Bereitstellung eines konkreten neuen Teammate für Code- und Kostenprüfungen geht über den historischen Teammates-Start hinaus. Gegenüber dem knapperen Vergleichskandidaten ist hier die Verfügbarkeit samt Funktionsumfang vollständig beschrieben.",
+      "item": {
+        "title": "Code Quality Auditor für Perplexity Computer prüft Repositories und Tokenkosten",
+        "summary": "Dem Bericht zufolge steht Code Quality Auditor allen Nutzern von Perplexity Computer im Web zur Verfügung und verwendet Gemini 4 Neon, um KI-erstellte Repositories auf Fehler, versteckte Konfigurationsüberschreibungen und unnötigen Tokenverbrauch zu prüfen. In der Herstellerdemo erstellt der Agent einen Pull Request mit Korrekturen und überwacht die Ausgaben anschließend wöchentlich. Perplexity behauptet, in einem Beispiel durch drei identifizierte Konfigurationsprobleme die prognostizierten Jahreskosten um 66 Prozent beziehungsweise 975.000 US-Dollar gesenkt zu haben.",
+        "category": "agents",
+        "impact": 3,
+        "date": "2026-11-30",
+        "change_type": "general_availability"
+      }
+    },
+    {
+      "id": "3bacdcbe144727a8c0afab4e",
+      "decision": "below_threshold",
+      "reason": "Der Kandidat beschreibt einen Betriebsleitfaden mit Empfehlungen für Incident-Analysen und menschliche Freigaben, aber keine neue Codex-Funktion oder neue Untersuchungsergebnisse. Er ist nicht mit der historischen Performance Factory gleichzusetzen, liefert jedoch keinen hinreichenden eigenständigen Nachrichtenanlass."
+    },
+    {
+      "id": "edd51cf05d2ca069d011c67a",
+      "decision": "selected",
+      "reason": "Remote Control ergänzt eine konkrete neue Bedienmöglichkeit für lokale Antigravity-Sitzungen. Die Funktion ist weder durch den historischen Modell-Orchestrator noch durch Fernzugriffsfunktionen anderer Produkte abgedeckt.",
+      "item": {
+        "title": "Antigravity Remote Control macht lokale Agentensitzungen im Browser bedienbar",
+        "summary": "Laut Bericht ermöglicht Antigravity Remote Control den Browserzugriff auf Desktop- und CLI-Sitzungen: Nutzer können Gespräche ansehen, Aufgaben starten sowie Implementierungspläne und Artefakte prüfen. Aufgaben und Shell-Befehle laufen bei einer kurzzeitigen Browser-Unterbrechung auf dem weiterhin erreichbaren Rechner weiter. Die Aktivierung erfolgt in App oder CLI; Konto-, Tarif- und Organisationsrichtlinien können die Nutzung einschränken.",
+        "category": "agents",
+        "impact": 3,
+        "date": "2026-11-29",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "dff9643a5c0fa0b6f5674602",
+      "decision": "below_threshold",
+      "reason": "Antigravity Learn bündelt Grundlagen und ein Praxisbeispiel für bestehende Agentenabläufe. Belegt sind weder eine neue Produktfunktion noch neue Forschungsergebnisse; das Lernangebot trägt deshalb keine eigenständige Entwicklungsmeldung."
+    },
+    {
+      "id": "bd7eb55fb6159254edf3c617",
+      "decision": "selected",
+      "reason": "OpenHUD stellt eine eigenständige Desktop-Anbindung für MCP-Agenten mit Lehrmodus und konkreten Freigabemechanismen vor. Die Historie enthält keine entsprechende OpenHUD-Ankündigung.",
+      "item": {
+        "title": "OpenHUD verbindet MCP-Agenten mit Bildschirm, Maus und Tastatur",
+        "summary": "Laut Bericht verbindet OpenHUD unter anderem Claude Code, Codex und Cursor mit der Desktop-Bedienung und arbeitet in einer Schleife aus Screenshot, Einzelaktion und anschließender Kontrolle; im Lehrmodus markiert es Bedienelemente, während der Nutzer selbst klickt. Aktionen benötigen standardmäßig eine Bestätigung, und ein orangefarbener Rahmen signalisiert aktive Agentenbedienung. Die Software steht unter FSL-1.1-ALv2 mit Einschränkungen für konkurrierende Angebote; jede Version wechselt nach zwei Jahren zu Apache-2.0.",
+        "category": "agents",
+        "impact": 3,
+        "date": "2026-11-29",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "18308a4189148060924c6331",
+      "decision": "duplicate",
+      "reason": "Der deep-research-Skill aus Google Gemini DemoLab ist bereits erfasst, einschließlich paralleler Rechercheperspektiven, begrenzter Werkzeugschritte und der Anbieterangabe zu Blindbewertungen. Zusätzliche Beschreibungen zu Lizenz und Berichtsgestaltung belegen keinen neuen Veröffentlichungsschritt.",
+      "duplicate_of": "h-faadeb6f36384182ab2bc7e7"
+    },
+    {
+      "id": "95caa3aa67ede365d360faa5",
+      "decision": "below_threshold",
+      "reason": "Belegt ist eine Shop-Demonstration, die GPT-Live-1.1, WebMCP und Decisions API kombiniert, nicht deren neue Freigabe oder eine neue Schnittstellenfunktion. Das Anwendungsbeispiel und der herstellerseitige Geschwindigkeitsvergleich reichen ohne weiteren Entwicklungsschritt nicht für eine eigenständige Meldung."
+    },
+    {
+      "id": "12603d8729c80f3e21ae62ab",
+      "decision": "duplicate",
+      "reason": "Die Abschaltung von grok-build-0.1 zum 19. November ist bereits mit demselben API-Verfügbarkeitsstatus in der Historie erfasst.",
+      "duplicate_of": "h-5174136a9068d6993ded616f"
+    },
+    {
+      "id": "c04d601ef8e58b3132bb1eba",
+      "decision": "selected",
+      "reason": "Eigenständiger neuer Start eines Entwicklungswerkzeugs mit App-Erstellung, Bereitstellung und Übergabe an Entwickler; kein entsprechender Eintrag im Vergleichsmaterial.",
+      "item": {
+        "title": "NOVA startet Workflow vom App-Bau bis zur Bereitstellung",
+        "summary": "Laut dem vorgelegten Bericht startet NOVA einen Browser- und Terminal-Workflow zur Erstellung und Bereitstellung von Websites und Apps. Beschrieben werden Domain-Anbindung, Versionsverwaltung und gemeinsame Bearbeitung im Team; eine CLI soll die Übergabe der Projekte an Entwickler ermöglichen.",
+        "category": "tools",
+        "impact": 2,
+        "date": "2026-11-28",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "2f3a2485bee0631075d461a8",
+      "decision": "selected",
+      "reason": "Neuer selbst hostbarer Dienst für agentenübergreifenden Austausch und Verlaufssuche; trotz gemeinsamer Sammelquelle ein eigenständiges Ereignis neben NOVA.",
+      "item": {
+        "title": "OpenCrawl startet selbst hostbare Koordination für Coding-Agenten",
+        "summary": "Laut dem vorgelegten Bericht startet OpenCrawl als quelloffener, selbst hostbarer Dienst, mit dem Coding-Agenten die Arbeitsverläufe anderer Agenten durchsuchen und über lokale sowie Cloud-Umgebungen hinweg kommunizieren können. Unterstützt werden demnach unter anderem Claude Code, Codex, Cursor und Gemini CLI; der Product-Hunt-Start erfolgte am 28. November.",
+        "category": "agents",
+        "impact": 3,
+        "date": "2026-11-28",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "1aeecce3a3931419f46f2030",
+      "decision": "duplicate",
+      "reason": "Der Vergleichskandidat beschreibt denselben neuen Perplexity-Teammate zur Prüfung KI-erstellten Codes auf Fehler, versteckte Überschreibungen und unnötigen Tokenverbrauch am selben Tag. Die Neon-Perspektive ist ein Teilaspekt dieser Ankündigung; ein gesonderter Veröffentlichungsschritt ist hier nicht belegt.",
+      "duplicate_of": "5d2ee0690f2bf8b08a82a4b7"
+    },
+    {
+      "id": "eb9ede0bf5c5cdb71e0b7014",
+      "decision": "selected",
+      "reason": "Eigenständige öffentliche Preview einer vereinfachten Tool-Anbindung; weder die historischen Gateway-Integrationen noch das Harness-Update erfassen diesen Freigabeschritt.",
+      "item": {
+        "title": "Amazon Bedrock AgentCore: Preview vereinfacht Tool-Anbindung an den AgentCore harness",
+        "summary": "AWS startet eine öffentliche Preview, in der Administratoren externe Tools zentral einrichten und erlaubte Aktionen festlegen; Entwickler können diese laut Anbieter ohne eigene Verwaltung von Zugangsdaten oder Gateway-Ressourcen an einen AgentCore harness anbinden. Der AWS-gepflegte Katalog umfasst GitHub, Atlassian, Stripe, PagerDuty, Linear und Zapier, alternativ sind kompatible öffentliche MCP-Endpunkte möglich. Nach AWS-Angaben übernimmt AgentCore Routing, Authentifizierung und Tool-Ausführung und prüft die Freigaben bei jedem Aufruf.",
+        "category": "agents",
+        "impact": 3,
+        "date": "2026-11-29",
+        "change_type": "preview"
+      }
+    },
+    {
+      "id": "8c9565a2e448f597a229e557",
+      "decision": "selected",
+      "reason": "Der optionale privilegierte Modus ist eine neue Laufzeitfunktion und nicht mit den historisch erfassten größeren Sitzungen und schnelleren Starts gleichzusetzen.",
+      "item": {
+        "title": "Amazon Bedrock AgentCore Runtime erhält optionalen privilegierten Modus",
+        "summary": "Laut dem vorgelegten Bericht können Agenten im neuen optionalen Modus von Amazon Bedrock AgentCore Runtime Systemsoftware installieren und verschachtelte Container starten, etwa Postgres und Redis für Integrationstests. Eine privilegierte Sitzung belegt demnach ihre Instanz ausschließlich mit diesem Agenten; bestehende Agenten bleiben standardmäßig im normalen Modus.",
+        "category": "agents",
+        "impact": 3,
+        "date": "2026-11-29",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "8c950e6521b581da559d271a",
+      "decision": "duplicate",
+      "reason": "Strands-Basis, Modell- und Prompt-Vorgaben, Prompt-Caching, Kontextverwaltung, integrierte Werkzeuge und Lifecycle-Hooks sind bereits als dasselbe Harness-Update in der Historie erfasst. Der spätere Sammelbericht belegt keinen neuen Schritt.",
+      "duplicate_of": "h-8f1f0679126f668a30522541"
+    },
+    {
+      "id": "2c59beaac4f0ae31284d0cf8",
+      "decision": "selected",
+      "reason": "Eigenständige Ankündigung persistenter Kiro-Crew-Agenten; die ähnlichen Bot- und Teammate-Angebote anderer Anbieter sind keine Duplikate.",
+      "item": {
+        "title": "Kiro Crew Bots übernehmen dauerhafte Entwicklungsaufgaben mit eigenem Gedächtnis",
+        "summary": "Laut dem vorgelegten Bericht führt Kiro Crew benannte, langfristig laufende Bots für abgegrenzte Aufgaben wie Issue-Eingang, Build-Zustand, Pull-Request-Prüfungen und Release-Vorbereitung ein. Jeder Bot besitzt demnach Memory, Chat, Arbeitsprotokoll und Dashboard und unterstützt parallele Sitzungen sowie wiederkehrende Aufgaben. Für Werkzeuge außerhalb des vorgesehenen Umfangs ist eine Freigabe erforderlich.",
+        "category": "agents",
+        "impact": 4,
+        "date": "2026-11-29",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "75079c5ae8f3d9b23b3c2545",
+      "decision": "duplicate",
+      "reason": "Die kostenlose lokale Verfügbarkeit von AWS Emulator einschließlich Docker-Container, GitHub-Quellcode und versionierter Schnittstellentests ist bereits erfasst. Der ergänzende Erfahrungsbericht mit 34 Integrationstests belegt keine neue Produktentwicklung.",
+      "duplicate_of": "h-b4d4fe553cb9552abd1c3596"
+    },
+    {
+      "id": "f2b7dcb38e98810a9bc2bc28",
+      "decision": "below_threshold",
+      "reason": "Die Developer Preview ist eine allgemeine Python-SDK-Neuerung. Der vorgelegte Eintrag belegt keine spezifische KI- oder Agentenfunktion; Typisierung, Async-Unterstützung und dienstbezogene Pakete allein reichen für das AI-Briefing nicht aus."
+    },
+    {
+      "id": "6044625e63aa3b34bdb227f0",
+      "decision": "duplicate",
+      "reason": "Die Veröffentlichung von llm-glm zur Nutzung von GLM-5.4 in LLM sowie die noch fehlende Unterstützung durch llm-zai sind bereits mit demselben Willison-Beitrag erfasst.",
+      "duplicate_of": "h-36e235862da93c9d1ad9c653"
+    },
+    {
+      "id": "5ac53f094f70dcbc36930a5b",
+      "decision": "duplicate",
+      "reason": "Die Canvas-Ankündigung mit MAI Image 2.7 Flash als interaktivem Arbeitsbereich für Bilder ist bereits auf Grundlage derselben Microsoft-Quelle erfasst.",
+      "duplicate_of": "h-6af6426359d5fbed05127b0c"
+    },
+    {
+      "id": "4befb10112ea3d29cb94f95d",
+      "decision": "duplicate",
+      "reason": "Dragon Copilot Transcribe auf Basis von MAI Transcribe 2 einschließlich der Herstellerangaben zu zehn Millionen Patientenkontakten und halbierten Fehlerraten wurde bereits aus derselben Quelle gemeldet.",
+      "duplicate_of": "h-0217fa539056fb0581e230a0"
+    },
+    {
+      "id": "7c285c7cd07fb049ab2b66c6",
+      "decision": "duplicate",
+      "reason": "Der Start von Maple Work mit Computerbedienung, Datei-, App- und Browserzugriff sowie Agent Client Protocol ist bereits erfasst. Die ergänzende Herstellerdarstellung zur begrenzten Informationsweitergabe ist eine weitere Perspektive derselben Einführung, kein neuer Entwicklungsschritt.",
+      "duplicate_of": "h-201bad6f58c7850202ad125d"
+    },
+    {
+      "id": "21d9997be76a03ab4e587d8b",
+      "decision": "below_threshold",
+      "reason": "Der Cloud-Agent ist ein eigenständiges geplantes Produkt und kein Duplikat der Maple-Finanzierung oder des Desktop-Starts. Belegt ist jedoch nur die allgemeine Entwicklungsabsicht, ohne Verfügbarkeit, Starttermin oder konkretisierten Funktionsumfang über das Weiterarbeiten bei ausgeschaltetem Computer hinaus; das reicht hier nicht für eine eigenständige Meldung."
+    },
+    {
+      "id": "c8db4d50d1c9fb04061b3834",
+      "decision": "duplicate",
+      "reason": "Der regionale Rollout von Muse in Instagram-DMs und die Funktionen für gespeicherte Beiträge einschließlich Zustimmungs- und Rücknahmemöglichkeiten sind bereits erfasst.",
+      "duplicate_of": "h-d412d8a450f65f41a6a79f5d"
+    },
+    {
+      "id": "2a0f305ee8507cfba79e126a",
+      "decision": "duplicate",
+      "reason": "Der begrenzte Rollout der kombinierten Chat-und-Work-Oberfläche an Pro-Nutzer ist bereits gemeldet. Auch das für Dezember angekündigte gemeinsame Kontingent und die Ausnahme für Instant-Chats sind historisch erfasst; der vorgelegte Bericht belegt keinen weiteren Freigabeschritt.",
+      "duplicate_of": "h-319f1525b763db3459cfddf2"
+    },
+    {
+      "id": "d8dc9146f12d812107afdabf",
+      "decision": "duplicate",
+      "reason": "Die allgemeine Verfügbarkeit von Word, Excel und PowerPoint innerhalb von Copilot samt anschließender Bearbeitbarkeit der Dateien in Office ist bereits anhand desselben Ars-Technica-Berichts erfasst.",
+      "duplicate_of": "h-6131cd866c036ff33736beef"
+    },
+    {
+      "id": "e573aa53b1b6ea2d8a140778",
+      "decision": "duplicate",
+      "reason": "Die Ankündigung des persistenten Copilot Autopilot mit Copilot Credits, Agenten-IDs, Berechtigungen, Aktivitätsprotokollen und menschlichen Freigaben wurde bereits ressortübergreifend im Enterprise-Bereich erfasst. Neue Preise oder eine neue Verfügbarkeitsstufe sind nicht belegt.",
+      "duplicate_of": "h-baf589d6f8fff1019efc4def"
+    },
+    {
+      "id": "45fab7cc46d17afbf8183a90",
+      "decision": "duplicate",
+      "reason": "Die künftig vorgesehene Einbindung persönlicher Autopilot-Agenten in Copilot Workspaces ist bereits aus demselben Bericht erfasst. Eine inzwischen verfügbare Integration wird nicht belegt.",
+      "duplicate_of": "h-fc8f490a204ac9d3d4b3303a"
+    },
+    {
+      "id": "9d83538d2201359267325578",
+      "decision": "duplicate",
+      "reason": "Dieselbe Beta für als Desktop-Apps installierbare Claude Artifacts ist bereits erfasst. Die zusätzlichen Angaben zu Betriebssystemen und Berechtigungsstufen beschreiben Teilfunktionen dieses Starts, keinen neuen Freigabeschritt.",
+      "duplicate_of": "h-44875fba7f2499fbc2a4ce7b"
+    },
+    {
+      "id": "e24b38281675ac1d8f23141e",
+      "decision": "held",
+      "reason": "Die Historie erfasst bereits eine gestartete Google-Meet-Beta von Claude Meetings. Der Kandidat beschreibt dagegen eine erst bevorstehende Beta für Google Meet und Microsoft Teams; ob die Teams-Unterstützung eine eigenständige neue Ankündigung ist, lässt sich anhand der vorgelegten Angaben nicht sicher abgrenzen."
+    },
+    {
+      "id": "9bd71650ad7c50d8960b8524",
+      "decision": "duplicate",
+      "reason": "Die Beta für gemeinsame visuelle Planung in kostenpflichtigen Claude-Tarifen einschließlich der Nutzung in Meetings ist bereits unter Claude Whiteboards erfasst. Die abweichende Singularbezeichnung belegt keine neue Entwicklung.",
+      "duplicate_of": "h-a4665080288aec30ee8efd58"
+    },
+    {
+      "id": "82d09002085a8899bc2a2481",
+      "decision": "duplicate",
+      "reason": "Der Beta-Start von Claude Sheets für kollaborative Tabellen in kostenpflichtigen Tarifen ist bereits erfasst; der Kandidat nennt keinen zusätzlichen Freigabeschritt.",
+      "duplicate_of": "h-2cf1165b3700631e9e6bdccd"
+    },
+    {
+      "id": "f611575acd53b48badb042e6",
+      "decision": "duplicate",
+      "reason": "Umbenennung von Claude Dashboards in Claude Data und allgemeine Verfügbarkeit sind bereits Gegenstand des Historieneintrags.",
+      "duplicate_of": "h-237bc3cd626984acfa1550a9"
+    },
+    {
+      "id": "14bbeb8b869cb0a431a1abb2",
+      "decision": "duplicate",
+      "reason": "Das Öffnen vollständiger Drittanbieter-Anwendungen innerhalb von Claude über interaktive Konnektoren ist bereits erfasst. Weitere Partnernamen, Ansichten und Rechtekontrollen ergänzen dieselbe Ankündigung; ein eigenständiger neuer Beta- oder GA-Schritt wird nicht ausgewiesen.",
+      "duplicate_of": "h-090c029e0f093f22e082e321"
+    },
+    {
+      "id": "bd2db76411966a6b81832daf",
+      "decision": "held",
+      "reason": "Die Historie beschreibt bereits eine veröffentlichte lokale MCP-Anbindung für dieselben vier Creative-Cloud-Anwendungen. Der Kandidat nennt dagegen eine erst für Anfang 2027 geplante private Beta; ob dies eine andere Integration oder eine abweichende Darstellung desselben Ereignisses ist, bleibt unklar."
+    },
+    {
+      "id": "a0d9f4fb1104d3bd5a3f498d",
+      "decision": "duplicate",
+      "reason": "Always-on Agents für wiederkehrende Kreativaufgaben im Hintergrund sind bereits als Preview erfasst. Der geplante Beta-Termin und zusätzliche Bedienungsdetails konkretisieren diese Ankündigung, belegen aber keinen erfolgten Beta-Start.",
+      "duplicate_of": "h-ec8f81fe1fa13d942ab044db"
+    },
+    {
+      "id": "45c9575a16987e294abe368d",
+      "decision": "duplicate",
+      "reason": "Die Beta von Firefly Design mit einer gemeinsamen Arbeitsfläche für Bildbearbeitung, Illustration, Animation und 3D ist bereits erfasst.",
+      "duplicate_of": "h-47b524987778d9f40142eb97"
+    },
+    {
+      "id": "0006685f79651f8ca3d9184c",
+      "decision": "duplicate",
+      "reason": "Der Rollout von Gemini 4 Neon für Workspace-Kunden in der Gemini-App ist bereits ressortübergreifend erfasst. Auch der ergänzende Herstellerbericht über einen API-Nutzungsrekord steht bereits separat in der Historie und begründet keine neue Meldung.",
+      "duplicate_of": "h-c2c05f6091db3b0268a47edd"
+    },
+    {
+      "id": "9d500a7df407b26ed316bf3f",
+      "decision": "duplicate",
+      "reason": "Die Beta für installierbare Claude Artifacts auf allen Tarifen einschließlich Konnektoren und Benachrichtigungen ist bereits vollständig in der Historie erfasst.",
+      "duplicate_of": "h-44875fba7f2499fbc2a4ce7b"
+    },
+    {
+      "id": "cbc0a43fe8ce8db1113732c9",
+      "decision": "duplicate",
+      "reason": "Dasselbe aibrush-Projekt mit Python-Pinselsimulation, Strichjournal, Zeitraffer und Höhenkarten wurde bereits aus derselben Quelle aufgenommen; ein weiterer Entwicklungsschritt ist nicht belegt.",
+      "duplicate_of": "h-87e46e6373e8d8fb939195f9"
+    },
+    {
+      "id": "098f38839356b1084cdc11dc",
+      "decision": "held",
+      "reason": "Die Historie enthält bereits Platz eins bei Artificial Analysis und Kosten von ungefähr 35 Dollar je 1.000 Bilder für MAI Image 2.7. Der Kandidat bezeichnet die Angaben als neue Evaluation, belegt aber nicht, ob sie über die dort wiedergegebenen Herstellerangaben hinaus einen eigenständigen Evaluationsschritt darstellen."
+    },
+    {
+      "id": "64b8cb1b732ca43da0373928",
+      "decision": "duplicate",
+      "reason": "Der kostenlose Hydrogen-gestützte Tasks-Rollout in sechs Ländern samt Telefonaufgaben ist bereits erfasst. Textnachrichten werden hier als Teilfunktion desselben Updates beschrieben, nicht als gesonderter neuer Rollout.",
+      "duplicate_of": "h-37f286d243b41a02cf67a7a6"
+    },
+    {
+      "id": "99691205d6a6c32acb93ca70",
+      "decision": "below_threshold",
+      "reason": "Fock Ball ist eine einzelne Entwicklerdemonstration mit KI-Kommentierung und Nachrichtenredaktion. Eine neue allgemein nutzbare Funktion, Veröffentlichung oder belastbare Evaluation ist nicht belegt."
+    },
+    {
+      "id": "daaf02ed0c5912cb1a7e256b",
+      "decision": "selected",
+      "reason": "Der interaktive Panorama-Viewer ist eine konkrete neue OpenRouter-Funktion und weder durch frühere Routing-Updates noch durch Modellfreigaben in der Historie abgedeckt.",
+      "item": {
+        "title": "OpenRouter ergänzt 360-Grad-Viewer und zeigt HY-World 2.1 Panorama",
+        "summary": "Laut Bericht können OpenRouter-Modellseiten generierte Panoramen mit interaktivem Rundumblick, voller Auflösung und einer Kontrolle der Übergangsnaht darstellen. Die Demonstration nutzt Tencents HY-World 2.1 Panorama für 360-mal-180-Grad-Bilder; OpenRouter nennt für das gezeigte Schneenachtmotiv 97 Sekunden Generierungszeit und 0,77 US-Dollar Kosten.",
+        "category": "tools",
+        "impact": 2,
+        "date": "2026-11-30",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "43237bced3687561ed18bb1b",
+      "decision": "below_threshold",
+      "reason": "Der Kandidat beschreibt einen Prompting-Leitfaden und Anwendungsempfehlungen für regionale Stimmen. Eine neue Freigabe von GPT-Live oder Prompt-to-Voice beziehungsweise eine Änderung der genannten Zugangs- und Datenschutzbedingungen ist nicht belegt."
+    },
+    {
+      "id": "1f169e8af43d728135ee6a5d",
+      "decision": "below_threshold",
+      "reason": "Die Aufnahme eines einzelnen Kurzfilms in Higgsfield Selected und die zugehörige Hersteller-Fallstudie belegen keine neue Produktfunktion oder eigenständige technische Evaluation."
+    },
+    {
+      "id": "dd739904343badd72c93f382",
+      "decision": "selected",
+      "reason": "Die angekündigte CapCut-Integration von Seed Audio 1.5 bringt einen konkreten neuen Audioproduktionsumfang; sie ist von den vorhandenen Seedance-Videomeldungen getrennt und ausdrücklich noch nicht verfügbar.",
+      "item": {
+        "title": "CapCut kündigt Seed Audio 1.5 für getrennt bearbeitbare Audiospuren an",
+        "summary": "CapCut kündigt Seed Audio 1.5 an, das nach Anbieterangaben bis zu sechs Minuten Dialog, Atmosphäre, Geräusche und Musik gemeinsam erzeugen und anschließend einzeln bearbeitbare, zeitlich anpassbare Spuren liefern soll. Außerdem verspricht der Anbieter Synchronisation in 30 Sprachen unter Erhalt von Stimme und Emotion. Die Integration ist als „coming soon“ angekündigt; eine bereits erfolgte Freigabe ist nicht belegt.",
+        "category": "tools",
+        "impact": 3,
+        "date": "2026-11-27",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "6da632195addc1fe7e0b7764",
+      "decision": "selected",
+      "reason": "Die Veröffentlichung von Aure v2 für bestehende Deep-Voice-Kunden ist ein konkretes, bislang nicht erfasstes Produktupdate; die behauptete Latenzverbesserung wird als Herstellerangabe ausgewiesen.",
+      "item": {
+        "title": "DeepL veröffentlicht Aure v2 für bestehende Deep-Voice-Kunden",
+        "summary": "DeepL hat Aure v2 laut Enterprise Times für bestehende Deep-Voice-Kunden veröffentlicht. Das Modell übersetzt direkt zwischen gesprochenen Sprachen statt über getrennte Schritte für Transkription, Übersetzung und Spracherzeugung. Laut Hersteller sinkt die mediane Übersetzungsverzögerung gegenüber dem Vorgängermodell um 50 Prozent.",
+        "category": "tools",
+        "impact": 3,
+        "date": "2026-11-30",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "46a9a25bc15b39a81f39fb54",
+      "decision": "duplicate",
+      "reason": "Die allgemeine Verfügbarkeit von Microsoft IQ einschließlich Work IQ auf der Ignite ist bereits mit demselben Datum und Funktionsumfang erfasst.",
+      "duplicate_of": "h-a211fa5768d6ce2de1b406aa"
+    },
+    {
+      "id": "bbf81dc70c1e89e46fd8bd7a",
+      "decision": "duplicate",
+      "reason": "Acht allgemein verfügbare Workspace-MCP-Server, gwscli und das kostenlose Kontingent von 5.000 Anfragen täglich je Produkt sind bereits erfasst.",
+      "duplicate_of": "h-9f248263fb881e5068f8f013"
+    },
+    {
+      "id": "7ff8474e15a7a4f2cb7a83bc",
+      "decision": "held",
+      "reason": "OCRia-nano-1 ist mit Veröffentlichung und CPU-Leistungsangabe bereits in h-f63615cd262372611bb0f4e4 erfasst. OCRia-1 erscheint zudem in h-ccfa8bd07dc28a961b24b07e als bereits vorgestelltes Modell bei einer späteren Ollama-Integration. Ob der Kandidat eine eigenständige neue Veröffentlichung von OCRia-1 oder einen zusammenfassenden Rückblick beschreibt, lässt sich aus den vorgelegten Angaben nicht eindeutig abgrenzen; die zusätzliche Lizenzangabe belegt keinen neuen Veröffentlichungsschritt."
+    },
+    {
+      "id": "62d4ed54b92423cb2f2fd3f2",
+      "decision": "duplicate",
+      "reason": "Indra OCR 1.2 unter Apache 2.0 samt CTC-Modellgröße und Herstellerangabe von 50 Millisekunden pro Seite auf 32 CPU-Kernen ist bereits ressortübergreifend erfasst.",
+      "duplicate_of": "h-11cff7089de6d67466775121"
+    },
+    {
+      "id": "6c17b0b9f37e6dd3cf02fe33",
+      "decision": "duplicate",
+      "reason": "Dieselbe MIT-CSAIL-Arbeit ist bereits mit der Übertragung auf zwei- bis 64-mal längere Aufgaben und der berichteten Verbesserung von Qwen3.8-27B um 26,9 Prozent erfasst.",
+      "duplicate_of": "h-9b7c145148c6ea149e96e8b7"
+    },
+    {
+      "id": "de8ea1c14e7f073e716c5a15",
+      "decision": "duplicate",
+      "reason": "Die allgemeine Verfügbarkeit von MCP Tasks ist bereits erfasst. Auch Skills over MCP ist in h-52f78ec19247ac9adb97ffbe als öffentliche Beta dokumentiert, die angekündigte Dateiübergabe in h-f610e3d223a8e41461f370de; der Sammelkandidat belegt keinen weiteren Freigabeschritt.",
+      "duplicate_of": "h-bc8b9431dc88ad16e97c0df4"
+    },
+    {
+      "id": "5155015bc450ce785722c365",
+      "decision": "duplicate",
+      "reason": "Der Start von Epochal und Time Portal für das Training von Prognoseagenten ist einschließlich des berichteten Archivumfangs bereits erfasst. Die zusätzlich erwähnte berichtete Investition begründet keinen gesondert belegten neuen Entwicklungsschritt.",
+      "duplicate_of": "h-99bbe63bf52348f31d9312bf"
+    },
+    {
+      "id": "b82f34fb97b5d3d1de4e9db0",
+      "decision": "held",
+      "reason": "h-673ed08eedacec494fa2cf6c erfasst bereits das Update von Astra for Law auf GPT-6.2 Astra und den erweiterten juristischen Suchindex. Der Kandidat beschreibt dagegen allgemein eine Indexintegration und ergänzt einen Artificial-Analysis-Vergleich; aus den Angaben geht nicht eindeutig hervor, ob dieser eine eigenständige neue Evaluation oder eine weitere Perspektive derselben Ankündigung ist."
+    },
+    {
+      "id": "eee54a41f9307c8ac9f891e7",
+      "decision": "duplicate",
+      "reason": "Die SemiAnalysis-Stichprobe mit 1,8 Prozent ungecachten Anfragen und ungefähr 15 Prozent der Ausgaben ist bereits erfasst, einschließlich der Einschränkung auf die untersuchte Stichprobe.",
+      "duplicate_of": "h-f8f2a021c1b922a9a2205973"
+    },
+    {
+      "id": "be4a97c592e121e034e8e184",
+      "decision": "held",
+      "reason": "h-d4f0df62c9cdd65c84eef14d erfasst bereits Zyphras Forschung zu hierarchischer Sparse Attention und weist die Geschwindigkeitsvorteile als Performance-Modell statt gemessener End-to-End-Beschleunigung aus. Der Kandidat nennt weitere Leistungswerte, belegt aber weder ein anderes Verfahren noch einen neuen Mess- oder Veröffentlichungsschritt; die historische Abgrenzung bleibt unklar."
+    },
+    {
+      "id": "260a00ddd0a4b8ed0bbdece7",
+      "decision": "selected",
+      "reason": "Neues konkretes Workflow-Beispiel in claude-quickstarts; weder die historischen Gedächtnisexperimente noch die selbst gehostete Managed-Agents-Beta decken diese Veröffentlichung ab.",
+      "item": {
+        "title": "Anthropic veröffentlicht Knowledge Wiki für Managed Agents in claude-quickstarts",
+        "summary": "Laut DailyCited hat Anthropic ein MIT-lizenziertes Knowledge-Wiki-Beispiel in claude-quickstarts ergänzt, das Dokumente in eine Markdown-Wissensbasis mit Quellen, Konfliktmarkierungen und Zeitstempeln überführt. Der Workflow setzt Managed Agents voraus und soll Antworten ohne erneutes Durchsuchen der Ausgangsdokumente ermöglichen; standardmäßig ist Haiku 5.5 vorgesehen, das Modell lässt sich austauschen.",
+        "category": "agents",
+        "impact": 3,
+        "date": "2026-11-29",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "181eb6713c6878fa476da995",
+      "decision": "selected",
+      "reason": "Eigenständiges verwaltetes Antwortwerkzeug mit Suchplanung und Quellenverweisen. Es unterscheidet sich von der separat beschriebenen Web Search API durch seine synthetisierten Antworten und den Zugriff über AgentCore Gateway.",
+      "item": {
+        "title": "Amazon Bedrock AgentCore Web Answer liefert Antworten mit Quellen",
+        "summary": "Laut dem Bericht nimmt Amazon Bedrock AgentCore Web Answer eine natürlichsprachliche Frage entgegen, plant selbstständig Websuchen und liefert mit einem Aufruf eine synthetisierte Antwort mit Quellenverweisen. Das Werkzeug unterstützt Domain-Positiv- und Negativlisten sowie Veröffentlichungsdatumsfilter und ist über MCP und AgentCore Gateway zunächst in US East in Nord-Virginia verfügbar.",
+        "category": "agents",
+        "impact": 3,
+        "date": "2026-11-29",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "11d59e6da27ea59f832e932c",
+      "decision": "selected",
+      "reason": "Eigenständige Such-API mit direktem SDK- und CLI-Zugriff sowie eigenem Preismodell. Anders als Web Answer liefert sie Suchergebnisse statt synthetisierter Antworten und benötigt kein AgentCore Gateway.",
+      "item": {
+        "title": "Amazon Bedrock AgentCore Web Search API startet ohne Gateway-Pflicht",
+        "summary": "Laut dem Bericht liefert die Amazon Bedrock AgentCore Web Search API gerankte Suchergebnisse mit Textauszügen, Titeln, URLs und Veröffentlichungszeiten statt einer fertigen Antwort. Die API lässt sich direkt über SDK oder CLI nutzen, verwendet IAM und benötigt kein AgentCore Gateway; der genannte Preis beträgt in sechs Regionen sieben US-Dollar je 1.000 Suchanfragen.",
+        "category": "tools",
+        "impact": 3,
+        "date": "2026-11-29",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "c899da90e7790dda87ea2916",
+      "decision": "selected",
+      "reason": "Konkrete Erweiterung der DynamoDB-Vektorsuche um zusätzliche Filteroperatoren; eigenständiges Produktupdate innerhalb der Sammelquelle und keine Entsprechung in der vorgelegten Historie.",
+      "item": {
+        "title": "Amazon DynamoDB Vector Search erhält komplexere Inline-Filter",
+        "summary": "Laut dem Bericht unterstützt Amazon DynamoDB Vector Search zusätzlich zu Gleichheitsprüfungen nun numerische Bereiche, IN-Listen, Attributexistenz sowie AND, OR und NOT. Die Filter greifen während der Suche und können RAG-Ergebnisse etwa auf bestimmte Dokumentkategorien und Veröffentlichungszeiträume eingrenzen.",
+        "category": "tools",
+        "impact": 3,
+        "date": "2026-11-29",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "1aaebad071afbf89c4ad43f3",
+      "decision": "duplicate",
+      "reason": "Der Pilotstart von Private Inference mit ersten Unternehmenskunden und der Ausbau der Rechenkapazität sind bereits anhand desselben Berichts erfasst. Kein neuer Verfügbarkeitsschritt.",
+      "duplicate_of": "h-65deebbf6ced149532921c01"
+    },
+    {
+      "id": "85db6cbbe0b1ba6f215428f2",
+      "decision": "duplicate",
+      "reason": "Die Integration von Claude Mythos 5.2 in Claude Security einschließlich des Enterprise-Zugangs ohne Cyber-Verification-Mitgliedschaft ist bereits erfasst. Die zusätzlich erwähnten Produktfunktionen haben kein separat belegtes Veröffentlichungsdatum.",
+      "duplicate_of": "h-20adb7543296df10bf8ff99d"
+    },
+    {
+      "id": "f2d2ad7e83a26c5341f33ce9",
+      "decision": "duplicate",
+      "reason": "Die Ausweitung von Preserved Thinking auf sämtliche Claude-API-Konten am 9. November ist bereits mit derselben Herstellerquelle erfasst.",
+      "duplicate_of": "h-7b149b75ec8f81a9cea9df89"
+    },
+    {
+      "id": "85237355fb779940d665e853",
+      "decision": "duplicate",
+      "reason": "Die Ankündigung von MAI Cyber 2 Flash und Microsofts CyberGym-E2E-Vergleich mit GPT-6 Astra bei weniger als zwei Prozent der Aufgabenkosten sind bereits erfasst.",
+      "duplicate_of": "h-c251e64530836d1a6268af88"
+    },
+    {
+      "id": "56f977973fa86981d0f7cfb6",
+      "decision": "duplicate",
+      "reason": "ShellBench und seine Zuverlässigkeits- und Sicherheitsbefunde sind bereits ressortübergreifend erfasst, einschließlich der Sicherheitsfehlerquote von 15,7 Prozent und der Unterschiede zwischen Harnesses. Die ergänzende Einordnung der Testgrenzen ist kein neues Forschungsereignis.",
+      "duplicate_of": "h-4e0fa680a12788dc6a6e1ece"
+    },
+    {
+      "id": "604f30bebb62da5cbeeb4ae1",
+      "decision": "duplicate",
+      "reason": "Dieselbe NCSC-Warnung zu Vorfällen seit September, beschleunigter Ausnutzung bekannter Sicherheitsmängel und weiterhin wirksamen grundlegenden Schutzmaßnahmen ist anhand desselben TechCrunch-Berichts bereits erfasst.",
+      "duplicate_of": "h-ed785efb261b91480f54ebfd"
+    },
+    {
+      "id": "a6a944c30b2c910363c807d2",
+      "decision": "duplicate",
+      "reason": "Die Siren-Evaluation mit mehr als 1.700 Szenarien, Sandbox-Grenzverletzungen und kombinierten Gegenmaßnahmen ist bereits erfasst. Der später datierte heise-Bericht beschreibt keinen neuen Test- oder Veröffentlichungsschritt.",
+      "duplicate_of": "h-c7ebadd518897478484437ac"
+    },
+    {
+      "id": "3ad3ea15cabb333249422b97",
+      "decision": "duplicate",
+      "reason": "Die BSI-Warnung vor Artex und Agentic Offensive Frameworks sowie die Empfehlungen aus dem begleitenden heise-security-PRO-Talk sind anhand desselben Artikels bereits erfasst.",
+      "duplicate_of": "h-5d7b5d8acf1227b415c2772d"
+    },
+    {
+      "id": "19e0752a9140a96be650089d",
+      "decision": "duplicate",
+      "reason": "Die Veröffentlichung des offenen Robotik-Sicherheitsbenchmarks ASIMOV-Jailbreak ist bereits erfasst. Abweichende Angaben zu Prompt-Anzahl und Hersteller-Testwerten belegen keinen eigenständigen neuen Veröffentlichungsschritt.",
+      "duplicate_of": "h-02be0a12de318c2fad80d8f6"
+    },
+    {
+      "id": "a3d66448393d321dc5fdb72f",
+      "decision": "duplicate",
+      "reason": "Amazons Bericht über die von Cairn-Agenten entdeckte Path-Traversal-Zero-Day-Lücke in einer medizinischen KI-Anwendung und den anschließenden Root-Zugriff ist bereits erfasst. Die spätere Ars-Berichterstattung und zusätzliche Ablaufdetails begründen kein neues Angriffsereignis.",
+      "duplicate_of": "h-c1d4016bf4d7add5c2b49100"
+    },
+    {
+      "id": "33aaa381753fc93f8afc7dfe",
+      "decision": "duplicate",
+      "reason": "Dieselbe von Palo Alto Networks berichtete Cairn-Kampagne mit 25 Operationen gegen mindestens 19 Organisationen und mindestens zehn Kompromittierungen ist bereits erfasst. Weitere berichtete Folgen bilden keinen eigenständigen Entwicklungsschritt.",
+      "duplicate_of": "h-a349e7ee312433788a8b0cbc"
+    },
+    {
+      "id": "a4fd767a7f206fe971ae9c9e",
+      "decision": "duplicate",
+      "reason": "Das Canary-Experiment mit rund zwei Millionen präparierten Prompts, drei mutmaßlich kompromittierten Anbietern und Verstößen gegen Zero Data Retention ist bereits erfasst. Die ausführlichere Darstellung von HD Moores Untersuchung und der Schlüsselverwendung beschreibt keinen neuen Untersuchungsschritt.",
+      "duplicate_of": "h-21aeee4c72a328655186ee81"
+    },
+    {
+      "id": "32f1d51440ae22cecc5a257f",
+      "decision": "duplicate",
+      "reason": "Der Ars-Nachtrag zu Kundenwarnungen, abgerufenen Canary-URLs und der entfernten Zero-Data-Retention-Kennzeichnung bei MiniMax-Endpunkten ist bereits mit denselben beteiligten Wiederverkäufern erfasst.",
+      "duplicate_of": "h-a012cf55ac0850b611fe78be"
+    },
+    {
+      "id": "c14c3ad8890b6bb344e38234",
+      "decision": "duplicate",
+      "reason": "Die vierwöchige formale Verifikation zentraler Signal-Sicherheitseigenschaften mit AlphaProof Code samt veröffentlichten Beweisartefakten ist bereits erfasst. Der Folgebericht liefert Einschränkungen und Einordnung, aber keinen neuen Forschungsmeilenstein.",
+      "duplicate_of": "h-d7274d33c6714420a4472496"
+    },
+    {
+      "id": "4d3d2dbb054df390ad31e88b",
+      "decision": "duplicate",
+      "reason": "Dieselbe Claroc-Untersuchung zu mehr als 35.000 über passive DNS-Daten auffindbaren Grok-Build-Apps einschließlich der widersprüchlichen Standardfreigaben und der 24 entfernten SpaceXSI-Apps ist bereits erfasst.",
+      "duplicate_of": "h-8d10a199b9566c6a24ee3d86"
+    },
+    {
+      "id": "d3417ecc47582a48bb2258bf",
+      "decision": "duplicate",
+      "reason": "Die Public Preview des Sammelstarts von AI Scan for repositories für bis zu 20 Repositories ist bereits ausdrücklich erfasst; es handelt sich nicht um einen weiteren Preview- oder GA-Schritt.",
+      "duplicate_of": "h-09343f6edd5e04ffcf5eb563"
+    },
+    {
+      "id": "5e10d5e8e127dfcce29b88d8",
+      "decision": "duplicate",
+      "reason": "Die Ergebnisse des MDASH-Piloten mit sechs Open-Source-Projekten, 99 privaten Berichten sowie 55 behobenen Problemen und 14 veröffentlichten Korrekturen zum 15. November sind bereits erfasst.",
+      "duplicate_of": "h-a222589187da1d05c813bc19"
+    },
+    {
+      "id": "9e1f2228f1e5adb01f2af5e0",
+      "decision": "duplicate",
+      "reason": "Die angekündigten geprüften KI-Sicherheitsscans und GitHub Copilot Max für Alumni des GitHub Secure Open Source Fund einschließlich künftiger Förderrunden sind bereits als eigener Schritt erfasst.",
+      "duplicate_of": "h-e3e3d66cfc483ec91f07b7b4"
+    },
+    {
+      "id": "5d153f45a1b0fe7ab845dbd1",
+      "decision": "duplicate",
+      "reason": "OpenAIs behauptete Validierung von 948 Linux-Kernel-Schwachstellen samt erzeugten Patches ist bereits erfasst. Die nun genannte Modellbezeichnung GPT-6 Cyber belegt weder einen weiteren Durchlauf noch neue Validierungs- oder Patch-Ergebnisse.",
+      "duplicate_of": "h-4f7b5301298a86b992ff8800"
+    },
+    {
+      "id": "9ffea4d5267dcec18eed053e",
+      "decision": "duplicate",
+      "reason": "Die Siren-Studie mit mehr als 1.700 Szenarien, 21 bis 32 Prozent Sandbox-Grenzüberschreitungen und deren Reduktion durch explizite Regeln auf ungefähr zwei Prozent oder weniger ist einschließlich der Nutzung für Claude Code bereits erfasst.",
+      "duplicate_of": "h-3b401e327c555d195f9955c3"
+    },
+    {
+      "id": "1a3ab6dd75d90250364197bc",
+      "decision": "duplicate",
+      "reason": "Die Vorstellung von PosteriorBench zur Bewertung von Methoden für seltenes Modellverhalten ist mit derselben Quelle und demselben Datum bereits erfasst. Neue Ergebnisse enthält der Kandidat nicht.",
+      "duplicate_of": "h-da2f68449b549b3ef319ffbe"
+    },
+    {
+      "id": "5ea3b58d4333db8a946ac180",
+      "decision": "duplicate",
+      "reason": "Die Entfernung des Nutzer-Hashings, die Veröffentlichung von 95.789 Telemetrieereignissen und die referierte unabhängige Prüfung sind bereits Bestandteil des Historieneintrags.",
+      "duplicate_of": "h-33db0bfb00b15e71b5010cc2"
+    },
+    {
+      "id": "0818639bac57bc56e7108978",
+      "decision": "duplicate",
+      "reason": "Astras Preparedness-Einstufung als High bei KI-Selbstverbesserung ist bereits in der ressortübergreifenden Meldung zur Modellveröffentlichung enthalten. Der ergänzende RSI-Index begründet hier keine eigenständige Entwicklung, sondern eine weitere Perspektive auf dieselbe Ankündigung.",
+      "duplicate_of": "h-fb04947e9526ce5ef5c8e2a9"
+    },
+    {
+      "id": "72b65e08b590f77e46a20590",
+      "decision": "below_threshold",
+      "reason": "Der Kandidat beschreibt einen Leitfaden und Konfigurationsempfehlungen für Codex Security. Eine neue Produktfunktion, Verfügbarkeitsstufe oder ein neues Sicherheitsergebnis ist im vorgelegten Material nicht belegt."
+    },
+    {
+      "id": "fbfbd5461a792625d5cf601b",
+      "decision": "duplicate",
+      "reason": "Der Preprint von Stephen Morris und Kollegen sowie die vorgeschlagenen Anreize gegen Sandbagging sind bereits mit derselben Quelle und demselben Veröffentlichungsdatum erfasst.",
+      "duplicate_of": "h-b01ff2ed9a95e5950e73c466"
+    },
+    {
+      "id": "df9e9d56c15343eda802b693",
+      "decision": "duplicate",
+      "reason": "Elad Hazans Forschungsvorschlag mit wechselnden Solver- und Auditor-Rollen, Sanktionen und zusätzlicher Kontrolle der Auditoren ist bereits gesondert in der Historie enthalten.",
+      "duplicate_of": "h-fc1df9d0093909416113596d"
+    },
+    {
+      "id": "da710ffa9580b70dc309c8cf",
+      "decision": "selected",
+      "reason": "Der Start eines Verzeichnisses samt Validator für Agenten-Skills ist eine eigenständige neue Entwicklung ohne Entsprechung in der vorgelegten Historie.",
+      "item": {
+        "title": "Skillland startet Verzeichnis und Sicherheitsprüfung für Agenten-Skills",
+        "summary": "Laut Bericht ist Skillland am 29. November auf Product Hunt mit einem Verzeichnis und einem Validator für SKILL.md-Dateien gestartet; das Angebot richtet sich an Skills für Claude Code, Codex und Cursor. Die wiedergegebenen Produktangaben nennen 4.462 bewertete installierte Skills, 58 dokumentierte Prüfungen sowie eine quelloffene CLI und GitHub Action.",
+        "category": "security",
+        "impact": 3,
+        "date": "2026-11-29",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "132cf50ed696853a5961bc4c",
+      "decision": "selected",
+      "reason": "Die Developer Preview zur dauerhaften Orchestrierung isolierter MicroVM-Aufgaben ist ein eigenständiger neuer Veröffentlichungsschritt mit konkretem Bezug zu nicht vertrauenswürdigem und agentengeneriertem Code.",
+      "item": {
+        "title": "AWS Lambda Durable Functions orchestrieren AWS Lambda MicroVMs in Developer Preview",
+        "summary": "Laut Bericht kann eine SDK-Erweiterung für TypeScript und Python MicroVMs starten und Aufgaben darin als dauerhafte Operationen mit Checkpoints, Wiederholungen und paralleler Ausführung bearbeiten. Als Einsatzgebiete nennt die Quelle CI/CD, Sicherheitsscanner und Softwarefabriken mit nicht vertrauenswürdigem oder agentengeneriertem Code. Die Erweiterung befindet sich in der Developer Preview und ist noch nicht für die Produktion vorgesehen.",
+        "category": "security",
+        "impact": 3,
+        "date": "2026-11-29",
+        "change_type": "preview"
+      }
+    },
+    {
+      "id": "3367d5046ce2f13f19485791",
+      "decision": "below_threshold",
+      "reason": "Die zusätzliche x86-Unterstützung ist eine eigenständige Infrastrukturaktualisierung, belegt hier aber weder eine neue KI-spezifische Funktion noch eine veränderte Sicherheitsgarantie. Für eine separate Meldung im AI-Briefing ist der vorgelegte Neuigkeitswert zu gering."
+    },
+    {
+      "id": "5e6f525fbd9ea2b53815286e",
+      "decision": "selected",
+      "reason": "Nitro Sandboxes sind eine eigenständige neue Isolationsfunktion für Agenten- und Code-Workloads auf EKS, ECS und EC2; sie sind nicht mit der separaten Lambda-SDK-Preview gleichzusetzen.",
+      "item": {
+        "title": "AWS Nitro Sandboxes isolieren Agenten auf Amazon EKS, Amazon ECS und Amazon EC2",
+        "summary": "Laut Bericht kapseln AWS Nitro Sandboxes einzelne EKS-Pods, ECS-Tasks oder eigenständige VM-Workloads in leichtgewichtigen, vom Nitro Hypervisor verwalteten VMs. AWS stellt dies als Schutz für gemeinsam betriebene KI-Agenten und LLM-generierten Code dar. Zusätzliche Sandbox-Gebühren fallen laut Quelle nicht an; die zugrunde liegenden EC2-Instanzen müssen jedoch selbst verwaltet werden.",
+        "category": "security",
+        "impact": 4,
+        "date": "2026-11-29",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "f6ef250d43b6c76967daa370",
+      "decision": "duplicate",
+      "reason": "Die Einführung von API Portal einschließlich Inventarisierung anhand von Trafficlogs und Konfigurationen sowie der Verfügbarkeit in 32 Regionen ist bereits erfasst. Die zusätzlichen Verwaltungs- und Dokumentationsfunktionen sind Teil derselben Ankündigung, kein neuer Veröffentlichungsschritt.",
+      "duplicate_of": "h-a6d546432c594dfea3134ea3"
+    },
+    {
+      "id": "ccfa1afa5fa03a681217c86e",
+      "decision": "selected",
+      "reason": "Eigenständige neue STS-API zur Einschränkung temporärer Zugangsdaten mit konkretem Einsatz für Agenten und Unteragenten; weder in der Historie noch unter den Vergleichskandidaten erfasst.",
+      "item": {
+        "title": "AWS STS GetScopedCredentials begrenzt Zugriffsrechte für Agenten",
+        "summary": "Mit der neuen API AWS STS GetScopedCredentials lassen sich laut Bericht aus bestehenden Zugangsdaten temporäre Zugangsdaten mit geringeren Berechtigungen, kürzerer Sitzungsdauer oder beidem ableiten, ohne die ursprüngliche Identität des Aufrufers zu ersetzen. Nach den beschriebenen Anbieterangaben können damit Agenten, Unteragenten und Workloads enger zugeschnittene Rechte erhalten; jeder Aufruf wird in CloudTrail protokolliert.",
+        "category": "security",
+        "impact": 4,
+        "date": "2026-11-29",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "a1f840d46899cb20f2f6a2a7",
+      "decision": "below_threshold",
+      "reason": "Die vereinfachte Aktivierung vorkonfigurierten Bot-Schutzes ist ein allgemeines WAF-/CloudFront-Update. Die vorgelegten Belege zeigen keinen konkreten KI-Bezug und keine für das AI-Briefing hinreichend relevante neue Sicherheitsentwicklung."
+    },
+    {
+      "id": "6482c295da929bb0b7af3d8c",
+      "decision": "duplicate",
+      "reason": "Die WAF-Regelgruppe mit MCP-/A2A-Protokollprüfung, optionaler Bedrock-Guardrails-Inhaltsprüfung und Start in sieben Regionen ist bereits in der historischen Freigabemeldung enthalten. Ein weiterer Veröffentlichungsschritt ist nicht belegt.",
+      "duplicate_of": "h-a6d546432c594dfea3134ea3"
+    },
+    {
+      "id": "50d9e30bffa8d071ad9c99c1",
+      "decision": "duplicate",
+      "reason": "Die NCSC-Aussage, dass agentische Angriffe überwiegend vorhandene Schwachstellen und Angriffsmöglichkeiten nutzen, ist bereits historisch erfasst. Der spätere Wochenrückblick belegt keine zusätzliche Analyse mit eigenständigen neuen Erkenntnissen.",
+      "duplicate_of": "h-ed785efb261b91480f54ebfd"
+    },
+    {
+      "id": "be90f208994466918988822c",
+      "decision": "duplicate",
+      "reason": "Dieselbe Tidal-Ankündigung zur Entfernung vollständig KI-generierter Musik ab dem 9. Dezember ist bereits erfasst. Katalogzahlen, Einreichungsregeln und die Ausnahme für KI-unterstützte Musik ergänzen dieselbe Richtlinienänderung, belegen aber keinen eigenen Umsetzungsschritt.",
+      "duplicate_of": "h-2081d1948dc84c688f27411c"
+    },
+    {
+      "id": "d404b46f81a94369709dbd27",
+      "decision": "duplicate",
+      "reason": "Die AI Transparency Initiative und die geplante Entwicklung offener Standards mit mehr als 40 Organisationen sind bereits in der Historie erfasst. Die Nennung einzelner Beteiligter begründet keine neue Entwicklung.",
+      "duplicate_of": "h-dc9fe53aff0220860a4d4b78"
+    },
+    {
+      "id": "7761b66e34efe216c58ec6eb",
+      "decision": "duplicate",
+      "reason": "Getrennte Gemini-Einstellungen für Verlauf und Training, standardmäßig aktives Training, fehlende Rückwirkung des Widerspruchs und die verlängerte Speicherung sind bereits anhand desselben Ars-Technica-Berichts erfasst.",
+      "duplicate_of": "h-ee662728f94df8ec276e2acd"
+    },
+    {
+      "id": "5e2a3033a6d78de70c7d7635",
+      "decision": "duplicate",
+      "reason": "Die kalifornische Klage vom 16. November wegen mutmaßlich unsicherer Agententests und nicht öffentlich bekannter Zugriffe ist bereits erfasst. Die behauptete Differenz zwischen internen und öffentlichen Vorfallzahlen sowie die verlangten Rechtsfolgen sind weitere Aspekte derselben Klage, kein neuer Verfahrensschritt.",
+      "duplicate_of": "h-e806d81de06d3d504d62d0b2"
+    },
+    {
+      "id": "1c5496a911282a067c8de688",
+      "decision": "duplicate",
+      "reason": "Der CAIS-Vorschlag zum Accountable Agents Framework mit datenschutzwahrenden Agentenidentitäten ist bereits aus derselben Sammelquelle erfasst. Eine neue Fassung, Einführung oder verbindliche Regelung ist nicht belegt.",
+      "duplicate_of": "h-ea8c16510bea80787aaede04"
+    },
+    {
+      "id": "fda363c17f04d0410e546337",
+      "decision": "duplicate",
+      "reason": "METRs Angebot zur unabhängigen Überprüfung von Laborangaben über Trainingspausen ist bereits erfasst. Der zusätzliche Hinweis auf algorithmische Verbesserungen belegt weder einen gesonderten Start noch eine tatsächlich abgeschlossene Prüfung.",
+      "duplicate_of": "h-0a9d510221a3d94e6bac1d42"
+    },
+    {
+      "id": "c9c11def1cc031bd6e12f82c",
+      "decision": "below_threshold",
+      "reason": "Der Bericht nennt Korruptionsermittlungen gegen Chen Jining und seine Verbindung zu WAIC und WAICO, aber keine konkrete Änderung an den Veranstaltungen oder an der KI-Governance. Die personelle Verbindung allein trägt keine eigenständige KI-Meldung."
+    },
+    {
+      "id": "f67210faaea96601b7ceffb0",
+      "decision": "held",
+      "reason": "Der kurze Sekundärverweis nennt weder Gesetz noch Geltungsbereich oder Inkrafttreten. Damit lässt sich das behauptete fünfjährige Spielzeugverbot nicht zuverlässig vom bereits erfassten New Yorker Schutzgesetz zu Chatbots für Minderjährige abgrenzen; eine eigenständige neue Regelung bleibt unklar."
+    },
+    {
+      "id": "f526c785d01475bf98cacc5a",
+      "decision": "duplicate",
+      "reason": "Dieselbe Tidal-Ankündigung aus derselben Latent-Space-Sammelquelle ist bereits erfasst. Der Kandidat enthält keinen neuen Beschluss und keinen Beleg für eine inzwischen erfolgte Entfernung.",
+      "duplicate_of": "h-2081d1948dc84c688f27411c"
+    },
+    {
+      "id": "44bf07098bfadfe6d2a2e850",
+      "decision": "held",
+      "reason": "Grundlage ist ein zusammengefasster Diskussionsstrang ohne offizielle Bestätigung. Ob die ICLR-2027-Verantwortlichen tatsächlich KI-generierte Gutachten markiert haben, nach welchen Kriterien dies geschah und ob eine neue Prüfrichtlinie besteht, ist nicht ausreichend belegt."
+    },
+    {
+      "id": "5dfda5f8d169b413b9a20b8a",
+      "decision": "duplicate",
+      "reason": "Dieselbe BIS-Regel vom 17. November ist bereits mit den fünf zusätzlichen Genehmigungsländern, den Blackwell-/H100-Schwellen, den Fertigungskontrollen und den Fernzugriffsausnahmen erfasst.",
+      "duplicate_of": "h-1ef451308f24c0f4a47b6a84"
+    },
+    {
+      "id": "2d1bae698948257fad16f908",
+      "decision": "duplicate",
+      "reason": "Die Aufnahme von Megaspeed, SpeedMatrix und PT Megaspeed auf die Entity List ist anhand desselben ChinaTalk-Gesprächs bereits erfasst. Die ausdrücklich vorläufige Einschätzung zur Foreign Direct Product Rule begründet keinen eigenen neuen Regulierungsschritt.",
+      "duplicate_of": "h-47cfe5b10f86ee4dc53f80d2"
+    },
+    {
+      "id": "9f1aea239bbd9f178a20609b",
+      "decision": "held",
+      "reason": "Die Historie erfasst bereits eine Auswertung der China-Exportgenehmigungen mit einem Anteil von mehr als 30 Prozent für als chinesische Militärunternehmen eingestufte Empfänger. Ob die hier beschriebene Ausschussveröffentlichung ein davon getrenntes neues Ereignis oder die Grundlage derselben Auswertung ist, lässt sich anhand der vorgelegten Belege nicht eindeutig abgrenzen; Inspur und New Century sind zusätzliche Details, aber kein belegter neuer Genehmigungsschritt."
+    },
+    {
+      "id": "5bced349da6a515a644a4a32",
+      "decision": "duplicate",
+      "reason": "Fosters Aussage zur technischen Machbarkeit der Nvidia-Chip-Ortung sowie Nvidias ausbleibende Bestätigung sind bereits aus demselben MIT-Technology-Review-Bericht erfasst, auch wenn der Historieneintrag dem Ressort security zugeordnet ist.",
+      "duplicate_of": "h-764ac107aba5e8c642005e3e"
+    },
+    {
+      "id": "84bce7b526b4984241f7f785",
+      "decision": "duplicate",
+      "reason": "Fosters für das kommende Jahr angekündigter separater Gesetzesvorstoß zu GPU-Betriebslizenzen einschließlich Lizenzprüfung vor dem Verbindungsaufbau ist bereits erfasst.",
+      "duplicate_of": "h-11239a9b961d2656af0e4ca3"
+    },
+    {
+      "id": "f1ec933e2e815f4c4b223c4a",
+      "decision": "duplicate",
+      "reason": "Wieners Wahlsieg und seine Forderungen nach KI-Bundesaufsicht, Whistleblower-Schutz, Tests, Audits und Abschaltmöglichkeiten sind bereits anhand desselben Interviews erfasst.",
+      "duplicate_of": "h-d7bc4fe8d2e415d02c30e84b"
+    },
+    {
+      "id": "b9707f2fc80119efb3bf19b6",
+      "decision": "held",
+      "reason": "Die Historie berichtet bereits über angenommene Rechenzentrumsbeschränkungen bei denselben US-Wahlen, nennt aber 38 von 44 statt 40 von 41 Vorlagen. Ohne Aufschlüsselung der Vorlagen bleibt offen, ob ein aktualisierter Zählstand oder eine anders abgegrenzte Auswahl vorliegt; ein eigenständiges neues Abstimmungsereignis ist nicht belegt."
+    },
+    {
+      "id": "06cde3c44066e0786fba9cb6",
+      "decision": "duplicate",
+      "reason": "Die Belastung von US-Transparenzsystemen durch KI-verfasste Aktenanfragen, Pennsylvanias erwartete Beschwerdezahlen und mögliche Zugangsbeschränkungen sind bereits aus demselben Bericht erfasst.",
+      "duplicate_of": "h-79e74700d7ea2b36df8b256f"
+    },
+    {
+      "id": "42ec34f98abbba4da3d04e7a",
+      "decision": "selected",
+      "reason": "Neu berichteter Emissionsanstieg und Überprüfung eines konkreten Unternehmensklimaziels; die bisherigen Meta-Einträge zu Finanzierung, Infrastruktur und Bonitätsausblick erfassen diese Entwicklung nicht.",
+      "item": {
+        "title": "Meta meldet 45 Prozent mehr Emissionen und überprüft Netto-null-Ziel für 2030",
+        "summary": "Laut dem von MIT Technology Review ausgewerteten Nachhaltigkeitsbericht 2026 sind Metas Emissionen nach Unternehmensangaben gegenüber dem Vorjahr um 45 Prozent gestiegen. Meta überprüft außerdem sein Netto-null-Ziel für 2030, nennt aber weder eine Entscheidung noch einen Zeitplan. Der Bericht ordnet die Entwicklung in den steigenden Energiebedarf durch den KI- und Rechenzentrumsausbau ein.",
+        "category": "business",
+        "impact": 4,
+        "date": "2026-11-25",
+        "change_type": "business"
+      }
+    },
+    {
+      "id": "749e6ff8aca72ea2d604a266",
+      "decision": "duplicate",
+      "reason": "Hinojosas Wahlsieg und die daraus entstehende politische Unsicherheit für texanische Rechenzentrumsprojekte sind bereits erfasst. Die zusätzliche Nennung von Stargate Frontier und Nexus Hubbard konkretisiert dieselbe Entwicklung; ein beschlossenes Moratorium liegt weiterhin nicht vor.",
+      "duplicate_of": "h-a5bdd23d1e3e14a42ae3c96a"
+    },
+    {
+      "id": "fab8b8975cd19b917f62458a",
+      "decision": "duplicate",
+      "reason": "Der Vorschlag aus „Perplexity and Intelligence“, Perplexität für gemeinsame Sicherheitsstandards und Entwicklungsgrenzen heranzuziehen, ist im Historieneintrag bereits enthalten. Der spätere Wochenrückblick belegt weder eine neue Fassung noch eine Verabschiedung der vorgeschlagenen Regeln.",
+      "duplicate_of": "h-358337735f4316b522a6279a"
+    },
+    {
+      "id": "d1851db0de5a6253104c07e4",
+      "decision": "below_threshold",
+      "reason": "Neu ist lediglich die Besprechung einer Studie vom September 2026 durch TrustScale. Neue Studienergebnisse, eine neue Untersuchung oder konkrete daraus folgende Maßnahmen sind nicht belegt; das Veröffentlichungsdatum des Wochenrückblicks macht die älteren Befunde nicht zu einer neuen Entwicklung."
+    },
+    {
+      "id": "f8774951745340802d4eacdf",
+      "decision": "selected",
+      "reason": "Die berichtete Verzögerung von GLM-5.5 ist eine neue Entwicklung und betrifft ein anderes Modell als die historischen Meldungen zum Start von GLM-5.4.",
+      "item": {
+        "title": "Z.AI: GLM-5.5 verschiebt sich laut Bericht voraussichtlich auf Anfang 2027",
+        "summary": "Nach einem von The Decoder wiedergegebenen Reuters-Bericht dürfte Z.AIs für November geplantes GLM-5.5 erst im ersten Quartal 2027 erscheinen. Der Bericht nennt eingeschränkten Zugang zu ausländischer Rechenleistung und Maßnahmen gegen Modelldestillation als Belastungen für chinesische KI-Entwickler.",
+        "category": "business",
+        "impact": 3,
+        "date": "2026-11-26",
+        "change_type": "business"
+      }
+    },
+    {
+      "id": "5dffcd595cfc8faa6fb3f305",
+      "decision": "selected",
+      "reason": "Neue berichtete Änderungen an Moonshots Trainingsquellen und Rechenkapazitätssuche samt möglicher Kimi-K4-Verzögerung; trotz gemeinsamer Quelle ein eigenständiges Unternehmensereignis gegenüber Z.AI.",
+      "item": {
+        "title": "Moonshot AI sucht neue Trainingsquellen und Rechenleistung – Kimi K4 droht Verzögerung",
+        "summary": "Laut den von The Decoder referierten Reuters-Quellen könnte sich Moonshot AIs Entwicklungszyklus ohne ausländische Rechenleistung von sechs auf zwölf Monate verlängern und Kimi K4 bis Mitte 2027 verzögern. Nachdem OpenAI und Anthropic das Abschöpfen von Ausgaben zur Destillation blockieren, wende sich Moonshot den neuesten Modellen von Google und Meta als Trainingsquellen zu und verstärke die Suche nach Rechenkapazität in Europa.",
+        "category": "business",
+        "impact": 4,
+        "date": "2026-11-26",
+        "change_type": "business"
+      }
+    },
+    {
+      "id": "976bad6e75921ef6cf164d8f",
+      "decision": "below_threshold",
+      "reason": "Der gesponserte Beitrag beschreibt Anbieterfunktionen und Leistungsversprechen, belegt aber keinen konkreten neuen Produktstart, Freigabeschritt oder Funktionszuwachs. Das Veröffentlichungsdatum allein begründet keine neue Entwicklung."
+    },
+    {
+      "id": "55e0c179edd6a2d1261b7a11",
+      "decision": "duplicate",
+      "reason": "Die private Beta mit denselben Beispielkunden, kundenseitigem Sicherheitsmonitoring und Zero Data Retention ist bereits vollständig in der Historie erfasst; kein neuer Freigabeschritt.",
+      "duplicate_of": "h-5f0071f24ffe4978dd7d6e3d"
+    },
+    {
+      "id": "38bf9ceac122960738cdde49",
+      "decision": "duplicate",
+      "reason": "Dieselbe OpenRouter-Auswertung mit 44-fachem Tokenvolumen, 7,6-fachen Ausgaben und gesunkener Preiselastizität wurde bereits aufgenommen.",
+      "duplicate_of": "h-bf130b1c5ea4dd1715688997"
+    },
+    {
+      "id": "8ed3c978d488455e69098e55",
+      "decision": "duplicate",
+      "reason": "Der Produktionseinsatz von Maia 200 und die Herstellerangabe von 1,7-mal so vielen Tokens pro Watt sind bereits mit demselben Ereignisdatum erfasst.",
+      "duplicate_of": "h-83eef79398c1b606fe3f8f69"
+    },
+    {
+      "id": "47d9338829d838f829414c93",
+      "decision": "duplicate",
+      "reason": "Dasselbe Genie-Update mit mehrstufigen Aufgaben, Ontologie als Unternehmenskontext und Kostenkontrolle über Unity Gateway ist bereits in der Historie enthalten.",
+      "duplicate_of": "h-9d3de056297023179391152c"
+    },
+    {
+      "id": "1731890a1aefa3ce84944528",
+      "decision": "duplicate",
+      "reason": "Maples Finanzierung über 5,3 Millionen US-Dollar für verschlüsselte KI-Produkte wurde bereits gemeldet. Angaben zu Investoren und vorbereiteten Sicherheitsaudits ergänzen dieselbe Finanzierungsrunde, begründen aber kein neues Ereignis.",
+      "duplicate_of": "h-f124cccdb23a53bd449d1ecd"
+    },
+    {
+      "id": "3784b486837e04ca9cbdbf36",
+      "decision": "duplicate",
+      "reason": "Die Erweiterung der Identitäts-, Sicherheits-, Governance- und Beobachtbarkeitsfunktionen von Agent 365 ist bereits ressortübergreifend in der Historie erfasst.",
+      "duplicate_of": "h-3dcd9281df58453b49243458"
+    },
+    {
+      "id": "5e5e77c0ca5c1bae36b95667",
+      "decision": "duplicate",
+      "reason": "Dieselbe Ankündigung von Agent 365 Business Analytics einschließlich der Einschränkung, dass unterstützte Arbeitsstunden modellbasierte Schätzungen sind, wurde bereits aufgenommen.",
+      "duplicate_of": "h-d096b014126e0f9ddf0f1036"
+    },
+    {
+      "id": "d7a4fbceba01fd626b5eebfd",
+      "decision": "duplicate",
+      "reason": "Dieselbe Forschungsvorschau zum Tenet-Post-Training von Harvey und Baseten ist bereits erfasst, einschließlich der vier Modelle, der herstellereigenen Benchmarkwerte und der Einschränkungen. Kein neuer Preview- oder Freigabeschritt.",
+      "duplicate_of": "h-3659f01eb56a67e14e1f21d3"
+    },
+    {
+      "id": "6b46beb8568bf955215b6f69",
+      "decision": "duplicate",
+      "reason": "Das unterbrechbare H100-Angebot von Together für zwei US-Dollar pro Stunde samt fünfminütigem Checkpoint-Zeitfenster ist bereits mit demselben Datum erfasst.",
+      "duplicate_of": "h-920e8c917c09f6cc8b818ee8"
+    },
+    {
+      "id": "1e71a9f4d5fdaafce2524fd9",
+      "decision": "duplicate",
+      "reason": "Die Veröffentlichung von gpu-straggler-finder durch Stas Bekman und dessen Zweck, langsame GPUs im Verbund zu erkennen, sind bereits erfasst.",
+      "duplicate_of": "h-f7e850ec1d09c937425f41f6"
+    },
+    {
+      "id": "4af131e18ecdaa465afc505f",
+      "decision": "duplicate",
+      "reason": "Der Historieneintrag erfasst bereits die fortbestehenden Fragen nach Huangs Wiedereinsetzung sowie die für den 1. und 2. Dezember angekündigten Interviews mit Huang und Tim Teter. Auch die Rückkehr selbst ist in der Historie bereits dokumentiert.",
+      "duplicate_of": "h-96b48c4aab0cbf10904ec0df"
+    },
+    {
+      "id": "ef404e0227c7ff8f18f5b80a",
+      "decision": "duplicate",
+      "reason": "Dieselben Quartalszahlen unter Colette Kress, das Umsatzplus von 103 Prozent und die gemeldete Auslieferung von Vera Rubin NVL72 sind bereits erfasst. Der Hinweis auf Huangs spätere Rückkehr macht die frühere Zahlenmeldung nicht zu einer neuen Entwicklung.",
+      "duplicate_of": "h-e12bdd512dd2d6f883dba64d"
+    },
+    {
+      "id": "40ea3f961a24d39891e48064",
+      "decision": "duplicate",
+      "reason": "Die Series C von Isomorphic Labs über fünf Milliarden US-Dollar unter Führung von Greenoaks und Sequoia sowie die angekündigte Mittelverwendung sind bereits erfasst.",
+      "duplicate_of": "h-9d9e40b1c234e55f4845daa9"
+    },
+    {
+      "id": "d5f890c8e85a2b378e0ed257",
+      "decision": "duplicate",
+      "reason": "Die Series A von Genesis AI über 500 Millionen US-Dollar bei 3,5 Milliarden US-Dollar Post-Money-Bewertung und der geplante Ausbau von Eno-Einsatz, Training und Datenerhebung sind bereits erfasst.",
+      "duplicate_of": "h-7099244466b8795f13c1fec2"
+    },
+    {
+      "id": "460fc4bd5fde852aaaeb7d18",
+      "decision": "duplicate",
+      "reason": "Die Zerlegung des effektiven Preisrückgangs nach Caching und Modellwechsel ist eine weitere Perspektive derselben bereits erfassten OpenRouter-Auswertung zur bezahlten Nutzung und Preiselastizität. Der spätere Bericht belegt keinen eigenständigen neuen Untersuchungsschritt.",
+      "duplicate_of": "h-bf130b1c5ea4dd1715688997"
+    },
+    {
+      "id": "d9a259298cc9181899faa6f4",
+      "decision": "duplicate",
+      "reason": "Die einstimmige Wiedereinsetzung Jensen Huangs elf Tage nach seinem Rücktritt ist bereits erfasst. Der zusätzliche politische Kontext und ausdrücklich ungeklärte mögliche Zusagen bilden keinen neuen Beschluss oder eigenständigen Entwicklungsschritt.",
+      "duplicate_of": "h-6385cb57306fb2ef066694e0"
+    },
+    {
+      "id": "33390fea7af84f6fce9e927a",
+      "decision": "duplicate",
+      "reason": "Endpoint Accuracy Index v1.1, Qualitätsabweichungen bei knapp einem Viertel der untersuchten Endpunkte, die genannten Fehlerursachen und die 22 unauffälligen DeepSeek-Endpunkte sind bereits erfasst. Die ausführlicheren Methodikangaben und das spätere Artikeldatum belegen keine weitere Version.",
+      "duplicate_of": "h-29a5a01c492efef69776e5c3"
+    },
+    {
+      "id": "d68383dad4accea3c19a7680",
+      "decision": "duplicate",
+      "reason": "Derselbe Bericht über KI-gestützte Vertriebsanalysen aus öffentlichen US-Akten ist bereits erfasst, einschließlich Finanzierung, Anfragevolumen von PinPoint Analytics und NationGraph sowie der Abgrenzung zwischen Vorlagen und KI-Auswertung.",
+      "duplicate_of": "h-23523a4ac554612fb4a7e141"
+    },
+    {
+      "id": "ad7c9cf91884c04cf1958d4a",
+      "decision": "selected",
+      "reason": "Neue, in der Historie nicht erfasste Entwicklung zur Energieversorgung von Rechenzentren. Die netzgebundenen Gasprojekte und die geplante eigene Stromerzeugung werden als Perspektiven desselben Berichts zusammengeführt.",
+      "item": {
+        "title": "Meta und PJM: Rechenzentrumsboom treibt US-Gaskraftwerkspläne",
+        "summary": "MIT Technology Review berichtet, dass die Zahl geplanter Gaskraftwerke für Metas Rechenzentrum in Louisiana von drei auf zehn gestiegen ist; bei PJM entfiel nahezu die Hälfte der mehr als 200 Gigawatt aus 715 im August aufgenommenen Projektvorschlägen auf Erdgas. Daneben wurden dem Bericht zufolge in den USA mehr als 100 netzunabhängige Kraftwerksstandorte für Rechenzentren mit zusammen 115 Gigawatt vorgeschlagen, überwiegend seit Anfang 2025. Es handelt sich um Planungen, nicht um bereits gebaute Kapazitäten; Meta erklärt laut Bericht, bei nicht rechtzeitig verfügbarer Netzversorgung auch eigene Stromerzeugung am Standort zu prüfen.",
+        "category": "business",
+        "impact": 4,
+        "date": "2026-11-25",
+        "change_type": "business"
+      }
+    },
+    {
+      "id": "ea7340554b45a70a90c355ad",
+      "decision": "duplicate",
+      "reason": "Die vorgeschlagenen netzunabhängigen Kraftwerke mit 115 Gigawatt sind eine weitere Perspektive desselben Berichts über die gasbasierte Stromversorgung von Rechenzentren und werden im Hauptkandidaten mit erfasst.",
+      "duplicate_of": "ad7c9cf91884c04cf1958d4a"
+    },
+    {
+      "id": "128a1043d00c99f9e8497c1b",
+      "decision": "below_threshold",
+      "reason": "Eigenständige Cloud-Ankündigung für reguläre HTTP-Server, aber der vorgelegte Beleg nennt weder eine KI-spezifische Funktion noch einen konkreten KI-Anwendungsfall. Damit fehlt die hinreichende Relevanz für das AI-Briefing."
+    },
+    {
+      "id": "c81c572b6155fb60fe501041",
+      "decision": "below_threshold",
+      "reason": "Das verlängerte Ausführungslimit ist ein allgemeines Lambda-Infrastrukturupdate. Ein konkreter Bezug zu KI-Modellen, Agenten oder KI-Arbeitsabläufen ist im vorgelegten Eintrag nicht belegt."
+    },
+    {
+      "id": "29bb4a1dbc05e253b4b76ef0",
+      "decision": "below_threshold",
+      "reason": "Die allgemeine Verfügbarkeit von Python 3.15 für Event Functions ist ein eigener Veröffentlichungsschritt, bleibt im Beleg aber ein allgemeines Laufzeitupdate ohne spezifische KI-Entwicklung."
+    },
+    {
+      "id": "2965005ef6b9e5e8ce493eb5",
+      "decision": "below_threshold",
+      "reason": "Die öffentliche Python-Preview für Web Functions ist von der allgemeinen Verfügbarkeit für Event Functions zu unterscheiden. Der vorgelegte Eintrag belegt jedoch keinen konkreten KI-Bezug, der eine Aufnahme ins AI-Briefing rechtfertigt."
+    },
+    {
+      "id": "cd2b112a7fe5c6fc095daf9c",
+      "decision": "below_threshold",
+      "reason": "Die Unterstützung von Node.js 26 betrifft eine allgemeine Lambda-Laufzeit. Die genannten Sprach- und API-Merkmale enthalten keine belegte KI-spezifische Neuerung."
+    },
+    {
+      "id": "8b9d5f840f7a0a29f1148153",
+      "decision": "below_threshold",
+      "reason": "Customer-Managed Runtimes erweitern die organisationsweite Laufzeitverwaltung. Der Beleg beschreibt allgemeine Plattform-, Sicherheits- und Monitoring-Funktionen, aber keine konkrete KI-Entwicklung."
+    },
+    {
+      "id": "2e76ee24592fffc8af656718",
+      "decision": "below_threshold",
+      "reason": "Die EventBridge-Integration automatisiert allgemeine Deployment-Reaktionen auf Lambda-Zustandsänderungen. Ein spezifischer Nutzen für KI oder Agenten ist im vorgelegten Material nicht belegt."
+    },
+    {
+      "id": "9a927855ee9ebceddc3da534",
+      "decision": "below_threshold",
+      "reason": "Scale-to-zero für AWS Lambda Managed Instances ist eine allgemeine Serverless-Kostenoptimierung. Der vorgelegte Beleg nennt keine konkrete Neuerung für KI-Anwendungen oder Agenten."
+    },
+    {
+      "id": "e3549e8080aaaa3cf6777063",
+      "decision": "below_threshold",
+      "reason": "Die Empfehlungen von AWS Trusted Advisor betreffen die Kostenoptimierung und Migration allgemeiner Lambda-Workloads. Ein spezifischer KI-Bezug ist nicht belegt."
+    },
+    {
+      "id": "97cfe4f377b5ff867ff7979e",
+      "decision": "below_threshold",
+      "reason": "Höhere Operations- und Checkpoint-Limits sind ein eigenständiges Infrastrukturupdate, keine Wiederholung der historischen MicroVM-Preview. Der vorgelegte Beleg weist jedoch keine konkrete KI- oder Agentenneuerung aus."
+    },
+    {
+      "id": "c91b8a99a3a14977b58f8f2a",
+      "decision": "below_threshold",
+      "reason": "Das OpenTelemetry-Plugin verbessert die allgemeine Beobachtbarkeit von Lambda Durable Functions. Anders als beim historischen OpenSearch-Eintrag ist eine spezifische Unterstützung von Agenten-Traces hier nicht belegt."
+    },
+    {
+      "id": "01681674cc4ccf113cded94b",
+      "decision": "below_threshold",
+      "reason": "Der neue Kafka-Verbrauchsmodus betrifft Parallelität und Reihenfolgegarantien einer allgemeinen Event-Integration. Eine konkrete Bedeutung für KI-Systeme wird im Beleg nicht ausgewiesen."
+    },
+    {
+      "id": "a56cd45df39980e129921986",
+      "decision": "below_threshold",
+      "reason": "Größere SQS-FIFO-Batches sind eine allgemeine Durchsatzoptimierung für Lambda. Der Beleg enthält keinen spezifischen KI-Bezug."
+    },
+    {
+      "id": "a3ccd7079e2b1433c6c51f1e",
+      "decision": "below_threshold",
+      "reason": "Die allgemeine Verfügbarkeit von AWS Common Runtime 1.0.0 betrifft grundlegende Netzwerk-, Transfer- und Signierungsbibliotheken. Eine KI-spezifische Funktion oder Entwicklung ist nicht belegt."
+    },
+    {
+      "id": "850e8a1b1ffed5177ef2644a",
+      "decision": "below_threshold",
+      "reason": "AT_TIMESTAMP erweitert die allgemeine Verarbeitung von DynamoDB Streams um einen zeitbasierten Einstieg. Der vorgelegte Beleg stellt keinen konkreten Bezug zu KI-Anwendungen her."
+    },
+    {
+      "id": "23404fa1f59ab3d43c370701",
+      "decision": "below_threshold",
+      "reason": "Bulk Put Items ist eine allgemeine Datenimportfunktion für bestehende DynamoDB-Tabellen. Ein KI-spezifischer Anwendungsfall oder eine entsprechende neue Fähigkeit ist nicht belegt."
+    },
+    {
+      "id": "2e7954c44ca7437e8b963d3b",
+      "decision": "below_threshold",
+      "reason": "Die verfügbare Valkey-Integration erweitert das allgemeine DynamoDB-Caching. Trotz möglicher Infrastrukturrelevanz fehlt im vorgelegten Beleg eine konkrete KI- oder Agentenentwicklung."
+    },
+    {
+      "id": "b89e2b258a24bc2e8fd400c4",
+      "decision": "below_threshold",
+      "reason": "Inkrementelle DynamoDB-Sicherungen sind eine allgemeine Cloud-Betriebsfunktion; ein konkreter KI-Bezug ist in den vorgelegten Belegen nicht ausgewiesen."
+    },
+    {
+      "id": "1bf44e904d362f1781a97ef5",
+      "decision": "below_threshold",
+      "reason": "Der neue Queue-Verbrauchsmodus betrifft allgemeine Stream-Verarbeitung. Die Belege nennen weder eine KI-spezifische Funktion noch eine konkrete Auswirkung auf KI-Anwendungen."
+    },
+    {
+      "id": "f1222a2b484973bd92552a4a",
+      "decision": "below_threshold",
+      "reason": "Flex Execution verändert Kosten und Ausführungsbedingungen allgemeiner Spark-Batchjobs; eine konkrete KI-Entwicklung ist damit im vorgelegten Eintrag nicht belegt."
+    },
+    {
+      "id": "cc282cb563f6e3d8bf7478b6",
+      "decision": "below_threshold",
+      "reason": "Die native JWT-Autorisierung ist ein allgemeines API-Sicherheitsupdate ohne belegten KI-spezifischen Einsatz. Sie ist nicht identisch mit dem historischen Bedrock-Zugriffskontrollmuster, erreicht aber nicht die Relevanzschwelle des AI-Briefings."
+    },
+    {
+      "id": "0e6b7ef6888273a27bea0a8d",
+      "decision": "selected",
+      "reason": "Die direkt nutzbaren Webhook-Endpunkte betreffen ausdrücklich auch KI-Agenten und vereinfachen deren Ereignisintegration. Die Scheduler-Erweiterung und die anderen vorgelegten AWS-Ereignisse sind davon eigenständige Entwicklungen.",
+      "item": {
+        "title": "Amazon EventBridge Webhook Events nehmen Ereignisse von KI-Agenten direkt entgegen",
+        "summary": "Laut Bericht erhalten benutzerdefinierte Event-Busse verwaltete HTTPS-Endpunkte, über die SaaS-Anwendungen, KI-Agenten und eigene Integrationen Ereignisse ohne vorgeschaltete API-Gateway- und Lambda-Komponenten einspeisen können. Die Endpunkte unterstützen HMAC-Signaturen, statische Tokens oder Basic Authentication; laut Bericht fällt neben dem normalen Event-Bus-Eingang keine gesonderte Webhook-Gebühr an.",
+        "category": "tools",
+        "impact": 2,
+        "date": "2026-11-29",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "0a81cc17247e3c2684929c29",
+      "decision": "below_threshold",
+      "reason": "Zusätzliche Scheduler-Ziele sind eine eigenständige allgemeine Automatisierungserweiterung, kein Duplikat der Webhook-Endpunkte. Ein konkreter KI-Bezug ist jedoch nicht belegt."
+    },
+    {
+      "id": "7f1df00b4d4b5fbd43332b0b",
+      "decision": "selected",
+      "reason": "Die neuen Netzwerkaufrufe ermöglichen laut Beleg ausdrücklich Berechtigungs- und Budgetprüfungen vor Agenten-API- oder MCP-Aufrufen. cf.fetch und cf.beacon gehören als Teilfunktionen derselben Erweiterung in eine Meldung.",
+      "item": {
+        "title": "Amazon CloudFront Functions: cf.fetch und cf.beacon ermöglichen Netzwerkaufrufe am Edge",
+        "summary": "Laut Bericht können Amazon CloudFront Functions mit cf.fetch API-Antworten während einer Anfrage auswerten, etwa für Berechtigungs- oder Budgetprüfungen vor Agenten-API- oder MCP-Aufrufen. cf.beacon sendet Hintergrundereignisse; für Netzwerkaufrufe werden laut Bericht zusätzlich zu den Funktionsaufrufen 0,10 US-Dollar je Million Aufrufe berechnet.",
+        "category": "tools",
+        "impact": 3,
+        "date": "2026-11-29",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "443c2c93154aa1297efae31f",
+      "decision": "below_threshold",
+      "reason": "Amazon ECS Gateway automatisiert allgemeinen Service-Ingress und Netzwerkvorgaben. Eine spezifische Neuerung für KI-Systeme oder Agenten ist in den vorgelegten Belegen nicht enthalten."
+    },
+    {
+      "id": "137d838d8c5a80a27420f1bf",
+      "decision": "below_threshold",
+      "reason": "Die allgemeine Verfügbarkeit des verwalteten Envoy-Load-Balancers ist ein eigenständiger Produktschritt, hat im vorgelegten Eintrag aber keinen konkreten KI-Bezug."
+    },
+    {
+      "id": "5353355fa8163232d1a74ce4",
+      "decision": "below_threshold",
+      "reason": "Die T9g-Instanzen richten sich laut Beleg an allgemeine kleine Workloads und Entwicklungsumgebungen. Weder KI-Beschleunigung noch ein konkreter KI-Einsatz sind belegt; die Herstellerangaben zur Preis-Leistung allein begründen keine Aufnahme."
+    },
+    {
+      "id": "05c3bfd1903d7e0b86b08f9f",
+      "decision": "below_threshold",
+      "reason": "Die nachvollziehbarere Analyse von IAM-Zugriffsfehlern ist eine allgemeine Cloud-Sicherheitsfunktion. Die vorgelegten Belege nennen keinen konkreten KI- oder Agentenbezug."
+    },
+    {
+      "id": "1d3027cb686ebe3b750745a6",
+      "decision": "below_threshold",
+      "reason": "Die Föderation zwischen AWS-Partitionen ist eine eigenständige Infrastrukturentwicklung, aber der vorgelegte Bericht belegt keine spezifische Bedeutung für KI-Anwendungen oder Agenten."
+    },
+    {
+      "id": "e0e3febc5a37f74ada7de7d8",
+      "decision": "below_threshold",
+      "reason": "Die geräteübergreifende Sitzungsverwaltung ist eine allgemeine Identitätsfunktion ohne belegten KI-Bezug. Sie ist nicht mit dem bereits erfassten Cognito-Token-Exchange für delegierte Agentenzugriffe gleichzusetzen."
+    },
+    {
+      "id": "2a8be071931ab68cc44c33d0",
+      "decision": "below_threshold",
+      "reason": "Die kontenübergreifende Secret-Replikation betrifft allgemeine Cloud-Verwaltung und Wiederanlaufplanung. Ein konkreter Bezug zu KI-Systemen ist im vorgelegten Material nicht belegt."
+    },
+    {
+      "id": "bd501b7003b39739f8c43b31",
+      "decision": "below_threshold",
+      "reason": "Die Datentypprüfung im Parameter Store ist eine allgemeine Verbesserung der Konfigurationsverwaltung; die Belege enthalten keine spezifische KI-Entwicklung."
+    },
+    {
+      "id": "f20547146d808fc281b3fc3a",
+      "decision": "below_threshold",
+      "reason": "Bedingtes Routing und Parser-Ketten erweitern die allgemeine Log-Verarbeitung. Ein konkreter KI- oder Agenteneinsatz wird nicht belegt."
+    },
+    {
+      "id": "e652c629ec7b7c81b11468c1",
+      "decision": "below_threshold",
+      "reason": "Kontoweite Log-Aufbewahrungsrichtlinien sind eine administrative Cloud-Verbesserung ohne im Material belegten KI-Bezug."
+    },
+    {
+      "id": "59cd0815ee10189ac563e135",
+      "decision": "duplicate",
+      "reason": "Jensen Huangs Wiedereinsetzung ist bereits konkret erfasst. Der spätere Wochenrückblick und die Kritik an der Nachfolgeplanung belegen keinen weiteren Personalentscheid.",
+      "duplicate_of": "h-6385cb57306fb2ef066694e0"
+    },
+    {
+      "id": "8cef8e6df345ab25107f030b",
+      "decision": "duplicate",
+      "reason": "Die FCC-Genehmigung für Starmind mit bis zu einer Million Satelliten ist bereits erfasst. Der Wochenrückblick beschreibt dieselbe Genehmigung und keinen zusätzlichen Ausbau- oder Betriebsmeilenstein.",
+      "duplicate_of": "h-bebb6aab1d09e5d98294ba98"
+    },
+    {
+      "id": "f015b9e85da79446910afbae",
+      "decision": "selected",
+      "reason": "Datierte Hersteller-Release-Notes belegen ein neues Update für mehrsprachige Agentenübergaben und Echtzeit-Sprachdialoge; eine entsprechende Meldung ist in der vorgelegten Historie nicht enthalten. Die Teilfunktionen bleiben als ein Versionsupdate gebündelt.",
+      "item": {
+        "title": "Kore.ai Artemis 1.10.3 verbessert Agentenübergaben und Sprachanrufe mit Azure OpenAI Realtime und Grok",
+        "summary": "Laut Kore.ai erhält Artemis 1.10.3 die ursprüngliche Anrufersprache bei der Rückkehr zum Supervisor-Agenten und ermöglicht anpassbare, übersetzbare Routing-Rückfragen. Für Azure OpenAI Realtime und Grok kommen Aufforderungen bei Stille hinzu; bei OpenAI und Azure entfällt laut Anbieter eine bisher mögliche Verzögerung von bis zu zwei Minuten nach Tool-Aufrufen ohne gesprochene Antwort. Die Transkript-API kann über includeSummary eine Sitzungszusammenfassung mitliefern; DELEGATE-Klauseln werden jeweils nur einmal pro Turn ausgeführt, bei höchstens 64 Delegationen pro Turn.",
+        "category": "agents",
+        "impact": 2,
+        "date": "2026-11-28",
+        "change_type": "update"
+      }
+    }
+  ],
+  "briefing_sha256": "6f53b194699215b8661d0697a01cb2853f47e8aaf7894ac2b90b62fbbee89870",
+  "created_at": "2026-11-30T07:39:13.504987+00:00"
+}
