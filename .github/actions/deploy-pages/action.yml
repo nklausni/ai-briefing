@@ -1,0 +1,53 @@
+name: Upload and deploy Pages
+description: Deploy one fresh archive of the checked-out site and report the Pages result
+inputs:
+  attempt:
+    description: Attempt number used in the artifact name
+    required: true
+  allow_retry:
+    description: Hand an explicit deployment_failed status to the next attempt
+    default: 'false'
+outputs:
+  retry:
+    description: Pages confirmed a failure eligible for another upload
+    value: ${{ steps.monitor.outputs.retry }}
+  page_url:
+    description: URL returned by Pages
+    value: ${{ steps.deployment.outputs.page_url }}
+runs:
+  using: composite
+  steps:
+    - name: Upload static site
+      id: upload
+      uses: actions/upload-pages-artifact@v3
+      with:
+        path: site
+        name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}-${{ inputs.attempt }}
+    - name: Create Pages deployment from uploaded artifact
+      id: deployment
+      uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+      env:
+        ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
+      with:
+        script: |
+          const { create } = require(process.env.GITHUB_WORKSPACE + '/scripts/deploy-pages.cjs');
+          await create({ github, context, core }, process.env.ARTIFACT_ID);
+    - name: Wait for Pages deployment
+      id: monitor
+      uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+      env:
+        DEPLOYMENT_ID: ${{ steps.deployment.outputs.deployment_id }}
+        ALLOW_RETRY: ${{ inputs.allow_retry }}
+      with:
+        script: |
+          const { wait } = require(process.env.GITHUB_WORKSPACE + '/scripts/deploy-pages.cjs');
+          await wait({ github, context, core }, process.env.DEPLOYMENT_ID, {
+            allowRetry: process.env.ALLOW_RETRY === 'true',
+          });
+    - name: Cancel unfinished Pages deployment
+      if: ${{ (failure() || cancelled()) && steps.deployment.outputs.deployment_id != '' && steps.monitor.outputs.terminal != 'true' }}
+      env:
+        GH_TOKEN: ${{ github.token }}
+        DEPLOYMENT_ID: ${{ steps.deployment.outputs.deployment_id }}
+      shell: bash
+      run: gh api --silent --method POST "repos/$GITHUB_REPOSITORY/pages/deployments/$DEPLOYMENT_ID/cancel"

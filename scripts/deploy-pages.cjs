@@ -20,7 +20,7 @@ async function create({ github, context, core }, artifactId) {
   core.setOutput('page_url', data.page_url);
 }
 
-async function wait({ github, context, core }, id, delay = sleep) {
+async function wait({ github, context, core }, id, { allowRetry = false, delay = sleep } = {}) {
   const params = { ...context.repo, pages_deployment_id: id };
   const deadline = Date.now() + 600_000;
   while (Date.now() < deadline) {
@@ -35,6 +35,11 @@ async function wait({ github, context, core }, id, delay = sleep) {
     if (status === 'succeed') return;
     if (terminalErrors.has(status)) {
       core.setOutput('terminal', 'true');
+      if (status === 'deployment_failed' && allowRetry) {
+        core.warning('Pages reported deployment_failed for ' + id + '. Retrying with a fresh upload.');
+        core.setOutput('retry', 'true');
+        return;
+      }
       throw new Error('Pages deployment ' + id + ': ' + status);
     }
     await delay(5000);

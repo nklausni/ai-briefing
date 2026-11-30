@@ -23,7 +23,7 @@ test('deploys the upload receipt without listing artifacts, then waits for that 
   const api = fixture([{ id: 'd1', page_url: 'https://example.test' },
     Object.assign(new Error('not visible yet'), { status: 404 }), { status: 'deploying' }, { status: 'succeed' }]);
   await create(api, '15001754071');
-  await wait(api, api.outputs.deployment_id, async () => {});
+  await wait(api, api.outputs.deployment_id, { delay: async () => {} });
   assert.equal(api.requests[0].route, 'POST /repos/{owner}/{repo}/pages/deployments');
   assert.equal(api.requests[0].params.artifact_id, 15001754071);
   assert.equal(api.requests[0].params.pages_build_version, api.context.sha);
@@ -45,4 +45,26 @@ test('reports a terminal Pages error and never creates a second deployment', asy
   const api = fixture([{ status: 'deployment_content_failed' }]);
   await assert.rejects(wait(api, 'd2'), /deployment_content_failed/);
   assert.equal(api.requests.length, 1);
+});
+
+test('a confirmed generic Pages failure authorizes a fresh upload on a nonfinal attempt', async () => {
+  const api = fixture([{ status: 'deployment_failed' }]);
+  await wait(api, 'd1', { allowRetry: true });
+  assert.equal(api.outputs.retry, 'true');
+  assert.equal(api.outputs.terminal, 'true');
+});
+
+test('the last attempt reports a repeated deployment failure', async () => {
+  const api = fixture([{ status: 'deployment_failed' }]);
+  await assert.rejects(wait(api, 'd3', { allowRetry: false }), /deployment_failed/);
+  assert.notEqual(api.outputs.retry, 'true');
+});
+
+test('content errors, cancellation and ambiguous network errors never authorize a new deployment', async () => {
+  for (const reply of [{ status: 'deployment_content_failed' }, { status: 'deployment_cancelled' },
+    { status: 'deployment_lost' }, Object.assign(new Error('access denied'), { status: 403 })]) {
+    const api = fixture([reply]);
+    await assert.rejects(wait(api, 'd1', { allowRetry: true }));
+    assert.notEqual(api.outputs.retry, 'true');
+  }
 });
