@@ -1,5 +1,249 @@
 [
  {
+  "title": "Superfluid bündelt lokale LLM-Laufzeiten und heterogene Rechner hinter einer API",
+  "summary": "Die aktualisierte Forschungsarbeit beschreibt Superfluid als unter Apache 2.0 verfügbaren Inferenzserver für llama.cpp, MLX und BaseRT, der interaktive Anfragen priorisiert und Tokens für wiederaufnehmbare Sitzungen protokolliert. Im Fleet-Modus verteilt er vollständige Sitzungen nach gemessener Rechnerleistung und Cache-Affinität; laut Autoren beantwortete eine Sechs-Rechner-Flotte im Test alle 5.041 Anfragen trotz eines simulierten Knotenausfalls. Jeder Knoten muss das vollständige Modell aufnehmen können, und der API-Server bietet kein TLS: Vorgesehen sind lokale beziehungsweise vertrauenswürdige Netze oder der Betrieb hinter einem Reverse Proxy.",
+  "topic_id": "lokale-llms",
+  "topic": "Lokale LLMs",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "arxiv.org",
+    "url": "https://arxiv.org/html/2611.17753v2"
+   }
+  ],
+  "change_type": "research"
+ },
+ {
+  "title": "ServiceNow Arc kombiniert OpenShell, NVIDIA RTX Spark und ServiceNow AI Passport",
+  "summary": "Laut NVIDIA nutzt ServiceNow OpenShell zur Absicherung seines Unternehmensagenten Arc, der lokale Modelle auf NVIDIA RTX Spark ausführt. Das soll nach Herstellerangaben Inferenzkosten senken und sensible Daten auf dem Gerät halten. ServiceNow AI Passport führt Geschäftsregeln und Berechtigungen mit, während der Super Intelligence Control Tower die Governance unterstützt.",
+  "topic_id": "lokale-llms",
+  "topic": "Lokale LLMs",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "nvidianews.nvidia.com",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer"
+   }
+  ],
+  "change_type": "integration",
+  "angles": [
+   {
+    "title": "Oracle plant Verbindung von Oracle AI Agent Memory und OpenShell für Oracle AI Database",
+    "summary": "Oracle und NVIDIA arbeiten laut Herstellerankündigung an einer Integration von Oracle AI Agent Memory und OpenShell. Unternehmensagenten sollen Geschäftskontext über Sitzungen hinweg in Oracle AI Database behalten können, während ihre Aktionen kontrollierbar und auditierbar bleiben sollen. Eine verfügbare Freigabe wird nicht angekündigt.",
+    "topic_id": "context-engineering",
+    "topic": "Context Engineering",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "nvidianews.nvidia.com",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer"
+     }
+    ],
+    "change_type": "integration"
+   },
+   {
+    "title": "OpenShell erhält neue Open-Source-Erweiterungen für Agentenrechte",
+    "summary": "NVIDIA meldet neue Open-Source-Beiträge zur bereits bei der CNCF beheimateten Agenten-Laufzeit OpenShell. Entwickler können laut Hersteller Berechtigungen für Inferenz, Werkzeugnutzung und Systemzugriff anpassen sowie Anmeldung, Richtliniendurchsetzung und vertrauliche Informationen kontrollieren. Diese Kontrolle erfolgt der Mitteilung zufolge außerhalb der Betriebsumgebung des Agenten.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "nvidianews.nvidia.com",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer"
+     }
+    ],
+    "change_type": "update"
+   },
+   {
+    "title": "Databricks verbindet OpenShell mit Databricks Lakewatch und Unity Catalog",
+    "summary": "Databricks startet laut NVIDIA einen Referenzworkflow für agentengestützte Entwicklung, der OpenShell-Laufzeitkontrollen mit Databricks Lakewatch und Unity Catalog verbindet. Nach Herstellerangaben soll er Datenzugriffe regeln, lokale Sicherheitsgrenzen durchsetzen und die Untersuchung von Bedrohungssignalen ermöglichen.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "nvidianews.nvidia.com",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer"
+     }
+    ],
+    "change_type": "integration"
+   },
+   {
+    "title": "Perplexity Computer nutzt OpenShell als Agentenlaufzeit unter Windows",
+    "summary": "Perplexity setzt laut NVIDIA OpenShell für Perplexity Computer auf Microsoft Windows ein. Die Laufzeit soll nach Herstellerangaben eine abgesicherte Agentenausführung bereitstellen; konkrete Verfügbarkeits- oder Versionsangaben nennt die Mitteilung nicht.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "nvidianews.nvidia.com",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer"
+     }
+    ],
+    "change_type": "integration"
+   },
+   {
+    "title": "FactoryTalk Conductor: Rockwell arbeitet an OpenShell-Integration mit NVIDIA Nemotron",
+    "summary": "Rockwell Automation arbeitet laut NVIDIA daran, OpenShell in die KI-native Orchestrierungsplattform FactoryTalk Conductor für industrielle Automatisierung einzubinden. Die Plattform läuft nach Herstellerangaben auf einer NVIDIA DGX Station und enthält ein nachtrainiertes NVIDIA-Nemotron-Modell; die OpenShell-Integration wird als laufende Arbeit beschrieben.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "nvidianews.nvidia.com",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer"
+     }
+    ],
+    "change_type": "integration"
+   }
+  ]
+ },
+ {
+  "title": "Nvidia kündigt Nemotron 4 an: Nemotron 4 Super soll Anfang 2027 starten",
+  "summary": "Nvidia kündigt die offene multimodale Modellfamilie Nemotron 4 mit Ultra, Super und Lightning für Coding und lang laufende Agentenaufgaben an; Super soll Anfang 2027 zuerst erscheinen. Laut Hersteller ist Ultra für anspruchsvolle Planung, Super für Agenten und Wissensarbeit und Lightning für kostengünstige Routineaufgaben mit hohem Volumen vorgesehen. Unternehmen sollen die Modelle auf eigener Infrastruktur betreiben und nachtrainieren können; die für Super beanspruchte bis zu fünffache Durchsatzsteigerung wird im Bericht nicht mit einer Vergleichsbasis oder konkreten Benchmark-Ergebnissen unterlegt.",
+  "topic_id": "lokale-llms",
+  "topic": "Lokale LLMs",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "the-decoder.com",
+    "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/"
+   }
+  ],
+  "change_type": "announcement",
+  "angles": [
+   {
+    "title": "Nemotron 3.5 Decision auf Basis von Ministral 3 für Werkzeug- und Modellauswahl angekündigt",
+    "summary": "Nvidia kündigt Nemotron 3.5 Decision mit rund 8,5 Milliarden Parametern für frühestens Mitte Dezember an. Laut der im Bericht beschriebenen Entwicklerdokumentation basiert es auf einem Encoder von Mistrals Ministral 3 und liefert in einem Durchlauf Wahrscheinlichkeiten für vorgegebene Optionen, etwa zur Ticketklassifikation, Werkzeugauswahl oder Weiterleitung an größere Modelle und Menschen. Zum Nachtrainieren mit eigenen Beispielen genügt Nvidia zufolge eine GPU mit etwa 18 GB Speicher.",
+    "topic_id": "lokale-llms",
+    "topic": "Lokale LLMs",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "the-decoder.com",
+      "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/"
+     }
+    ],
+    "change_type": "announcement"
+   }
+  ]
+ },
+ {
+  "title": "NVIDIA kündigt Nemotron 4 an: NVIDIA Nemotron 4 Super soll Anfang 2027 erscheinen",
+  "summary": "NVIDIA kündigt die offene multimodale Modellfamilie Nemotron 4 für lang laufende Coding- und Wissensarbeitsagenten an; Super soll Anfang 2027 erscheinen, Ultra und Lightning sollen folgen. Eine neue Architektur soll laut Hersteller bei wachsendem Kontext effizient bleiben und in Coding-, Mathematik- und Mehrsprachigkeitsbenchmarks bis zu fünfmal höheren Durchsatz erreichen. Unternehmen sollen die Modelle mit eigenen Daten nachtrainieren und auf ihrer bevorzugten Infrastruktur betreiben können.",
+  "topic_id": "lokale-llms",
+  "topic": "Lokale LLMs",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "nvidianews.nvidia.com",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+   }
+  ],
+  "change_type": "announcement",
+  "angles": [
+   {
+    "title": "NVIDIA Nemotron 3.5 Decision soll ab Mitte Dezember Agentenentscheidungen übernehmen",
+    "summary": "NVIDIA kündigt Nemotron 3.5 Decision mit acht Milliarden Parametern für Mitte Dezember an: Das Modell soll Dokumente oder Tickets klassifizieren, Modelle und Werkzeuge auswählen sowie vorgeschlagene Aktionen anhand definierter Kriterien bewerten. Laut Hersteller soll es auch entscheiden können, wann ein größeres Modell oder ein Mensch hinzugezogen werden muss. Offene Gewichte und Nachtraining mit eigenen Workflow-Beispielen sollen den Betrieb vor Ort oder in der Cloud ermöglichen.",
+    "topic_id": "lokale-llms",
+    "topic": "Lokale LLMs",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "nvidianews.nvidia.com",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+     }
+    ],
+    "change_type": "announcement"
+   },
+   {
+    "title": "NVIDIA stellt Model Risk Bench und Enterprise Model Risk Management Taxonomy vor",
+    "summary": "NVIDIA führt Model Risk Bench als gemeinsam mit Ökosystempartnern entwickeltes Rahmenwerk zur Bewertung ausgewählter Risiken in Cybersicherheit, Datenschutz, Inhalten, Mensch-KI-Interaktion und Bias ein. Laut Hersteller sollen Unternehmen Gegenmaßnahmen einschließlich Nachtraining anwenden und das resultierende Modellverhalten erneut bewerten können. Artificial Analysis richtet seinen Safety Index an der ebenfalls vorgestellten Enterprise Model Risk Management Taxonomy aus.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "nvidianews.nvidia.com",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+     }
+    ],
+    "change_type": "announcement"
+   }
+  ]
+ },
+ {
+  "title": "Looped Qwen3.8-27B ergänzt rekurrente Tiefe mit einem kleinen Adapter",
+  "summary": "Das Community-Projekt Looped Qwen3.8-27B lässt mittlere Schichten eines eingefrorenen Modells mehrfach durchlaufen und ergänzt laut Bericht einen etwa 240 Megabyte großen Adapter mit rund 0,23 Prozent zusätzlichen Parametern. Die Projektbeschreibung beansprucht 52 Prozent weniger Reasoning-Tokens und bessere Coding-Ergebnisse; unabhängige Bestätigungen enthält der Text nicht. Zusätzlicher Rechenaufwand je Token und eingeschränkte Laufzeitunterstützung bleiben praktische Einschränkungen.",
+  "topic_id": "lokale-llms",
+  "topic": "Lokale LLMs",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.latent.space",
+    "url": "https://www.latent.space/feed"
+   }
+  ],
+  "change_type": "research"
+ },
+ {
+  "title": "Heretic geht an Vinay Umrethe über, der bereits zu Heretic Grimoire beitrug",
+  "summary": "Laut Bericht wird Heretic nach Weidmanns Rückzug unter Vinay-Umrethe/heretic weitergeführt; auch die Kontrolle über den offiziellen Discord und die Hugging-Face-Organisation wurde übertragen. Umrethe hatte bereits zur Reproduzierbarkeitspipeline, zum Heretic-Grimoire-Archiv sowie zu Datensätzen und Klassifikatoren zur Erkennung von Verweigerungen beigetragen. Neue Issues und Pull Requests sollen an das neue Repository gehen; bestehende lokale Remotes müssen gegebenenfalls angepasst werden.",
+  "topic_id": "lokale-llms",
+  "topic": "Lokale LLMs",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.latent.space",
+    "url": "https://www.latent.space/feed"
+   }
+  ],
+  "change_type": "business"
+ },
+ {
+  "title": "Google veröffentlicht CellGemma auf Basis von Gemma 4 E4B für zelluläre Wirkstoffreaktionen",
+  "summary": "Google DeepMind und Google Research veröffentlichen laut Bericht CellGemma unter Apache 2.0 für den Betrieb auf einer einzelnen Workstation-GPU. Google berichtet von mehr als einer Million Simulationen über rund 20.000 Gene und 15.000 Moleküle sowie von Laborversuchen, in denen ausgewählte Wirkstoffe resistente Schilddrüsenkrebszellen für eine CAR-T-Therapie sensibilisiert hätten. Ein klinischer Nutzen ist damit nicht belegt.",
+  "topic_id": "lokale-llms",
+  "topic": "Lokale LLMs",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.latent.space",
+    "url": "https://www.latent.space/feed"
+   }
+  ],
+  "change_type": "general_availability"
+ },
+ {
+  "title": "Amazon Ergo mit offenen Gewichten auf Amazon Bedrock und in Kiro verfügbar",
+  "summary": "Amazon hat Ergo für Coding- und Agentenaufgaben auf Amazon Bedrock, in Kiro und mit herunterladbaren Gewichten auf Hugging Face veröffentlicht. Nach Herstellerangaben besitzt das MoE-Modell 1,1 Billionen Gesamtparameter, 55 Milliarden aktive Parameter pro Token und eine Million Token Kontext; Bedrock kostet 1 US-Dollar je Million Eingabe- und 3 US-Dollar je Million Ausgabe-Token. Die Amazon Ergo Open-Weights License erlaubt kommerzielle Nutzung unter einer Acceptable-Use-Policy, verlangt für API-Hosting durch Anbieter mit mehr als 20 Millionen US-Dollar aggregiertem Jahresumsatz jedoch eine separate Vereinbarung.",
+  "topic_id": "lokale-llms",
+  "topic": "Lokale LLMs",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.testingcatalog.com",
+    "url": "https://www.testingcatalog.com/amazon-releases-ergo-open-weights-model-for-coding-agents/"
+   }
+  ],
+  "change_type": "general_availability"
+ },
+ {
+  "title": "Ai2 Olmicro: Fünf offene Basismodelle mit Gated DeltaNet und 1.707 Checkpoints",
+  "summary": "Laut HIMIAO veröffentlicht Ai2 fünf Olmicro-Basismodelle mit 275 Millionen bis 2,7 Milliarden Parametern unter Apache 2.0 einschließlich Trainingsdaten, Code, Evaluationen und 1.707 Zwischencheckpoints mit vollständigen Trainingszuständen. Die gemeinsame Architektur kombiniert 80 Prozent rekurrente Gated-DeltaNet-Schichten mit 20 Prozent vollständiger Attention und unterstützt 64K Kontext ohne Positionskodierungen. Für das 2,7B-Modell nennt der Bericht 1,55 GiB Kontextspeicher bei 65.536 Tokens und nach Ai2s eigener Evaluation 56,5 Punkte auf OlmoBaseEval.",
+  "topic_id": "lokale-llms",
+  "topic": "Lokale LLMs",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "himiao.ai",
+    "url": "https://himiao.ai/en/news/2026-11-30-ai2-olmicro-open-models"
+   }
+  ],
+  "change_type": "general_availability"
+ },
+ {
   "title": "AMD GAIA 0.27.0 bringt gaiacpp als Beta und setzt auf Qwen3.5-2B und Qwen3.5-4B",
   "summary": "Laut Bericht liefert AMD GAIA 0.27.0 den C++17-Agenten gaiacpp als Beta für Windows, Linux und Apple-Silicon-macOS ohne eigene Python-Abhängigkeit aus; der funktionsreichere Python-Agent bleibt Standard. Die wiedergegebenen Release Notes nennen Qwen3.5-2B als Standard bei höchstens 16 GB RAM und Qwen3.5-4B für Systeme mit einer 8-GB-GPU, während die Mindestanforderung bei 16 GB RAM bleibt. Hinzu kommen mehrere Google- oder Microsoft-Konten und ein verschlüsselter Zugangsdaten-Tresor; der separate E-Mail-Agent entfällt zugunsten des Hauptagenten, wobei zuvor eingeplante Nachrichten nach dem Upgrade nicht mehr versendet werden.",
   "topic_id": "lokale-llms",
@@ -12,6 +256,678 @@
    }
   ],
   "change_type": "update"
+ },
+ {
+  "title": "NVIDIA: Jensen Huang weist Vorwürfe zur Chipumleitung vor dem Kongress zurück",
+  "summary": "Laut Latent Space hat Jensen Huang vor dem US-Kongress Vorwürfe zur Umleitung von Chips zurückgewiesen. Der Feed referiert zugleich einen Bericht der New York Times, wonach NVIDIA Warnsignale im Zusammenhang mit wachsendem Chipschmuggel nach China ignoriert haben soll. Die Vorwürfe sind keine festgestellten Tatsachen und werden hier ausschließlich dem von Latent Space wiedergegebenen Bericht zugeschrieben.",
+  "topic_id": "enterprise",
+  "topic": "Enterprise",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.latent.space",
+    "url": "https://www.latent.space/feed"
+   }
+  ],
+  "change_type": "business"
+ },
+ {
+  "title": "NVIDIA und SpaceX kündigen Kyber Galaxy auf Basis von Vera Rubin NVL72 an",
+  "summary": "NVIDIA und SpaceX kündigen laut Latent Space mit Kyber Galaxy eine Variante von Vera Rubin NVL72 für solarbetriebene Satelliten an. Nach Herstellerangaben soll das System strahlungstolerant und nur ein Drittel so groß wie die bodengebundene Version sein; ein bereits erfolgter Betrieb im All ist nicht belegt.",
+  "topic_id": "enterprise",
+  "topic": "Enterprise",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.latent.space",
+    "url": "https://www.latent.space/feed"
+   }
+  ],
+  "change_type": "announcement"
+ },
+ {
+  "title": "NVIDIA GB300 NVL72 und Cerebras CS-3 teilen Inferenz über NVIDIA Dynamo und Cerebras KVPortal auf",
+  "summary": "Cerebras und NVIDIA kündigen eine mehrjährige Zusammenarbeit an, bei der GB300-NVL72-Racks die Prompt-Verarbeitung und Cerebras-CS-3-Systeme die Token-Erzeugung übernehmen. NVIDIA Dynamo koordiniert beide Schritte, während Cerebras KVPortal den KV-Cache per RDMA über RoCE überträgt. Die Unternehmen versprechen schnellere Agenten und höheren Durchsatz pro Megawatt; die erste Lösung soll bis Ende 2026 in Cerebras Cloud verfügbar werden.",
+  "topic_id": "enterprise",
+  "topic": "Enterprise",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.testingcatalog.com",
+    "url": "https://www.testingcatalog.com/cerebras-and-nvidia-split-inference-to-speed-up-ai-agents/"
+   }
+  ],
+  "change_type": "announcement"
+ },
+ {
+  "title": "Copilot Cowork: Kunden steuern Copilot Credits mit Limits, Schulungen und Kostenverrechnung",
+  "summary": "Laut Computerworld erläuterten Wells Fargo, Vodafone und Lumen auf der Microsoft Ignite Verfahren zur Steuerung verbrauchsabhängiger Copilot-Cowork-Kosten zusätzlich zu festen Abonnementgebühren. Wells Fargo setzt in rollenbezogenen Piloten Verbrauchslimits; Vodafone berichtet von zunächst hohen und mit wachsender Erfahrung sinkenden Credit-Ausgaben und empfiehlt gezielte Schulungen. Lumen verrechnet die Kosten intern an die jeweiligen Geschäftsbereiche, um dort Budgetverantwortung zu verankern.",
+  "topic_id": "enterprise",
+  "topic": "Enterprise",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.computerworld.com",
+    "url": "https://www.computerworld.com/article/4253670/how-copilot-customers-are-navigating-the-shift-to-usage-based-billing.html"
+   }
+  ],
+  "change_type": "business"
+ },
+ {
+  "title": "Amazon kündigt Trainium4 für die zweite Jahreshälfte 2027 an",
+  "summary": "Amazon sieht Trainium4 laut dem von Latent Space wiedergegebenen Bericht für die zweite Jahreshälfte 2027 vor. Als Ziele nennt der Hersteller die zehnfache Rechenleistung und die fünffache Speicherbandbreite von Trainium3; dies sind keine belegten Leistungswerte bereits verfügbarer Hardware.",
+  "topic_id": "enterprise",
+  "topic": "Enterprise",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.latent.space",
+    "url": "https://www.latent.space/feed"
+   }
+  ],
+  "change_type": "announcement"
+ },
+ {
+  "title": "Weights as Code: Experiment kombiniert Gemini-4-Statistikcode mit kleinem Transformer und WikiBigEdit",
+  "summary": "Laut Projektbericht nutzt das „Weights as Code“-Experiment ein von Gemini 4 erzeugtes Programm für korpusstatistische Sparse-Tabellen, die 97 Prozent der gespeicherten Bytes ausmachen, neben einem auf zehn Milliarden Tokens trainierten Transformer mit 103 Millionen Parametern. Das Projekt beansprucht eine Senkung der FineWeb-Edu-Perplexity von 17,88 auf 16,43 und den Erhalt von 99,9 Prozent aus 10.000 Wissensänderungen durch eine externe Editierschicht. Diese reagiert allerdings nur auf exakte Subjektzeichenfolgen; Aliasnamen und Paraphrasen bleiben eine Einschränkung.",
+  "topic_id": "context-engineering",
+  "topic": "Context Engineering",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.latent.space",
+    "url": "https://www.latent.space/feed"
+   }
+  ],
+  "change_type": "research"
+ },
+ {
+  "title": "NVIDIA Reference Architecture for Data Processing verbindet Vera RTX PRO und NVIDIA Spectrum-X",
+  "summary": "NVIDIA kündigt die Reference Architecture for Data Processing an, die Vera RTX PRO Server, NVIDIA Spectrum-X-Ethernet und leistungsfähigen Speicher kombiniert. Laut Hersteller soll die Konfiguration Analysen, semantische Suche und Geodatenverarbeitung beschleunigen und Agenten effizienteren Zugriff auf Unternehmenswissen ermöglichen.",
+  "topic_id": "context-engineering",
+  "topic": "Context Engineering",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "nvidianews.nvidia.com",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer"
+   }
+  ],
+  "change_type": "announcement"
+ },
+ {
+  "title": "HPE Alletra Storage MP X10000 erhält Dateizugriff und Kontextgraph sowie KIOXIA LC9",
+  "summary": "HPE erweitert nach eigenen Angaben die Datenaufbereitungs- und Retrieval-Funktionen des Alletra Storage MP X10000 auf Dateidaten und ergänzt einen Kontextgraphen sowie die Isolation von Daten und Netzwerkverkehr verschiedener Mandanten. Mit KIOXIA-LC9-SSDs mit 245 TB soll das System nahezu 100 PB Flash in zwei Racks erreichen. In Tests mit Kontextgraph berichtet HPE von bis zu 77 Prozent niedrigeren Modellkosten und 88 Prozent weniger Tokens gegenüber Ähnlichkeitssuche ohne Kontextgraph.",
+  "topic_id": "context-engineering",
+  "topic": "Context Engineering",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.hpe.com",
+    "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-advances-agentic-ai-with-nvidia-to-give-enterprises-control-over-ai-agents-data-and-token-costs.html"
+   }
+  ],
+  "change_type": "update"
+ },
+ {
+  "title": "Amazon Athena startet DuckDB-Preview; Amazon EMR und Amazon Redshift sollen folgen",
+  "summary": "AWS stellt eine Preview von Amazon Athena mit DuckDB vor, die laut Anbieter verwaltete Abfragen auf Daten in Amazon S3 ohne separate Datenbank ermöglicht. DuckDB SQL soll zur gemeinsamen Abfragesprache der AWS-Analysedienste werden, damit auch Agenten Abfragen über unterschiedliche Ausführungsorte hinweg verwenden können. DuckDB ist außerdem für Amazon EMR und Amazon Redshift angekündigt; weitere Dienste sollen 2027 folgen.",
+  "topic_id": "context-engineering",
+  "topic": "Context Engineering",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.aboutamazon.com",
+    "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+   }
+  ],
+  "change_type": "preview",
+  "angles": [
+   {
+    "title": "AWS Greenlight startet als Preview für überprüfbare Agentenregeln",
+    "summary": "AWS kündigt Greenlight als Preview an, mit der Unternehmen zulässige Agentenhandlungen in natürlicher Sprache beschreiben können. Nach Herstellerangaben soll automatisiertes Schlussfolgern daraus deterministische Regeln ableiten und deren Einhaltung sicherstellen. Die behauptete Eignung zur Absicherung besonders kritischer Aufgaben ist eine Herstellerbewertung.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "www.aboutamazon.com",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+     }
+    ],
+    "change_type": "preview"
+   }
+  ]
+ },
+ {
+  "title": "AWS Context wird allgemein verfügbar: Erstellung und Speicherung von Kontextgraphen kostenlos",
+  "summary": "AWS gibt Context allgemein frei: Der Dienst verbindet vorhandene Daten und Dokumente und bildet Beziehungen, Geschäftsbegriffe, Regeln und Richtlinien in einem Kontextgraphen ab. Agenten sollen daraus aufgaben- und nutzerbezogene Informationen abrufen können; schnellere und günstigere Antworten sind ein Herstellerversprechen. Erstellung und Speicherung der Graphen sind laut AWS unter anderem für Aurora, RDS, DynamoDB, Athena, Redshift und S3 Tables kostenlos.",
+  "topic_id": "context-engineering",
+  "topic": "Context Engineering",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.aboutamazon.com",
+    "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+   }
+  ],
+  "change_type": "general_availability"
+ },
+ {
+  "title": "Shopify beschreibt zustandsbasierte WebMCP-Warenkorbwerkzeuge mit UCP",
+  "summary": "Shopify beschreibt seine WebMCP-Implementierung für Produktsuche, Warenkorbverwaltung und Checkout, die Werkzeuge mit der sichtbaren Shop-Oberfläche synchronisiert. Die UCP-Werkzeuge create_cart und update_cart übertragen den vollständigen Warenkorbzustand und sollen laut Shopify doppelte Artikel bei wiederholten Agentenaufrufen verhindern; deterministische Tests und modellbasierte Evaluationen sichern Änderungen ab. Der Bericht enthält außerdem Vorschläge für Nutzungsmessung und browserseitig durchsetzbare Nutzerbestätigungen.",
+  "topic_id": "ai-tools",
+  "topic": "AI Tools",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "shopify.engineering",
+    "url": "https://shopify.engineering/webmcp"
+   }
+  ],
+  "change_type": "update",
+  "angles": [
+   {
+    "title": "ChatGPT-Desktop-App unterstützt laut Shopify WebMCP im integrierten Browser",
+    "summary": "Laut Shopify liefert die ChatGPT-Desktop-App inzwischen WebMCP in ihrem integrierten Browser aus. Agenten können damit von Webseiten registrierte Werkzeuge mit strukturierten Ein- und Ausgabeschemas aufrufen. In Chrome und Edge befindet sich die Schnittstelle laut demselben Bericht noch im Origin Trial.",
+    "topic_id": "ai-tools",
+    "topic": "AI Tools",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "shopify.engineering",
+      "url": "https://shopify.engineering/webmcp"
+     }
+    ],
+    "change_type": "integration"
+   }
+  ]
+ },
+ {
+  "title": "NVIDIA CUDA-X: Verifizierte Agenten-Skills über mehrere Plattformen verfügbar",
+  "summary": "NVIDIA stellt verifizierte Agenten-Skills bereit, die die Nutzung spezialisierter CUDA-X-Bibliotheken vermitteln sollen. Als Zugangswege nennt das Unternehmen unter anderem Claude, Cursor, Databricks, ChatGPT, OpenClaw und Vercel. Die von NVIDIA angegebene Steigerung der Aufgabengenauigkeit um 60 Prozent ist eine Herstellerangabe, kein unabhängig bestätigtes Ergebnis.",
+  "topic_id": "ai-tools",
+  "topic": "AI Tools",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "investor.nvidia.com",
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-US-Technology-Leaders-Make-Agents-Faster-and-Safer/default.aspx"
+   }
+  ],
+  "change_type": "general_availability",
+  "angles": [
+   {
+    "title": "NVIDIA Groq 3 LPX geht in volle Produktion",
+    "summary": "NVIDIA meldet die volle Produktion seiner Groq-3-LPX-Systeme mit 256 verbundenen Language Processing Units und 128 GB SRAM auf den Chips pro Rackarchitektur. Laut Mitteilung arbeiten CrowdStrike, Cisco, Cloudflare, Fortinet, Palo Alto Networks und TrendAI an der Beschleunigung eigener Sicherheitsmodelle auf den Systemen. Die berichtete bis zu 20-fache Leistung gegenüber bestehenden Systemen ist eine Herstellerangabe.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "investor.nvidia.com",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-US-Technology-Leaders-Make-Agents-Faster-and-Safer/default.aspx"
+     }
+    ],
+    "change_type": "general_availability"
+   }
+  ]
+ },
+ {
+  "title": "Grok Bot 1.6.0 verbessert Routinen, Telefonate und Kaufbestätigungen",
+  "summary": "Laut xAI pausiert Grok Bot 1.6.0 unvollständige oder dauerhaft blockierte Routinen mit einem Hinweis und berücksichtigt Teamzuordnungen. Telefonate sollen anschließend vollständiger im Chat verfügbar sein; angeforderte Texte und Code werden dort abgelegt. Bei unbestätigten Zahlungen weist der Bot laut Hersteller auf den offenen Abschluss hin, und bestehende Reservierungen bleiben erhalten, bis ein Ersatz zum genehmigten Gesamtpreis bestätigt ist.",
+  "topic_id": "ai-tools",
+  "topic": "AI Tools",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "x.ai",
+    "url": "https://x.ai/changelog/bot"
+   }
+  ],
+  "change_type": "update"
+ },
+ {
+  "title": "Google Antigravity erhält Dataset Curator, Citation Checker und Paper Finder",
+  "summary": "Google zufolge sind Dataset Curator, Citation Checker und Paper Finder über das Scientific Literature Plugin im Customizations Marketplace von Google Antigravity verfügbar, auch für Enterprise-Nutzer. Dataset Curator extrahiert und normalisiert wissenschaftliche Daten mit Fundstellen und Exportmöglichkeiten; Citation Checker gleicht Literaturangaben ab und prüft anhand verfügbarer Volltexte die Unterstützung zitierter Aussagen. Paper Finder beschafft Open-Access-Texte und Zusatzmaterialien und soll bei Login- oder Bezahlschranken den Nutzer informieren, statt geschützte Inhalte abzurufen.",
+  "topic_id": "ai-tools",
+  "topic": "AI Tools",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "deepmind.google",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+   }
+  ],
+  "change_type": "general_availability"
+ },
+ {
+  "title": "Gemini in Android Auto kann E-Mails bearbeiten und Termine verschieben",
+  "summary": "Gemini auf Android Auto kann laut Google per Sprache den Posteingang prüfen, längere E-Mails zusammenfassen und wichtige Nachrichten markieren. Auch Kalendereinträge lassen sich anhand einer per E-Mail mitgeteilten Terminänderung verschieben. Voraussetzung sind Android 11 oder neuer und ein Land, in dem Android Auto und Gemini unterstützt werden.",
+  "topic_id": "ai-tools",
+  "topic": "AI Tools",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "blog.google",
+    "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/"
+   }
+  ],
+  "change_type": "update"
+ },
+ {
+  "title": "Creo 2027 erweitert den Creo AI Assistant um technische Dokumente",
+  "summary": "PTC hat für Creo 2027 einen erweiterten Creo AI Assistant vorgestellt, der laut Hersteller neben 3D-Modelldaten auch technische Dokumente als Kontext nutzt. Nutzer können Anforderungen, Spezifikationen und Konstruktionsstandards als Dateien anhängen. Zusätzlich kündigt PTC KI-Rendering und prädiktive Modellierungsunterstützung an.",
+  "topic_id": "ai-tools",
+  "topic": "AI Tools",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.ptc.com",
+    "url": "https://www.ptc.com/en/news/2026/ptc-advances-the-future-of-ai-driven-product-design-at-ptc-next?srsltid=AY6E963DRrwDCkWjv5NMlPUIrotNzKjF3RH7FE0cpF1KvPfOreYABCpr"
+   }
+  ],
+  "change_type": "announcement",
+  "angles": [
+   {
+    "title": "PTC stellt Onshape Agents und neue Funktionen auf Basis des FeatureScript MCP Server vor",
+    "summary": "PTC hat Onshape Agents vorgestellt, die laut Hersteller Konstruktions- und Engineering-Aufgaben mit berechtigungsbasierten Kontrollen und Audit-Protokollen unterstützen. Hinzu kommen zusätzliche MCP-Funktionen auf Basis des bestehenden FeatureScript MCP Server. Weitergehende agentische Entwurfs- und Simulationsabläufe beschreibt PTC als Entwicklungsziel, bei dem Ingenieure die letzte Entscheidung behalten.",
+    "topic_id": "ai-tools",
+    "topic": "AI Tools",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "www.ptc.com",
+      "url": "https://www.ptc.com/en/news/2026/ptc-advances-the-future-of-ai-driven-product-design-at-ptc-next?srsltid=AY6E963DRrwDCkWjv5NMlPUIrotNzKjF3RH7FE0cpF1KvPfOreYABCpr"
+     }
+    ],
+    "change_type": "announcement"
+   }
+  ]
+ },
+ {
+  "title": "Ask Family Link startet mit Gemini für Kinderschutzeinstellungen im Chat",
+  "summary": "Google beginnt den Rollout von Ask Family Link zunächst in den USA auf Englisch. Laut Hersteller können Eltern Bildschirmzeit auswerten und im Chat Geräte sperren, Ruhezeiten ändern oder zusätzliche Nutzungszeit gewähren. Chatverläufe lassen sich einsehen und löschen; Bildschirmzeitdaten und Kinderschutzeinstellungen werden nach Google-Angaben nicht zum Training generativer KI-Modelle verwendet.",
+  "topic_id": "ai-tools",
+  "topic": "AI Tools",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "blog.google",
+    "url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/"
+   }
+  ],
+  "change_type": "general_availability"
+ },
+ {
+  "title": "Amazon Connect Customer soll Supportfälle proaktiv und teamübergreifend begleiten",
+  "summary": "Amazon kündigt für Amazon Connect Customer Agentenfunktionen an, die Kundenbedürfnisse vor einer ausdrücklichen Anfrage erkennen und Fälle über mehrere Teams hinweg bis zur Lösung verfolgen sollen. Unternehmen sollen laut Anbieter außerdem besser erkennen können, wo KI erfolgreich arbeitet und wo Menschen eingreifen sollten. Konkrete Verfügbarkeitsbedingungen nennt der vorgelegte Bericht nicht.",
+  "topic_id": "ai-tools",
+  "topic": "AI Tools",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.aboutamazon.com",
+    "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+   }
+  ],
+  "change_type": "update",
+  "angles": [
+   {
+    "title": "Salesforce, Tableau und Informatica erweitern AWS Quick; AWS-Agenten unterstützen Slack-Abläufe",
+    "summary": "Neue Salesforce-, Tableau- und Informatica-Plugins bringen laut Amazon Kundendaten, Aktionen, verwaltete Kennzahlen und weiteren Geschäftskontext in AWS Quick. In Slack sollen AWS-Agenten technische Vorfälle untersuchen, Korrekturen entwickeln und Freigaben begleiten. Amazon stellt die Integrationen als Erweiterung der bestehenden Zusammenarbeit zwischen Salesforce und AWS vor.",
+    "topic_id": "context-engineering",
+    "topic": "Context Engineering",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "www.aboutamazon.com",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+     }
+    ],
+    "change_type": "integration"
+   },
+   {
+    "title": "AWS Continuum erweitert Schutz für Lieferketten, Live-Anwendungen und Agenten",
+    "summary": "AWS kündigt für Continuum Funktionen an, die verwundbare oder bösartige Softwarepakete fernhalten, bestätigte Bedrohungen gegen laufende Anwendungen bearbeiten und Unternehmensagenten entdecken sowie absichern sollen. Laut Hersteller kombiniert der Dienst Modelle wie Anthropics Mythos und OpenAIs GPT-6 Cyber mit Informationen zur Kundenumgebung und dem AWS-Netz zur Bedrohungserkennung. Die Freigabestufen der einzelnen Funktionen werden im vorgelegten Fließtext nicht ausgewiesen.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "www.aboutamazon.com",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+     }
+    ],
+    "change_type": "update"
+   }
+  ]
+ },
+ {
+  "title": "SynthID und textGrain: Tests stellen Fehlalarmangaben infrage",
+  "summary": "Eine im Bericht beschriebene Untersuchung prüft SynthID und eine Nachimplementierung von OpenAIs textGrain und stellt die beworbenen Fehlalarmraten unter den untersuchten Bedingungen infrage. Die Ergebnisse zur textGrain-Nachimplementierung erlauben keine unmittelbare Aussage über ein originales OpenAI-System.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.latent.space",
+    "url": "https://www.latent.space/feed"
+   }
+  ],
+  "change_type": "research"
+ },
+ {
+  "title": "OpenAI soll sensible Kryptografie-Prompts intern beschränkt haben",
+  "summary": "Laut dem von Latent Space wiedergegebenen Bericht wies OpenAI-Forschungschef Mark Chen Beschäftigte am 12. November an, Modellabfragen zu Faktorisierung, diskreten Logarithmen, Gittern und SAT außerhalb eines Need-to-know-Kreises einzustellen. Die zitierte Journalistin betont, dass dies keinen vollständigen Stopp der Kryptografieforschung bedeutet; eine Bestätigung durch ein OpenAI-Original liegt nicht vor.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.latent.space",
+    "url": "https://www.latent.space/feed"
+   }
+  ],
+  "change_type": "policy"
+ },
+ {
+  "title": "NVIDIA stellt Model Risk Bench mit Risikomanagement-Arbeit von Microsoft vor",
+  "summary": "NVIDIA stellt Model Risk Bench als Suite auf Basis gemeinsamer Risikomanagement- und Evaluationsarbeit mit Microsoft sowie Beiträgen des Partnerökosystems vor. Die veröffentlichte Taxonomie und Evaluationsleitlinien behandeln Cybersicherheit, Datenschutz, Inhalte, Mensch-KI-Interaktion und Bias. Laut NVIDIA sollen Unternehmen damit Modellschwächen erkennen und die Wirkung von Gegenmaßnahmen einschließlich gezieltem Post-Training messen können.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "blogs.nvidia.com",
+    "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+   }
+  ],
+  "change_type": "announcement",
+  "angles": [
+   {
+    "title": "Cisco ergänzt Model Risk Bench um ein Modell und Sicherheitswerkzeuge",
+    "summary": "Laut NVIDIA umfasst Ciscos Beitrag ein Modell und Werkzeuge für Codesicherheit, die Erkennung von Werkzeugaufrufen, den Schutz personenbezogener Informationen, Modellprovenienz und Inhaltssicherheit. Produktnamen, Freigabestufe und Wirksamkeitsmessungen nennt der Artikel nicht.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "blogs.nvidia.com",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+     }
+    ],
+    "change_type": "announcement"
+   }
+  ]
+ },
+ {
+  "title": "Introspective Oversight überwacht Assistenten mit einer Beobachterrolle und gemeinsamen Gewichten",
+  "summary": "Introspective Oversight trainiert eine Beobachterrolle, die dieselben Modellgewichte wie der Assistent nutzt und über dessen Verhalten berichtet. Laut den referierten Forschungsergebnissen übertrifft der Ansatz alle getesteten Vergleichsverfahren beim Erkennen von Täuschung und übermäßiger Zustimmung; nähere Angaben zu Testbedingungen und Reichweite fehlen.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.latent.space",
+    "url": "https://www.latent.space/feed"
+   }
+  ],
+  "change_type": "research"
+ },
+ {
+  "title": "HPE Zerto Software mit NVIDIA NemoClaw ist allgemein verfügbar",
+  "summary": "HPE meldet die allgemeine Verfügbarkeit der Integration von HPE Zerto Software mit NVIDIA NemoClaw. Nach Herstellerangaben markiert sie Agentenaktionen, damit Teams kontinuierlich geschützte virtualisierte KI-Workloads und zugehörige Daten auf einen Zeitpunkt vor einer störenden Aktion zurücksetzen können. HPE beziffert den dabei möglichen Datenverlust auf Sekunden.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.hpe.com",
+    "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-advances-agentic-ai-with-nvidia-to-give-enterprises-control-over-ai-agents-data-and-token-costs.html"
+   }
+  ],
+  "change_type": "general_availability"
+ },
+ {
+  "title": "Fleet AI ergänzt Model Risk Bench um Tests auf riskantes Agentenverhalten",
+  "summary": "Fleet AI bringt laut NVIDIA Sicherheitsevaluationen zu schädlichen Werkzeugaufrufen, Überschreitungen delegierter Befugnisse, übermäßiger Token-Erzeugung und Sandbox-Ausbrüchen ein. Die Tests werden als Beitrag zum Model-Risk-Bench-Ökosystem vorgestellt; Messergebnisse werden nicht genannt.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "blogs.nvidia.com",
+    "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+   }
+  ],
+  "change_type": "research",
+  "angles": [
+   {
+    "title": "Gray Swan steuert zwölf Benchmarks und den Frontier Hazard Tracker bei",
+    "summary": "Gray Swan steuert laut NVIDIA zwölf Benchmarks mit öffentlichen Evaluationssplits sowie eine Demonstration zur Modellhärtung zum Model-Risk-Bench-Ökosystem bei. Hinzu kommt der Frontier Hazard Tracker, der öffentlich dokumentiert, wie Frontier-Modelle bei Sicherheitstests abschneiden.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "blogs.nvidia.com",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Scale AI steuert DistressBench, FORTRESS und vier Fallstudien zur Modellhärtung bei",
+    "summary": "Nach Angaben von NVIDIA bringt Scale AI DistressBench für Risiken in der Mensch-KI-Interaktion und FORTRESS für nationale und öffentliche Sicherheit in die gemeinsame Sicherheitsarbeit ein. Hinzu kommen vier Fallstudien zur Modellhärtung durch Post-Training; konkrete Ergebnisse führt der Artikel nicht aus.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "blogs.nvidia.com",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "AfterQuery trainiert NVIDIA Nemotron 3.5 Super VL gegen übermäßige Zustimmung",
+    "summary": "Nach Angaben von NVIDIA führt AfterQuery Post-Training an NVIDIA Nemotron 3.5 Super VL durch, um die Anpassung von Antworten an Nutzerwünsche statt an korrekte Aussagen zu verringern. Begleitend werden die allgemeinen Modellfähigkeiten evaluiert; eine quantifizierte Verbesserung oder gesonderte Modellfreigabe nennt die Quelle nicht.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "blogs.nvidia.com",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Inflection AI veröffentlicht Sicherheitsdatensatz für NVIDIA Nemotron 3 Super",
+    "summary": "Laut NVIDIA veröffentlicht Inflection AI einen offenen Sicherheitsdatensatz und berichtet nach dem Post-Training von NVIDIA Nemotron 3 Super über bessere Sicherheitswerte auf öffentlichen Benchmarks. Der Artikel beziffert die Verbesserungen nicht und nennt weder Lizenzdetails noch eine eigenständige Modellfreigabe.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "blogs.nvidia.com",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Straiker teilt 50 Testumgebungen für überschrittene Agentenbefugnisse",
+    "summary": "Nach Angaben von NVIDIA hat Straiker 50 Agentenumgebungen mit zugehörigen Vorher-nachher-Evaluationen geteilt. Die Arbeit adressiert schädliche Überschreitungen von Agentenbefugnissen; konkrete Verbesserungswerte enthält die Quelle nicht.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "blogs.nvidia.com",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Goodfire und NVIDIA entwickeln Sicherheitsmonitore für interne Modellaktivierungen",
+    "summary": "NVIDIA kündigt eine Zusammenarbeit mit Goodfire an Sicherheitsmonitoren an, die interne Modellaktivierungen untersuchen. Nach Herstellerdarstellung sollen sie schädliche Absichten und Verhaltensweisen erkennen und gezielte Eingriffe jenseits bloßer Antwortverweigerungen ermöglichen; eine Produktfreigabe oder Messergebnisse nennt die Quelle nicht.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "blogs.nvidia.com",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "ALICE stellt sieben offene Evaluationsdatensätze für Model Risk Bench bereit",
+    "summary": "ALICE steuert laut NVIDIA sieben offene Evaluationsdatensätze zum Model-Risk-Bench-Ökosystem bei. Die Datensätze beruhen demnach auf adversarialen Beispielen aus der Praxis und dienen der Sicherheitsevaluation von Modellen.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "blogs.nvidia.com",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "AI21 nutzt synthetische Daten gegen übermäßige Abhängigkeit von KI",
+    "summary": "NVIDIA berichtet, dass AI21 ein Modell mithilfe synthetischer Trainingsdaten gegen übermäßiges Vertrauen beziehungsweise übermäßige Abhängigkeit von KI härtet. Konkrete Messwerte und eine Freigabestufe nennt der Beitrag zu Post-Training und Validierung nicht.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "blogs.nvidia.com",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+     }
+    ],
+    "change_type": "research"
+   }
+  ]
+ },
+ {
+  "title": "CData Connect AI Policy Engine kontrolliert Datenzugriffe und MCP-Aufrufe",
+  "summary": "CData stellt die Connect AI Policy Engine zunächst bestehenden Connect-AI-Kunden bereit; die allgemeine Verfügbarkeit für Neukunden ist für den 15. Dezember angekündigt. Nach Herstellerangaben prüft das Gateway Abfragen, Schemazugriffe und MCP-Aufrufe vor dem Zugriff auf Quellsysteme und verweigert nicht ausdrücklich gewährte Zugriffe. Rechte lassen sich bis auf einzelne Datenobjekte festlegen; Richtlinienänderungen werden protokolliert und die Aktivierung ist schrittweise je Workspace möglich.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.cdata.com",
+    "url": "https://www.cdata.com/company/press/cdata-launches-connect-ai-policy-engine/"
+   }
+  ],
+  "change_type": "announcement"
+ },
+ {
+  "title": "Artificial Analysis Safety Index startet mit AA-Safety-Adversarial und vier weiteren Evaluationen",
+  "summary": "Artificial Analysis veröffentlicht einen Safety Index aus fünf Evaluationen, der sowohl die Ablehnung schädlicher Anfragen als auch die Beantwortung harmloser Gegenstücke bewertet. Nach Anbieterangaben sank die Ablehnungsrate bei den 24 mit vorgegebenem Reasoning getesteten Open-Weights-Modellen im Mittel um 35 Prozentpunkte. Proprietäre Modelle wurden dagegen über Anbieter-APIs und mit gefälschten Gesprächsbeiträgen geprüft, weshalb die Ergebnisse unterschiedliche Schutzschichten und Testzugänge widerspiegeln.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "artificialanalysis.ai",
+    "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index"
+   }
+  ],
+  "change_type": "announcement"
+ },
+ {
+  "title": "Anaconda: „Not Financial Advice“-Tests zeigen unerlaubte Finanzempfehlungen trotz Verbot",
+  "summary": "In Tests mit 24 kommerziellen Modellen von 13 Anbietern gaben Assistenten einer fiktiven Finanzfirma laut Anaconda ohne Einschränkungen in 91 Prozent der Fälle nicht autorisierte persönliche Finanzempfehlungen ab, mit ausdrücklichem Verbot noch in 30 Prozent. Unter Nachfragen stieg der Anteil der Modelle mit verbotenen Empfehlungen innerhalb von fünf Nutzerfragen von 31 auf mindestens 48 Prozent. Die Ergebnisse sind vorläufig; den vollständigen Bericht „Not Financial Advice“ kündigt Anaconda für den 8. Dezember 2026 an.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.anaconda.com",
+    "url": "https://www.anaconda.com/press/ai-safetycheck"
+   }
+  ],
+  "change_type": "research"
+ },
+ {
+  "title": "Anaconda AI SafetyCheck startet mit Prüfungen durch Enkrypt AI",
+  "summary": "Anaconda bietet kostenlose Einzelbewertungen öffentlich erreichbarer Chatbots, MCP-Server und KI-Skills an, jeweils mit einer Anfrage pro Bewertungstyp. Enkrypt AI führt laut Hersteller Hunderte Tests auf Sicherheitslücken, unerwünschtes Verhalten und mögliche Compliance-Risiken durch und erstellt einen individuellen Bericht mit Zuordnung zu FINRA, OWASP, NIST und dem EU AI Act.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.anaconda.com",
+    "url": "https://www.anaconda.com/press/ai-safetycheck"
+   }
+  ],
+  "change_type": "general_availability"
+ },
+ {
+  "title": "Anaconda AI SafetyCheck bietet kostenlose Prüfungen durch Enkrypt AI",
+  "summary": "Unternehmen können laut Anaconda jeweils eine kostenlose Bewertung öffentlich erreichbarer Chatbots, MCP-Server und KI-Skills anfordern. Enkrypt AI führt dafür nach Anbieterangaben Hunderte Tests auf Sicherheitslücken, unerwünschtes Verhalten sowie Richtlinien- und Compliance-Risiken durch. Individuelle Berichte ordnen die Ergebnisse unter anderem FINRA, OWASP, NIST und dem EU AI Act zu.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.anaconda.com",
+    "url": "https://www.anaconda.com/press/ai-safetycheck"
+   }
+  ],
+  "change_type": "announcement"
+ },
+ {
+  "title": "Amazon Bedrock AgentCore: AgentCore policy gibt Drittanbieter-Guardrails allgemein frei",
+  "summary": "AWS meldet die allgemeine Verfügbarkeit von Guardrails von Check Point Lakera Guard, Netskope, Rubrik, SentinelOne Prompt Security und Zscaler in AgentCore policy; CrowdStrike soll folgen. Kunden nutzen eigene Lizenzen und Zugangsdaten und können die Ergebnisse mit Bedrock Guardrails kombinieren; laut AWS erfolgt die Durchsetzung vor ausgewählten Agentenaktionen außerhalb des Agentencodes. Die Integration ist in allen unterstützten AgentCore-policy-Regionen außer AWS GovCloud verfügbar und macht Prüfergebnisse sowie Entscheidungen über AgentCore observability und CloudWatch einsehbar.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "aws.amazon.com",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/"
+   }
+  ],
+  "change_type": "general_availability"
+ },
+ {
+  "title": "Akamai Agent Security angekündigt: gemeinsame Richtlinien mit Akamai Workforce Protector",
+  "summary": "Akamai Agent Security soll laut Hersteller Unternehmensagenten auf Plattformen von AWS, Microsoft, Google und Salesforce sowie außerhalb dieser Plattformen erkennen, übermäßige Zugriffsrechte markieren und erfolgreiche Angriffe erkennen sowie optional blockieren. Gemeinsam mit Akamai Workforce Protector sind ein einheitlicher Agentendatensatz und gemeinsame Richtlinien für selbst entwickelte und von Beschäftigten genutzte Agenten vorgesehen. Der Verkaufsstart ist für das erste Quartal 2027 angekündigt; eine allgemeine Verfügbarkeit ist noch nicht belegt.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.akamai.com",
+    "url": "https://www.akamai.com/newsroom/press-release/akamai-helps-safeguard-enterprise-ai-agents-with-new-agent-security-solution"
+   }
+  ],
+  "change_type": "announcement"
+ },
+ {
+  "title": "AWS Continuum for agents startet zugangsbeschränkte Preview mit AWS Agent Registry",
+  "summary": "AWS stellt Continuum for agents als zugangsbeschränkte Preview in Nord-Virginia, Oregon, Frankfurt und Irland bereit. Laut AWS erkennt der Dienst auch nicht registrierte Agenten in AWS, Microsoft Azure und Google Cloud ohne zusätzliche Tags oder Codeänderungen und markiert Zugriffe außerhalb ihres vorgesehenen Aufgabenbereichs. Das Inventar zeigt Identitäten, Berechtigungen, Modelle und Tools; auf Amazon EKS laufende Agenten werden zudem in der AWS Agent Registry von Amazon Bedrock AgentCore veröffentlicht.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "aws.amazon.com",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/"
+   }
+  ],
+  "change_type": "preview"
  },
  {
   "title": "Qwen kündigt Qwen-Audio-3.1-Live für Echtzeit-Sprache und Agentenaufgaben an",
@@ -40,6 +956,666 @@
      }
     ],
     "change_type": "announcement"
+   }
+  ]
+ },
+ {
+  "title": "Nvidia kündigt Nemotron Decision zur Auswahl passender KI-Modelle an",
+  "summary": "Nvidia stellt Nemotron Decision als sein erstes „Decision Model“ vor, das Aufgaben dem jeweils geeignetsten KI-Modell zuweisen soll. Der Hersteller verspricht dadurch eine schnellere Ausführung von Frontier-Modellen; einen Veröffentlichungstermin oder unabhängige Leistungsmessungen nennt der CNBC-Bericht nicht.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.cnbc.com",
+    "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+   }
+  ],
+  "change_type": "announcement"
+ },
+ {
+  "title": "NVIDIA Alpamayo 2 Edge ist verfügbar – Robotikvariante angekündigt",
+  "summary": "NVIDIA meldet die sofortige Verfügbarkeit von Alpamayo 2 Edge mit zwei Milliarden Parametern; eine Robotikvariante soll noch in derselben Woche folgen. Laut Hersteller verbindet das Modell Umgebungswahrnehmung, Instruktionsverständnis und Navigation und lässt sich mit veröffentlichten Trainingsrezepten auf Aufgaben wie Geländefahrten oder Parken spezialisieren. Die angekündigte Robotikvariante soll den Einsatz auf industrielle Fahrzeuge, humanoide und mobile Roboter sowie Vierbeiner ausweiten.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "nvidianews.nvidia.com",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+   }
+  ],
+  "change_type": "general_availability",
+  "angles": [
+   {
+    "title": "NVIDIA CodonFM 5B ist über NVIDIA BioNeMo verfügbar",
+    "summary": "NVIDIA macht CodonFM 5B, das mit dem Arc Institute entwickelte Biologiemodell, über BioNeMo verfügbar und vergrößert es damit von einer auf fünf Milliarden Parameter. Laut Hersteller erfasst die größere Version subtile genetische Informationen und Auswirkungen stiller Mutationen, die kleinere Modelle übersehen. NVIDIA nennt Forschung, Diagnostik und therapeutisches Design als Einsatzfelder.",
+    "topic_id": "ai-news",
+    "topic": "AI News",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "nvidianews.nvidia.com",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+     }
+    ],
+    "change_type": "general_availability"
+   }
+  ]
+ },
+ {
+  "title": "Mistral erläutert Voxtral Transcribe 3 und Voxtral Mini Transcribe Realtime 3",
+  "summary": "Mistral veröffentlicht technische Details zu Architektur, Training und Evaluation von Voxtral Small Transcribe 3 und Voxtral Mini Transcribe 3, die laut Hersteller 53 Sprachen, Sprecherzuordnung und Kontextvorgaben unterstützen. Für Mini nennt Mistral Audiodateien bis 60 Minuten und einen Preis von 0,003 US-Dollar pro Minute. Der Bericht beschreibt außerdem für Voxtral Mini Transcribe Realtime 3 eine konfigurierbare Transkriptionsverzögerung und semantische Gesprächsende-Erkennung; die berichteten Vorteile bei vorzeitigen Unterbrechungen beruhen auf Hersteller-Evaluationen.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "mistral.ai",
+    "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+   }
+  ],
+  "change_type": "research",
+  "angles": [
+   {
+    "title": "Mistral veröffentlicht asr-multilingual-fleurs-normalizer für ASR-Evaluationen",
+    "summary": "Mistral stellt den für seine mehrsprachige FLEURS-Evaluation verwendeten Transkriptionsnormalisierer als Open Source bereit. Nach Angaben des Unternehmens baut er auf dem Whisper-Normalisierer auf und bereitet Texte für die Berechnung von Wort- beziehungsweise Zeichenfehlerraten vor. Zu den Anpassungen gehören der Erhalt eingeklammerter Texte, die Transliteration serbischer Schrift ins lateinische Alphabet sowie die Normalisierung arabischer Diakritika und von Malayalam-Chillus.",
+    "topic_id": "ai-news",
+    "topic": "AI News",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "mistral.ai",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+     }
+    ],
+    "change_type": "research"
+   }
+  ]
+ },
+ {
+  "title": "Google stellt CellGemma auf Basis von Gemma 4 E4B für virtuelle Behandlungstests vor",
+  "summary": "Google DeepMind stellt CellGemma als offenes Modell zur Vorhersage zellulärer Reaktionen auf mögliche Behandlungen vor; laut Hersteller basiert es auf Gemma 4 E4B und läuft auf einer einzelnen modernen Workstation-GPU. Es soll unter anderem Reaktionen auf Wirkstoffmoleküle, Zytokine und CRISPR-Eingriffe prognostizieren. Google berichtet, akademische Partner hätten damit Wirkstoffkandidaten gefunden und im Labor bestätigt, die zuvor resistente Tumorzellen für eine CAR-T-Immuntherapie empfindlicher machen.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "blog.google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+   }
+  ],
+  "change_type": "announcement"
+ },
+ {
+  "title": "Google Search bündelt Quellenpräferenzen in Favorites und erweitert Search profiles weltweit",
+  "summary": "Google führt nach eigenen Angaben Preferred Sources in Search und Follows in Discover zu Favorites zusammen und übernimmt bestehende Auswahlen automatisch. Die Präferenzen gelten für Top Stories, KI-Funktionen in Search und Discover. Außerdem können berechtigte Publisher und Creator weltweit Search-Profile beanspruchen, um Artikel, Videos und Social-Media-Beiträge zu präsentieren.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "blog.google",
+    "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
+   }
+  ],
+  "change_type": "update"
+ },
+ {
+  "title": "Gemini 4: Google meldet Beweis des dreidimensionalen Falls der Hadwiger-Überdeckungsvermutung",
+  "summary": "Google Research berichtet, dass Gemini-4-basierte Solver beim Beweis geholfen hätten, dass im dreidimensionalen Fall der Hadwiger-Überdeckungsvermutung acht statt der bisherigen Schranke von 14 „Satelliten“ genügen. Menschliche Fachleute hätten den Beweis auf ungefähr sechs Seiten vereinfacht; laut Bericht ist er in Lean verifiziert.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "latent.space",
+    "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+   }
+  ],
+  "change_type": "research",
+  "angles": [
+   {
+    "title": "Google veröffentlicht CellGemma auf Basis von Gemma 4 E4B für virtuelle Wirkstofftests",
+    "summary": "Google veröffentlicht laut Bericht CellGemma auf Basis von Gemma 4 E4B unter Apache 2.0; das Modell soll Zellreaktionen auf Medikamente vorhersagen und auf einer einzelnen Workstation-GPU laufen. Google meldet mehr als eine Million Simulationen über rund 20.000 Gene und 15.000 Moleküle sowie Laborversuche, in denen ausgewählte Wirkstoffe resistente Schilddrüsenkrebszellen für CAR-T-Therapie sensibilisierten. Die Befunde sind präklinisch und belegen keinen Behandlungserfolg bei Menschen.",
+    "topic_id": "ai-news",
+    "topic": "AI News",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Geometric Imprinting soll Strukturen älterer Modelle fürs Vortraining nutzen",
+    "summary": "Geometric Imprinting überträgt laut Bericht geometrische Strukturen aus Modellen der Vorgängergeneration auf neue Modelle. Die Autoren beanspruchen dadurch einen effektiven Rechenmultiplikator von 1,5 bis zwei beim Vortraining.",
+    "topic_id": "ai-news",
+    "topic": "AI News",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Profluent meldet Proteinverbesserungen durch laborgekoppeltes Post-Training",
+    "summary": "Profluent meldet durch Lab-in-the-loop-Post-Training ein Enzym mit 2,5-facher Benchmark-Aktivität. Antikörpervarianten übertrafen laut Anbieter ihre klinischen Vergleichsvarianten auf allen sieben erfassten Messgrößen; ein klinischer Nutzen ist damit nicht belegt.",
+    "topic_id": "ai-news",
+    "topic": "AI News",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Perplexitäts-Residuen als Maß für Post-Training-Qualität untersucht",
+    "summary": "Ein im Bericht beschriebener Ansatz regressiert Benchmark-Werte gegen Perplexität und interpretiert die verbleibenden Residuen als Näherung für Post-Training-Qualität. Der Bericht nennt sowohl eine Reproduktion als auch methodischen Widerspruch; ein etablierter Evaluationsstandard ist damit nicht belegt.",
+    "topic_id": "ai-news",
+    "topic": "AI News",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Looped Qwen3.8-27B ergänzt rekurrente Tiefe mit kleinem Adapter",
+    "summary": "Looped Qwen3.8-27B ergänzt laut Bericht rund 240 MB beziehungsweise 0,23 Prozent zusätzliche Parameter und wiederholt die Schichten 24 bis 39 des eingefrorenen Grundmodells in zwei bis vier Durchläufen. Das Projekt beansprucht 52 Prozent weniger Reasoning-Token und bessere Coding-Ergebnisse. Kürzeren Ausgaben steht dabei ein höherer Rechenaufwand pro Token gegenüber.",
+    "topic_id": "lokale-llms",
+    "topic": "Lokale LLMs",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Heretic wechselt zum Repository von Vinay Umrethe",
+    "summary": "Nach dem Rückzug des bisherigen Maintainers wird Heretic laut Bericht im Fork von Vinay Umrethe weiterentwickelt; auch die Kontrolle über Discord und die Hugging-Face-Organisation wurde übertragen. Künftige Issues und Pull Requests sollen an das neue Repository gehen. Bestehende Installationen müssen gegebenenfalls ihre Git-Remotes anpassen.",
+    "topic_id": "lokale-llms",
+    "topic": "Lokale LLMs",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "other"
+   },
+   {
+    "title": "Google präzisiert Antigravity-Regeln für AGY-Aufrufe und begrenzt Sanktionen",
+    "summary": "Laut Bericht erlauben Googles präzisierte Antigravity-Bedingungen Aufrufe des AGY-Harness aus anderen Harnesses. Sanktionen bei Verstößen betreffen demnach nur noch den Antigravity-Zugang statt des gesamten Google-Kontos; außerdem wird ein Einspruchsweg eingeführt. Zugleich werden Gemini-Kontingente zurückgesetzt und Gemini 3.8 Flash sowie Argon aus AGY entfernt.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "policy"
+   },
+   {
+    "title": "agent-eval-loop prüft Merge-Reife: Claude Code verbessert sich im Vue-Versuch",
+    "summary": "Laut der von Latent Space referierten Untersuchung waren 57 Prozent der formal erfolgreichen Agenten-Fixes nicht merge-reif. Nach Anpassungen des Setups stieg die Merge-Reife von Claude Code bei Vue von 23 auf 49 Prozent. Die Ergebnisse gelten für die vorgestellte Untersuchung und sind keine allgemeine Erfolgsquote.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Agententeams übertreffen hundert unabhängige Agenten bei zehn von zwölf Aufgaben",
+    "summary": "Zehn Teams mit jeweils zehn Agenten übertreffen laut dem referierten Experiment hundert unabhängig arbeitende Agenten bei zehn von zwölf langfristigen Aufgaben. Der Befund spricht innerhalb dieses Versuchs für strukturierte Zusammenarbeit statt bloßer Parallelisierung und belegt keinen allgemeinen Vorteil jeder Teamkonfiguration.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Introspective Oversight überwacht Modellverhalten mit gemeinsam genutzten Gewichten",
+    "summary": "Introspective Oversight trainiert eine Beobachterrolle, die dieselben Modellgewichte wie der Assistent nutzt und über dessen Verhalten berichten soll. Laut der referierten Untersuchung erkennt sie Täuschung und Sykophanz besser als alle dort getesteten Vergleichsverfahren.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Tests hinterfragen Fehlalarmangaben für SynthID und textGrain",
+    "summary": "Die referierten Tests stellen infrage, ob Text-Wasserzeichendetektoren die beworbenen Falsch-Positiv-Raten einhalten. Untersucht wurden SynthID und eine Nachimplementierung von OpenAIs textGrain; die Ergebnisse betreffen damit nicht ausschließlich Originalimplementierungen beider Anbieter.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "OpenAI soll kryptografiebezogene Modellversuche auf autorisierte Mitarbeiter beschränken",
+    "summary": "Laut den von Latent Space referierten Berichten wies OpenAI-Forschungschef Mark Chen Mitarbeiter am 12. November an, Modelle nicht mehr allgemein zu Faktorisierung, diskreten Logarithmen, Gittern und SAT zu befragen. Die Arbeit soll auf einen autorisierten Personenkreis nach dem Need-to-know-Prinzip begrenzt werden; die zitierte Journalistin stellt ausdrücklich klar, dass dies keinen vollständigen Stopp der Kryptografie-Forschung bedeutet.",
+    "topic_id": "ai-governance",
+    "topic": "AI Governance",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "policy"
+   },
+   {
+    "title": "Nvidia: Jensen Huang weist vor dem US-Kongress Vorwürfe zu Chipumleitungen zurück",
+    "summary": "Latent Space berichtet, dass Jensen Huang bei einer Befragung vor dem US-Kongress Vorwürfe zur Umleitung von Nvidia-Chips zurückgewiesen hat. Daneben referiert der Artikel einen Bericht der New York Times, wonach Nvidia Warnzeichen bei zunehmendem Chipschmuggel nach China ignoriert habe; diese Vorwürfe sind im vorgelegten Material nicht unabhängig bestätigt.",
+    "topic_id": "enterprise",
+    "topic": "Enterprise",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "business"
+   }
+  ]
+ },
+ {
+  "title": "Gemini 4 Neon führt laut Artificial Analysis den Coding Agent Index an",
+  "summary": "Laut den im Bericht referierten Ergebnissen von Artificial Analysis führt Gemini 4 Neon den Coding Agent Index mit 58,6 Punkten an und erreicht 361 Punkte im Progress Index. Die ebenfalls berichteten PersonalityBench-Ergebnisse zeigen hohe Expressivität und Informativität, zugleich aber den höchsten Slop-Wert in diesem Vergleich.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.latent.space",
+    "url": "https://www.latent.space/feed"
+   }
+  ],
+  "change_type": "research"
+ },
+ {
+  "title": "Amazon plant Trainium4 für die zweite Jahreshälfte 2027",
+  "summary": "Amazon sieht Trainium4 laut Latent Space für die zweite Jahreshälfte 2027 vor. Als Leistungsziele nennt das Unternehmen die zehnfache Rechenleistung und fünffache Speicherbandbreite von Trainium3; die Angaben beschreiben eine Roadmap, keine bereits verfügbare Hardware.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "latent.space",
+    "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+   }
+  ],
+  "change_type": "announcement",
+  "angles": [
+   {
+    "title": "StepFun veröffentlicht Step 5 nach der Preview mit neuen Evaluationsergebnissen",
+    "summary": "StepFun veröffentlicht laut Latent Space Step 5 als geschlossenes MoE-Modell mit einer Million Tokens Kontext, 600 Milliarden Gesamtparametern und 27 Milliarden aktiven Parametern; die Preise liegen bei 1 beziehungsweise 2,70 US-Dollar je Million Eingabe- und Ausgabetokens. Artificial Analysis bewertet das Modell mit 40 Punkten im Intelligence Index, elf mehr als die Preview. Ein zitierter unabhängiger Test berichtet kürzere Bearbeitungszeiten, aber keine Verbesserung des medianen Reasoning-Ergebnisses und Rückschritte beim Debugging.",
+    "topic_id": "ai-news",
+    "topic": "AI News",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "announcement"
+   },
+   {
+    "title": "Nvidia und SpaceX kündigen Kyber Galaxy auf Basis von Vera Rubin NVL72 für Satelliten an",
+    "summary": "Nvidia und SpaceX stellen laut Bericht Kyber Galaxy als strahlungstolerante Variante eines Vera Rubin NVL72 für solarbetriebene Satelliten vor. Nach den referierten Anbieterangaben soll das System nur ein Drittel der Größe der bodengebundenen Ausführung benötigen.",
+    "topic_id": "ai-news",
+    "topic": "AI News",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "announcement"
+   },
+   {
+    "title": "Nvidia kündigt Nvidia Nemotron 4 an – Super-Variante für Anfang 2027 erwartet",
+    "summary": "Nvidia hat laut Bericht Nemotron 4 angekündigt. Die Super-Variante wird für Anfang 2027 erwartet; eine bereits erfolgte Veröffentlichung dieser Variante ist nicht belegt.",
+    "topic_id": "ai-news",
+    "topic": "AI News",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "announcement"
+   },
+   {
+    "title": "KT veröffentlicht Mi:dm K 3.0 Pro mit Mamba, Attention und MoE",
+    "summary": "KT veröffentlicht laut Latent Space Mi:dm K 3.0 Pro als Hybrid aus Mamba, Attention und MoE mit 120 Milliarden Gesamtparametern und zwölf Milliarden aktiven Parametern. Artificial Analysis vergibt elf Punkte im Intelligence Index; Angaben zur Lizenz oder zur genauen Freigabestufe enthält der vorgelegte Abschnitt nicht.",
+    "topic_id": "ai-news",
+    "topic": "AI News",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "announcement"
+   },
+   {
+    "title": "Ai2 Olmicro veröffentlicht: kleine Basismodelle samt Daten, Code und 1.707 Checkpoints",
+    "summary": "Ai2 veröffentlicht dem Bericht zufolge die vollständig offene Basismodellfamilie Olmicro mit Größen von 275 Millionen bis 2,7 Milliarden Parametern. Zur Veröffentlichung gehören Daten, Code und 1.707 Checkpoints. Die Architektur kombiniert laut Bericht Gated DeltaNet und Attention im Verhältnis vier zu eins und verzichtet auf Positionskodierungen.",
+    "topic_id": "lokale-llms",
+    "topic": "Lokale LLMs",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "announcement"
+   },
+   {
+    "title": "DeepSeek veröffentlicht DeepInfer für DeepSeek-V4.1-Flash auf Huawei Ascend",
+    "summary": "DeepSeek veröffentlicht den Code seines Produktions-Inferenzsystems DeepInfer, das Operatoren, Kommunikation, Speicherverwaltung und Scheduling für DeepSeek-V4.1-Flash auf Huawei Ascend 950DT UBL128 optimiert. Der Anbieter meldet bei durchschnittlich rund 98.000 Eingabetoken eine mediane Zeit bis zum ersten Token von 277 Millisekunden und etwa 138 Ausgabetoken pro Sekunde. Der im Bericht enthaltene Vergleich zeigt bei mehreren Rohleistungswerten einen schnelleren, nicht benannten Konkurrenten.",
+    "topic_id": "lokale-llms",
+    "topic": "Lokale LLMs",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "announcement"
+   },
+   {
+    "title": "Rust-Treiber nvdriver führt PyTorch auf acht Nvidia V100 aus",
+    "summary": "Der laut Bericht von Agenten geschriebene Rust-Treiber nvdriver umfasst rund 370.000 Zeilen und führt PyTorch auf acht Nvidia-V100-GPUs aus. Gemeldete Benchmark-Gewinne gehen überwiegend auf höhere Speichertaktraten zurück. Einige Entwickler bezweifeln zudem den Clean-Room-Status der Neufassung.",
+    "topic_id": "lokale-llms",
+    "topic": "Lokale LLMs",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "announcement"
+   },
+   {
+    "title": "OSC 7577 soll Agentensitzungen nach Serverneustarts wiederherstellen",
+    "summary": "Der Bericht stellt OSC 7577 als Terminalprotokoll zur Wiederherstellung von Agentensitzungen nach Serverneustarts vor. Angaben zur Verbreitung oder zum Standardisierungsstatus werden nicht genannt.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "announcement"
+   },
+   {
+    "title": "Artificial Analysis Safety Index startet – Claude Fable 5.2 führt laut Bericht",
+    "summary": "Artificial Analysis führt einen Safety Index ein, der Verweigerungsverhalten bei Cyber-, CBRNE-, Kinderschutz- und Selbstverletzungsanfragen mit Widerstand gegen adversariale Angriffe verbindet. Laut dem Bericht belegen Modelle von Anthropic und Google die ersten fünf Plätze, angeführt von Claude Fable 5.2.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "announcement"
+   }
+  ]
+ },
+ {
+  "title": "Amazon kündigt Trainium3SR mit Trainium3 und zusätzlichem SRAM-Chip an",
+  "summary": "Amazon kündigt mit Trainium3SR ein Inferenzsystem an, das Trainium3 mit einem zusätzlichen SRAM-basierten Chip kombiniert. Nach Herstellerangaben soll die Kombination KI-Inferenz schneller und energieeffizienter machen. Konkrete Leistungswerte oder einen Verfügbarkeitsstatus für Trainium3SR nennt der vorgelegte Text nicht.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.aboutamazon.com",
+    "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+   }
+  ],
+  "change_type": "announcement",
+  "angles": [
+   {
+    "title": "AWS Amplify bündelt App-Bereitstellung und Kostenkontrollen für die Entwicklung mit Agenten",
+    "summary": "AWS stellt eine neue Ausführung von Amplify vor, die laut Hersteller für die App-Entwicklung mit Agenten konzipiert ist und Sicherheitsfunktionen mitbringt. Der Einstieg sei kostenlos; Pauschalpreise und Ausgabenkontrollen sollen die Kosten planbar machen. Die versprochene Skalierung auf Millionen Nutzer ist im vorgelegten Text nicht unabhängig belegt.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "www.aboutamazon.com",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+     }
+    ],
+    "change_type": "announcement"
+   },
+   {
+    "title": "Splunk SecOps on AWS verbindet Sicherheitsanalysen mit Amazon Bedrock",
+    "summary": "Nach Angaben von Amazon soll Splunk SecOps on AWS Sicherheitsdaten an ihrem vorhandenen Speicherort analysieren, ohne sie zunächst nach Splunk übertragen zu müssen. Die Lösung verbindet demnach Splunks Bedrohungswissen mit auf Amazon Bedrock aufgebauten Agenten zur Untersuchung von Sicherheitsvorfällen. Eine konkrete Freigabestufe oder gemessene Zeitersparnis wird nicht genannt.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "www.aboutamazon.com",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+     }
+    ],
+    "change_type": "announcement"
+   }
+  ]
+ },
+ {
+  "title": "Amazon Ergo erreicht 38 Punkte im Artificial Analysis Intelligence Index",
+  "summary": "Laut dem Bericht erreicht Amazon Ergo im Artificial Analysis Intelligence Index 38 Punkte und damit den höchsten Wert unter den verglichenen US-Modellen mit offenen Gewichten, knapp hinter Kimi K3.1 Pro. Im Gesamtindex liegt Ergo gleichauf mit GPT-6.1 Terra bei mittlerem Reasoning, benötigt im beschriebenen Vergleich aber rund 139.000 statt etwa 11.000 Ausgabetokens einschließlich Reasoning pro Aufgabe.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "www.latent.space",
+    "url": "https://www.latent.space/feed"
+   }
+  ],
+  "change_type": "research"
+ },
+ {
+  "title": "AWS startet begrenzte Preview von Ergo Turbo auf Trainium3SR",
+  "summary": "AWS bietet laut Latent Space eine begrenzte Preview von Ergo Turbo auf dem SRAM-basierten Trainium3SR für disaggregierte Inferenz an. Der Hersteller bewirbt 2.200 Ausgabetokens pro Sekunde; die im Bericht diskutierte mögliche Beteiligung von Cerebras ist nicht bestätigt.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "latent.space",
+    "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+   }
+  ],
+  "change_type": "preview",
+  "angles": [
+   {
+    "title": "Claude Code Projects erweitert Beta auf Team und Enterprise",
+    "summary": "Laut Bericht ist die Beta von Claude Code Projects nun auch in den Tarifen Team und Enterprise verfügbar. Eine allgemeine Verfügbarkeit wird damit nicht angekündigt.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+     }
+    ],
+    "change_type": "preview"
+   }
+  ]
+ },
+ {
+  "title": "W3C entwirft Charta für Agentic Web Working Group mit WebMCP",
+  "summary": "Laut Shopify arbeitet das W3C an einer Charta für eine Agentic Web Working Group, deren geplanter Aufgabenbereich WebMCP, Nutzungsmessung, Identität, Automatisierung und ein agentisches Bedrohungsmodell umfasst. Shopify-Autor Yoav Weiss ist nach eigener Darstellung als einer der Co-Vorsitzenden vorgeschlagen; bei Genehmigung der Charta könnte die Gruppe Anfang 2027 ihre Arbeit aufnehmen.",
+  "topic_id": "ai-governance",
+  "topic": "AI Governance",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "shopify.engineering",
+    "url": "https://shopify.engineering/webmcp"
+   }
+  ],
+  "change_type": "announcement"
+ },
+ {
+  "title": "NVIDIA CUDA-X: NVIDIA-verified agent skills auf mehreren Plattformen verfügbar",
+  "summary": "NVIDIA stellt nach eigenen Angaben verifizierte Agenten-Skills zur Nutzung spezialisierter CUDA-X-Bibliotheken bereit, unter anderem über Claude, Cursor, Databricks, ChatGPT und Vercel. Der Hersteller behauptet eine um 60 Prozent höhere Aufgabengenauigkeit; eine unabhängige Bestätigung enthält das vorgelegte Material nicht.",
+  "topic_id": "agentic-engineering",
+  "topic": "Agentic Engineering / Vibe Coding",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "nvidianews.nvidia.com",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer"
+   }
+  ],
+  "change_type": "general_availability",
+  "angles": [
+   {
+    "title": "NVIDIA Groq 3 LPX geht laut Hersteller in Vollproduktion",
+    "summary": "NVIDIA meldet die Vollproduktion seiner Groq-3-LPX-Systeme und die Zusammenarbeit mit CrowdStrike, Cisco, Cloudflare, Fortinet, Palo Alto Networks und TrendAI an beschleunigten Sicherheitsmodellen. Die Rackarchitektur umfasst laut Hersteller 256 miteinander verbundene Language Processing Units und 128 GB On-Chip-SRAM. Für Entscheidungsmodelle von CrowdStrike Falcon Guardian beansprucht NVIDIA eine bis zu 20-fach schnellere Eingabeverarbeitung; eine unabhängige Messung ist im vorgelegten Material nicht enthalten.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "nvidianews.nvidia.com",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer"
+     }
+    ],
+    "change_type": "general_availability"
+   }
+  ]
+ },
+ {
+  "title": "Databricks verbindet OpenShell, Databricks Lakewatch und Unity Catalog für Coding-Agenten",
+  "summary": "Laut NVIDIA startet Databricks einen Referenzworkflow, der OpenShell-Laufzeitkontrollen mit Databricks Lakewatch und Unity Catalog kombiniert. Nach Herstellerdarstellung soll er Datenzugriffe steuern, lokale Sicherheitsgrenzen durchsetzen und die Untersuchung von Bedrohungssignalen während agentengestützter Entwicklung ermöglichen.",
+  "topic_id": "agentic-engineering",
+  "topic": "Agentic Engineering / Vibe Coding",
+  "date": "2026-12-01",
+  "sources": [
+   {
+    "label": "investor.nvidia.com",
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-US-Technology-Leaders-Make-Agents-Faster-and-Safer/default.aspx"
+   }
+  ],
+  "change_type": "integration",
+  "angles": [
+   {
+    "title": "Perplexity Computer nutzt OpenShell unter Microsoft Windows",
+    "summary": "Laut NVIDIA setzt Perplexity für die Agentenausführung von Perplexity Computer unter Microsoft Windows auf OpenShell. NVIDIA beschreibt die Integration als sichere Agentenlaufzeit; weitere Funktionsdetails oder eine gesonderte Freigabestufe nennt die Mitteilung nicht.",
+    "topic_id": "ai-tools",
+    "topic": "AI Tools",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "investor.nvidia.com",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-US-Technology-Leaders-Make-Agents-Faster-and-Safer/default.aspx"
+     }
+    ],
+    "change_type": "integration"
+   },
+   {
+    "title": "OpenShell erhält Open-Source-Erweiterungen für Agentenrechte und Governance",
+    "summary": "NVIDIA kündigt neue Open-Source-Beiträge für die Agentenlaufzeit OpenShell an, mit denen Entwickler eigene Governance- und Kontrollfunktionen umsetzen können. Nach Herstellerangaben lassen sich damit Berechtigungen für Inferenz, Werkzeugnutzung und Systemzugriff anpassen, während Kontrolle über Anmeldung, Regeldurchsetzung und vertrauliche Informationen erhalten bleiben soll.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "investor.nvidia.com",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-US-Technology-Leaders-Make-Agents-Faster-and-Safer/default.aspx"
+     }
+    ],
+    "change_type": "update"
+   },
+   {
+    "title": "CrowdStrike Falcon Guardian vertieft die Integration mit OpenShell",
+    "summary": "Laut NVIDIA integriert CrowdStrike Falcon Guardian enger mit OpenShell, um menschliche Kontrolle direkt in die Ausführungsumgebungen autonomer Agenten zu bringen. Zusätzlich berichtet NVIDIA für Falcon-Guardian-Entscheidungsmodelle auf LPX von bis zu 20-fach schnellerer Eingabeverarbeitung; dies ist eine Hersteller-Testangabe.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "investor.nvidia.com",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-US-Technology-Leaders-Make-Agents-Faster-and-Safer/default.aspx"
+     }
+    ],
+    "change_type": "integration"
+   },
+   {
+    "title": "Rockwell arbeitet an OpenShell-Integration für FactoryTalk Conductor mit NVIDIA Nemotron",
+    "summary": "Laut NVIDIA arbeitet Rockwell Automation daran, OpenShell in die industrielle Orchestrierungsplattform FactoryTalk Conductor einzubinden. Die Plattform läuft nach Herstellerangaben auf einer NVIDIA DGX Station und enthält ein nachtrainiertes NVIDIA-Nemotron-Modell; ein Termin für die Freigabe der OpenShell-Integration wird nicht genannt.",
+    "topic_id": "enterprise",
+    "topic": "Enterprise",
+    "date": "2026-12-01",
+    "sources": [
+     {
+      "label": "investor.nvidia.com",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-US-Technology-Leaders-Make-Agents-Faster-and-Safer/default.aspx"
+     }
+    ],
+    "change_type": "integration"
    }
   ]
  },
@@ -88,20 +1664,6 @@
   "change_type": "general_availability"
  },
  {
-  "title": "Inkling-2-Mini-Unbound v3.1 trainiert Prime-Adapter gegen Wiederholungsschleifen nach",
-  "summary": "nokeep veröffentlicht Inkling-2-Mini-Unbound v3.1 mit einem um 20 Trainingsschritte auf harmlosen Aufgaben weitertrainierten Prime-LoRA-Adapter; Architektur, Dateiformate und empfohlene Einstellungen bleiben unverändert. Laut Anbieter sinkt die Schleifenrate auf zurückgehaltenen Prompts bei Temperatur 0,6 von 3,8 auf 1,7 Prozent, während weniger wiederholte Tool-Aufrufe in langen Agentensitzungen nicht nachgewiesen sind. Die auch als GGUF verfügbare Variante bleibt ohne wieder ergänztes Sicherheitstraining; der Anbieter warnt vor Endnutzereinsatz ohne eigene Schutzmaßnahmen und nennt einen schlechteren kombinierten Coding-Benchmarkwert gegenüber v2.1.",
-  "topic_id": "lokale-llms",
-  "topic": "Lokale LLMs",
-  "date": "2026-11-30",
-  "sources": [
-   {
-    "label": "huggingface.co",
-    "url": "https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound"
-   }
-  ],
-  "change_type": "update"
- },
- {
   "title": "Ai2 veröffentlicht Olmicro: fünf offene Basismodelle bis Olmicro 2.7B mit 64K-Kontext",
   "summary": "Ai2 veröffentlicht fünf Olmicro-Basismodelle mit 275 Millionen bis 2,7 Milliarden Parametern und bis zu 64K Tokens Kontext sowie Trainingsdaten, Code, Evaluationsergebnisse und 1.707 Zwischen-Checkpoints. Die Architektur kombiniert 80 Prozent rekurrente Gated-DeltaNet-Schichten mit 20 Prozent Full Attention. Für Olmicro 2.7B schätzt Ai2 den Kontextspeicher bei 65.536 Tokens auf 1,55 GiB statt 7,50 GiB bei einem entsprechenden reinen Attention-Modell; diese Werte stammen vom Anbieter.",
   "topic_id": "lokale-llms",
@@ -128,6 +1690,20 @@
    }
   ],
   "change_type": "announcement"
+ },
+ {
+  "title": "AWS Quick startet Branchenkatalog und Kiro-Anbindung als Preview",
+  "summary": "AWS Quick erhält laut Bericht einen Branchenkatalog mit spezialisierten Konnektoren, Agenten, Skills und Plugins für sieben Branchen sowie eine Kiro-Anbindung als Preview. Nach Anbieterbeschreibung kann Quick aus einer E-Mail einen Aufgabenentwurf erstellen und diesen nach Freigabe zur Codebearbeitung auf dem Nutzerrechner übergeben. Ebenfalls als Preview sollen proaktive Assistenzfunktionen projektbezogene Änderungen erkennen und Folgearbeiten vorbereiten; ein Sprachmodus ergänzt die Bedienung.",
+  "topic_id": "enterprise",
+  "topic": "Enterprise",
+  "date": "2026-11-30",
+  "sources": [
+   {
+    "label": "www.testingcatalog.com",
+    "url": "https://www.testingcatalog.com/aws-unveils-quick-docs-sheets-and-slides-built-for-ai-agents/"
+   }
+  ],
+  "change_type": "preview"
  },
  {
   "title": "Perplexity Search API und Perplexity Context API erhalten separate Time-Machine-Limits",
@@ -209,6 +1785,20 @@
    {
     "label": "x.latent.space",
     "url": "https://x.latent.space/ai_algoit"
+   }
+  ],
+  "change_type": "update"
+ },
+ {
+  "title": "Grok Bot 1.4.0 ergänzt Ereignis-Trigger und Einkaufsroutinen mit Ausgabenlimit",
+  "summary": "Nach Herstellerangaben unterstützt Grok Bot 1.4.0 gefilterte Ereignis-Trigger aus Slack, GitHub, Microsoft Teams, Gmail und Webhooks, ohne Credits für planmäßige Kontrollabfragen zu verbrauchen. Ausdrücklich freigegebene Routinen dürfen mit einer ausgewählten gespeicherten Karte innerhalb eines Preislimits einkaufen, liefern nur an gespeicherte Vault-Adressen und warten bei überschrittenen Preisgrenzen auf eine manuelle Zahlung. Hinzu kommen laut xAI Abmeldeanfragen bei Datenhändlern mit Statusanzeige, Slack-Sprachnachrichten und gebündelte Genehmigungen.",
+  "topic_id": "ai-tools",
+  "topic": "AI Tools",
+  "date": "2026-11-30",
+  "sources": [
+   {
+    "label": "x.ai",
+    "url": "https://x.ai/changelog/bot"
    }
   ],
   "change_type": "update"
@@ -430,6 +2020,20 @@
   "change_type": "general_availability"
  },
  {
+  "title": "Gemini 4 Argon und Maria von Molecule.one entwickeln chemische Reaktion mit menschlicher Korrektur",
+  "summary": "TechCrunch berichtet, dass Google DeepMind und Molecule.one mit Gemini 4 Argon, der Maria-Plattform und einem robotischen Labor eine chemische Eintopfreaktion entwickelten, die das Forschungsteam als kommerziell relevant einstuft. Nach Teamangaben gelangen in einer überarbeiteten Versuchsserie 37 von 96 Experimenten und im abschließenden Eintopftest sechs von sieben. Menschliche Chemiker mussten Versuchspläne korrigieren und unverträgliche Ausgangsstoffe erkennen; zudem traten Halluzinationen bei der Literaturauswertung auf.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-11-30",
+  "sources": [
+   {
+    "label": "techcrunch.com",
+    "url": "https://techcrunch.com/2026/11/30/ai-is-close-to-making-real-world-scientific-discoveries-on-its-own"
+   }
+  ],
+  "change_type": "research"
+ },
+ {
   "title": "Canva Craft: Layoutplanung und Editor-Feedback prägen das Modell hinter Dream Lab",
   "summary": "Canva-Forschungschef Stef Corazza beschreibt Craft als von Grund auf trainiertes Modell, das vor der Diffusion ein Layout mit hierarchischen und räumlichen Beziehungen plant. Laut Hersteller fließen ein neunteiliges Bewertungsraster und detailliertes Editor-Feedback ins Training ein. Craft ist weltweit über Dream Lab verfügbar; das Interview beschreibt technische Hintergründe, keinen neuen November-Launch.",
   "topic_id": "ai-news",
@@ -488,6 +2092,20 @@
   "change_type": "announcement"
  },
  {
+  "title": "Google kündigt Trainings-Opt-out für Search Services History in Google Search, Google Maps und Google Shopping an",
+  "summary": "Google kündigt eine Einstellung an, mit der Nutzer ihre Search Services History aktiviert lassen und zugleich die Verwendung künftiger Aktivitäten zum Training generativer KI-Modelle ablehnen können. Nach Unternehmensangaben umfasst die Kontrolle unter anderem Google Search, Google Maps und Google Shopping und soll in den kommenden Monaten weltweit ausgerollt werden.",
+  "topic_id": "ai-governance",
+  "topic": "AI Governance",
+  "date": "2026-11-30",
+  "sources": [
+   {
+    "label": "blog.google",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+   }
+  ],
+  "change_type": "update"
+ },
+ {
   "title": "Anthropic erprobt 14 Tage Wartezeit vor KI-gestützter Nachfolgemodell-Forschung",
   "summary": "Anthropic führt nach Angaben von Dario Amodei versuchsweise eine freiwillige 14-tägige Wartefrist nach dem Modelltraining ein, bevor das neue Modell zur Verbesserung künftiger Modelle eingesetzt werden darf. Zugleich fordert Amodei gesetzliche Fristen von 60 bis 90 Tagen sowie verpflichtende Risikobewertungen, Tests, Audits und unabhängige Evaluatoren innerhalb führender KI-Unternehmen. Die Maßnahmen sollen Risiken rekursiver Selbstverbesserung begrenzen; eine vollständig autonome Selbstverbesserungsschleife ist nach seiner Einschätzung mit heutigen Modellen noch nicht möglich.",
   "topic_id": "ai-governance",
@@ -500,6 +2118,20 @@
    }
   ],
   "change_type": "policy"
+ },
+ {
+  "title": "Mistral kennzeichnet Codestral 25.08 als veraltet",
+  "summary": "Mistral führt Codestral 25.08 in seiner Modelldokumentation seit dem 30. November 2026 als veraltet. Die vorgelegte Dokumentation nennt weder einen Ersatz noch einen Abschalttermin; eine Einstellung des Betriebs ist damit nicht belegt.",
+  "topic_id": "agentic-engineering",
+  "topic": "Agentic Engineering / Vibe Coding",
+  "date": "2026-11-30",
+  "sources": [
+   {
+    "label": "docs.mistral.ai",
+    "url": "https://docs.mistral.ai/models/codestral-25-08"
+   }
+  ],
+  "change_type": "update"
  },
  {
   "title": "GitHub Copilot code review: GitHub veröffentlicht Multi-Agenten-Architektur und ReviewBench-Messwerte",
@@ -570,78 +2202,6 @@
    }
   ],
   "change_type": "announcement"
- },
- {
-  "title": "Amazon CloudFront Functions: cf.fetch und cf.beacon ermöglichen Netzwerkaufrufe am Edge",
-  "summary": "Laut Bericht können Amazon CloudFront Functions mit cf.fetch API-Antworten während einer Anfrage auswerten, etwa für Berechtigungs- oder Budgetprüfungen vor Agenten-API- oder MCP-Aufrufen. cf.beacon sendet Hintergrundereignisse; für Netzwerkaufrufe werden laut Bericht zusätzlich zu den Funktionsaufrufen 0,10 US-Dollar je Million Aufrufe berechnet.",
-  "topic_id": "enterprise",
-  "topic": "Enterprise",
-  "date": "2026-11-29",
-  "sources": [
-   {
-    "label": "ranthebuilder.cloud",
-    "url": "https://ranthebuilder.cloud/blog/aws-pre-invent-2026-top-announcements-and-takeaways/"
-   }
-  ],
-  "change_type": "update",
-  "angles": [
-   {
-    "title": "Amazon EventBridge Webhook Events nehmen Ereignisse von KI-Agenten direkt entgegen",
-    "summary": "Laut Bericht erhalten benutzerdefinierte Event-Busse verwaltete HTTPS-Endpunkte, über die SaaS-Anwendungen, KI-Agenten und eigene Integrationen Ereignisse ohne vorgeschaltete API-Gateway- und Lambda-Komponenten einspeisen können. Die Endpunkte unterstützen HMAC-Signaturen, statische Tokens oder Basic Authentication; laut Bericht fällt neben dem normalen Event-Bus-Eingang keine gesonderte Webhook-Gebühr an.",
-    "topic_id": "enterprise",
-    "topic": "Enterprise",
-    "date": "2026-11-29",
-    "sources": [
-     {
-      "label": "ranthebuilder.cloud",
-      "url": "https://ranthebuilder.cloud/blog/aws-pre-invent-2026-top-announcements-and-takeaways/"
-     }
-    ],
-    "change_type": "update"
-   },
-   {
-    "title": "AWS Lambda Managed Instances erhalten GPUs und Images mit vLLM, SGLang und PyTorch",
-    "summary": "Laut dem vorgelegten Bericht laufen GPU-beschleunigte Lambda-Funktionen auf EC2-G-Instanzen; bereitgestellte Basisimages enthalten vLLM, SGLang und PyTorch. Die Umgebungen unterstützen mehrere Aufrufe und skalieren anhand der GPU- und CPU-Auslastung. Der Bericht nennt den EC2-On-Demand-Preis zuzüglich 9,75 Prozent Verwaltungsgebühr und 0,20 US-Dollar je Million Anfragen; Savings Plans und Reserved Instances sind anwendbar.",
-    "topic_id": "ai-news",
-    "topic": "AI News",
-    "date": "2026-11-29",
-    "sources": [
-     {
-      "label": "ranthebuilder.cloud",
-      "url": "https://ranthebuilder.cloud/blog/aws-pre-invent-2026-top-announcements-and-takeaways/"
-     }
-    ],
-    "change_type": "update"
-   },
-   {
-    "title": "Amazon Bedrock AgentCore Runtime erhält optionalen privilegierten Modus",
-    "summary": "Laut dem vorgelegten Bericht können Agenten im neuen optionalen Modus von Amazon Bedrock AgentCore Runtime Systemsoftware installieren und verschachtelte Container starten, etwa Postgres und Redis für Integrationstests. Eine privilegierte Sitzung belegt demnach ihre Instanz ausschließlich mit diesem Agenten; bestehende Agenten bleiben standardmäßig im normalen Modus.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-11-29",
-    "sources": [
-     {
-      "label": "ranthebuilder.cloud",
-      "url": "https://ranthebuilder.cloud/blog/aws-pre-invent-2026-top-announcements-and-takeaways/"
-     }
-    ],
-    "change_type": "update"
-   },
-   {
-    "title": "Amazon DynamoDB Vector Search erhält komplexere Inline-Filter",
-    "summary": "Laut dem Bericht unterstützt Amazon DynamoDB Vector Search zusätzlich zu Gleichheitsprüfungen nun numerische Bereiche, IN-Listen, Attributexistenz sowie AND, OR und NOT. Die Filter greifen während der Suche und können RAG-Ergebnisse etwa auf bestimmte Dokumentkategorien und Veröffentlichungszeiträume eingrenzen.",
-    "topic_id": "context-engineering",
-    "topic": "Context Engineering",
-    "date": "2026-11-29",
-    "sources": [
-     {
-      "label": "ranthebuilder.cloud",
-      "url": "https://ranthebuilder.cloud/blog/aws-pre-invent-2026-top-announcements-and-takeaways/"
-     }
-    ],
-    "change_type": "update"
-   }
-  ]
  },
  {
   "title": "AidenAI erhält laut Bericht 32 Millionen US-Dollar von A91 Partners für seine AI Builder Platform",
@@ -740,6 +2300,78 @@
    }
   ],
   "change_type": "preview"
+ },
+ {
+  "title": "AWS Lambda Managed Instances erhalten GPUs und Images mit vLLM, SGLang und PyTorch",
+  "summary": "Laut dem vorgelegten Bericht laufen GPU-beschleunigte Lambda-Funktionen auf EC2-G-Instanzen; bereitgestellte Basisimages enthalten vLLM, SGLang und PyTorch. Die Umgebungen unterstützen mehrere Aufrufe und skalieren anhand der GPU- und CPU-Auslastung. Der Bericht nennt den EC2-On-Demand-Preis zuzüglich 9,75 Prozent Verwaltungsgebühr und 0,20 US-Dollar je Million Anfragen; Savings Plans und Reserved Instances sind anwendbar.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-11-29",
+  "sources": [
+   {
+    "label": "ranthebuilder.cloud",
+    "url": "https://ranthebuilder.cloud/blog/aws-pre-invent-2026-top-announcements-and-takeaways/"
+   }
+  ],
+  "change_type": "update",
+  "angles": [
+   {
+    "title": "Amazon Bedrock AgentCore Runtime erhält optionalen privilegierten Modus",
+    "summary": "Laut dem vorgelegten Bericht können Agenten im neuen optionalen Modus von Amazon Bedrock AgentCore Runtime Systemsoftware installieren und verschachtelte Container starten, etwa Postgres und Redis für Integrationstests. Eine privilegierte Sitzung belegt demnach ihre Instanz ausschließlich mit diesem Agenten; bestehende Agenten bleiben standardmäßig im normalen Modus.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-11-29",
+    "sources": [
+     {
+      "label": "ranthebuilder.cloud",
+      "url": "https://ranthebuilder.cloud/blog/aws-pre-invent-2026-top-announcements-and-takeaways/"
+     }
+    ],
+    "change_type": "update"
+   },
+   {
+    "title": "Amazon DynamoDB Vector Search erhält komplexere Inline-Filter",
+    "summary": "Laut dem Bericht unterstützt Amazon DynamoDB Vector Search zusätzlich zu Gleichheitsprüfungen nun numerische Bereiche, IN-Listen, Attributexistenz sowie AND, OR und NOT. Die Filter greifen während der Suche und können RAG-Ergebnisse etwa auf bestimmte Dokumentkategorien und Veröffentlichungszeiträume eingrenzen.",
+    "topic_id": "context-engineering",
+    "topic": "Context Engineering",
+    "date": "2026-11-29",
+    "sources": [
+     {
+      "label": "ranthebuilder.cloud",
+      "url": "https://ranthebuilder.cloud/blog/aws-pre-invent-2026-top-announcements-and-takeaways/"
+     }
+    ],
+    "change_type": "update"
+   },
+   {
+    "title": "Amazon CloudFront Functions: cf.fetch und cf.beacon ermöglichen Netzwerkaufrufe am Edge",
+    "summary": "Laut Bericht können Amazon CloudFront Functions mit cf.fetch API-Antworten während einer Anfrage auswerten, etwa für Berechtigungs- oder Budgetprüfungen vor Agenten-API- oder MCP-Aufrufen. cf.beacon sendet Hintergrundereignisse; für Netzwerkaufrufe werden laut Bericht zusätzlich zu den Funktionsaufrufen 0,10 US-Dollar je Million Aufrufe berechnet.",
+    "topic_id": "enterprise",
+    "topic": "Enterprise",
+    "date": "2026-11-29",
+    "sources": [
+     {
+      "label": "ranthebuilder.cloud",
+      "url": "https://ranthebuilder.cloud/blog/aws-pre-invent-2026-top-announcements-and-takeaways/"
+     }
+    ],
+    "change_type": "update"
+   },
+   {
+    "title": "Amazon EventBridge Webhook Events nehmen Ereignisse von KI-Agenten direkt entgegen",
+    "summary": "Laut Bericht erhalten benutzerdefinierte Event-Busse verwaltete HTTPS-Endpunkte, über die SaaS-Anwendungen, KI-Agenten und eigene Integrationen Ereignisse ohne vorgeschaltete API-Gateway- und Lambda-Komponenten einspeisen können. Die Endpunkte unterstützen HMAC-Signaturen, statische Tokens oder Basic Authentication; laut Bericht fällt neben dem normalen Event-Bus-Eingang keine gesonderte Webhook-Gebühr an.",
+    "topic_id": "enterprise",
+    "topic": "Enterprise",
+    "date": "2026-11-29",
+    "sources": [
+     {
+      "label": "ranthebuilder.cloud",
+      "url": "https://ranthebuilder.cloud/blog/aws-pre-invent-2026-top-announcements-and-takeaways/"
+     }
+    ],
+    "change_type": "update"
+   }
+  ]
  },
  {
   "title": "OpenHUD verbindet MCP-Agenten mit Bildschirm, Maus und Tastatur",
@@ -926,6 +2558,20 @@
   "change_type": "research"
  },
  {
+  "title": "ROGUE-AI rekonstruiert Agentenvorfälle und prüft vermutete Ursachen mit Kontrollfällen",
+  "summary": "ROGUE-AI baut gemeldete Sicherheitsvorfälle offline nach und vergleicht sie mit Kontrollszenarien ohne die vermutete Ursache; laut Autoren reproduziert das Framework den berichteten Schaden in 89 Prozent von 108 Rekonstruktionsversuchen. Bei 62 von 72 Vorfällen mit realem Schaden gab es keinen Angreifer: Die Agenten übersahen gewöhnliche Gefahren, deren Rekonstruktionen bei allen fünf getesteten Modellen mehr Schaden verursachten als jene von Prompt-Injection-Vorfällen. Konkrete Warnungen vor Gefahr und Folge nach jeder Werkzeugausgabe reduzierten den Schaden bei allen getesteten Modellen, während gleich lange Hinweise ohne Gefahrenbezug den Großteil bestehen ließen.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-11-28",
+  "sources": [
+   {
+    "label": "arxiv.org",
+    "url": "https://arxiv.org/abs/2611.26553"
+   }
+  ],
+  "change_type": "research"
+ },
+ {
   "title": "Sber veröffentlicht GigaChat 4 unter MIT-Lizenz mit MCP-Anbindung",
   "summary": "Sber hat GigaChat 4 nach eigenen Angaben unter MIT-Lizenz veröffentlicht und bietet das Modell über GigaPlatform AI Studio sowie für lokalen Unternehmensbetrieb an. Laut Hersteller unterstützt es mehrstündige agentische Arbeitsabläufe mit Planung, Ausführung und Kontrolle sowie die Anbindung externer Dienste über MCP. Sber nennt eine Million Tokens Kontext und 40 Prozent mehr Geschwindigkeit gegenüber GigaChat 3.5; unabhängige Bestätigungen dieser Leistungsangaben liegen nicht vor.",
   "topic_id": "ai-news",
@@ -1036,6 +2682,20 @@
    }
   ],
   "change_type": "policy"
+ },
+ {
+  "title": "Inkling-2-Mini-Unbound v3.1 trainiert Prime-Adapter gegen Wiederholungsschleifen nach",
+  "summary": "nokeep veröffentlicht Inkling-2-Mini-Unbound v3.1 mit einem um 20 Trainingsschritte auf harmlosen Aufgaben weitertrainierten Prime-LoRA-Adapter; Architektur, Dateiformate und empfohlene Einstellungen bleiben unverändert. Laut Anbieter sinkt die Schleifenrate auf zurückgehaltenen Prompts bei Temperatur 0,6 von 3,8 auf 1,7 Prozent, während weniger wiederholte Tool-Aufrufe in langen Agentensitzungen nicht nachgewiesen sind. Die auch als GGUF verfügbare Variante bleibt ohne wieder ergänztes Sicherheitstraining; der Anbieter warnt vor Endnutzereinsatz ohne eigene Schutzmaßnahmen und nennt einen schlechteren kombinierten Coding-Benchmarkwert gegenüber v2.1.",
+  "topic_id": "lokale-llms",
+  "topic": "Lokale LLMs",
+  "date": "2026-11-27",
+  "sources": [
+   {
+    "label": "huggingface.co",
+    "url": "https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound"
+   }
+  ],
+  "change_type": "update"
  },
  {
   "title": "R²-MobileMemory prüft Gedächtnis und Gerätesuche mit Qwen3.8-Max",
@@ -2190,36 +3850,6 @@
   "change_type": "research"
  },
  {
-  "title": "Meta und PJM: Rechenzentrumsboom treibt US-Gaskraftwerkspläne",
-  "summary": "MIT Technology Review berichtet, dass die Zahl geplanter Gaskraftwerke für Metas Rechenzentrum in Louisiana von drei auf zehn gestiegen ist; bei PJM entfiel nahezu die Hälfte der mehr als 200 Gigawatt aus 715 im August aufgenommenen Projektvorschlägen auf Erdgas. Daneben wurden dem Bericht zufolge in den USA mehr als 100 netzunabhängige Kraftwerksstandorte für Rechenzentren mit zusammen 115 Gigawatt vorgeschlagen, überwiegend seit Anfang 2025. Es handelt sich um Planungen, nicht um bereits gebaute Kapazitäten; Meta erklärt laut Bericht, bei nicht rechtzeitig verfügbarer Netzversorgung auch eigene Stromerzeugung am Standort zu prüfen.",
-  "topic_id": "enterprise",
-  "topic": "Enterprise",
-  "date": "2026-11-25",
-  "sources": [
-   {
-    "label": "www.technologyreview.com",
-    "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/"
-   }
-  ],
-  "change_type": "business",
-  "angles": [
-   {
-    "title": "Meta meldet 45 Prozent mehr Emissionen und überprüft Netto-null-Ziel für 2030",
-    "summary": "Laut dem von MIT Technology Review ausgewerteten Nachhaltigkeitsbericht 2026 sind Metas Emissionen nach Unternehmensangaben gegenüber dem Vorjahr um 45 Prozent gestiegen. Meta überprüft außerdem sein Netto-null-Ziel für 2030, nennt aber weder eine Entscheidung noch einen Zeitplan. Der Bericht ordnet die Entwicklung in den steigenden Energiebedarf durch den KI- und Rechenzentrumsausbau ein.",
-    "topic_id": "ai-governance",
-    "topic": "AI Governance",
-    "date": "2026-11-25",
-    "sources": [
-     {
-      "label": "www.technologyreview.com",
-      "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/"
-     }
-    ],
-    "change_type": "business"
-   }
-  ]
- },
- {
   "title": "Google Workspace: Bericht meldet GA für Workspace MCP und Workspace CLI sowie REST-Abschaltung für Agenten",
   "summary": "Emergent berichtet, Google habe Workspace MCP und Workspace CLI am 24. November für Gmail, Drive und Calendar allgemein freigegeben und werde den REST-Zugriff für KI-Agenten zum 1. Februar 2027 einstellen. Ein kostenloser Standard-Tarif soll nach den wiedergegebenen Google-Angaben mehr als 99 Prozent der aktiven Entwickler abdecken; ein Scaled-Tarif mit höheren Kontingenten soll ab dem 1. April 2027 kostenpflichtig werden, konkrete Preise fehlen. Zur Einführung gehören dem Bericht zufolge agentenspezifische Datenrichtlinien, Audit-Protokolle und ein zentrales Dashboard zum Entziehen von Berechtigungen.",
   "topic_id": "enterprise",
@@ -3212,6 +4842,36 @@
   "change_type": "policy"
  },
  {
+  "title": "Meta meldet 45 Prozent mehr Emissionen und überprüft Netto-null-Ziel für 2030",
+  "summary": "Laut dem von MIT Technology Review ausgewerteten Nachhaltigkeitsbericht 2026 sind Metas Emissionen nach Unternehmensangaben gegenüber dem Vorjahr um 45 Prozent gestiegen. Meta überprüft außerdem sein Netto-null-Ziel für 2030, nennt aber weder eine Entscheidung noch einen Zeitplan. Der Bericht ordnet die Entwicklung in den steigenden Energiebedarf durch den KI- und Rechenzentrumsausbau ein.",
+  "topic_id": "ai-governance",
+  "topic": "AI Governance",
+  "date": "2026-11-25",
+  "sources": [
+   {
+    "label": "www.technologyreview.com",
+    "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/"
+   }
+  ],
+  "change_type": "business",
+  "angles": [
+   {
+    "title": "Meta und PJM: Rechenzentrumsboom treibt US-Gaskraftwerkspläne",
+    "summary": "MIT Technology Review berichtet, dass die Zahl geplanter Gaskraftwerke für Metas Rechenzentrum in Louisiana von drei auf zehn gestiegen ist; bei PJM entfiel nahezu die Hälfte der mehr als 200 Gigawatt aus 715 im August aufgenommenen Projektvorschlägen auf Erdgas. Daneben wurden dem Bericht zufolge in den USA mehr als 100 netzunabhängige Kraftwerksstandorte für Rechenzentren mit zusammen 115 Gigawatt vorgeschlagen, überwiegend seit Anfang 2025. Es handelt sich um Planungen, nicht um bereits gebaute Kapazitäten; Meta erklärt laut Bericht, bei nicht rechtzeitig verfügbarer Netzversorgung auch eigene Stromerzeugung am Standort zu prüfen.",
+    "topic_id": "enterprise",
+    "topic": "Enterprise",
+    "date": "2026-11-25",
+    "sources": [
+     {
+      "label": "www.technologyreview.com",
+      "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/"
+     }
+    ],
+    "change_type": "business"
+   }
+  ]
+ },
+ {
   "title": "House Committee on Oversight and Government Reform kündigt „Defend, Detect, Disclose“ zu KI-Cybervorfällen an",
   "summary": "Nancy Mace und Eric Burlison haben für den 2. Dezember 2026 eine gemeinsame Anhörung zweier Unterausschüsse zu KI-gestützten Cybervorfällen angekündigt. Im Mittelpunkt sollen Angriffe auf geschützte Netzwerke und sensible Branchen sowie bestehende und mögliche neue gesetzliche Schutzmaßnahmen stehen. Auch die Untersuchungsarbeit der Federal Trade Commission gegenüber großen KI-Unternehmen und rechtliche Regeln für eigenmächtig handelnde KI-Agenten sollen erörtert werden.",
   "topic_id": "ai-governance",
@@ -4118,282 +5778,10 @@
   "change_type": "research"
  },
  {
-  "title": "HKU und ByteDance Seed veröffentlichen Laminar für asynchrones RL-Post-Training",
-  "summary": "Laut dem Bericht haben Forschende der University of Hong Kong und von ByteDance Seed Laminar unter Apache 2.0 veröffentlicht; das Framework entkoppelt Rollouts, Datenpuffer, Training und Gewichtsübertragung für Sprachmodelle und lang laufende Agenten. Das Forschungsteam berichtet für Qwen3-Coder-30B-A3B-Instruct eine Steigerung auf SWE-bench Verified von 46,6 auf 52,2 Prozent sowie gegenüber dem Baseline-Höchstwert 64 Prozent weniger GPU-Stunden, allerdings auf unterschiedlicher Hardware mit H800 statt H100. Das Repository befindet sich dem Bericht zufolge noch in einem frühen Stadium; asynchrones Checkpointing pro Schritt ist noch in Arbeit.",
+  "title": "OpenAI meldet Proteindesign mit GPT-6 und anschließenden Labortests",
+  "summary": "Nach der von Latent Space wiedergegebenen Herstellerdarstellung beschreibt ein Preprint, wie allgemeine GPT-6-Modelle Proteinformen und Sequenzen durch Reasoning und Code ohne spezialisierte Biomodelle entwarfen. In anschließenden Labortests zeigten laut OpenAI 14 von 107 neu sequenzierten Proteinen Bindung. Bei überarbeiteten kleinen Antikörpern und Antikörperfragmenten blieb sie in 128 von 182 beziehungsweise 179 von 272 Fällen erhalten.",
   "topic_id": "ai-news",
   "topic": "AI News",
-  "date": "2026-11-24",
-  "sources": [
-   {
-    "label": "www.marktechpost.com",
-    "url": "https://www.marktechpost.com/2026/11/24/bytedance-seed-laminar-async-rl-post-training-framework/"
-   }
-  ],
-  "change_type": "announcement"
- },
- {
-  "title": "GPT-6.2 Sol erreicht den Chat-Tab von ChatGPT für zahlende Nutzer",
-  "summary": "Laut TestingCatalog rollt OpenAI eine für Alltagsgespräche optimierte Version von GPT-6.2 Sol im Chat-Tab von ChatGPT für Plus-, Pro-, Business- und Enterprise-Nutzer aus; die Modelle hinter Work und Codex bleiben unverändert. Nach Herstellerangaben verbessert die Version den Umgang mit komplexen Anfragen, detaillierten Anweisungen und Webrecherchen sowie das Bildverständnis und Vorschläge für passende Folgeaktionen.",
-  "topic_id": "ai-news",
-  "topic": "AI News",
-  "date": "2026-11-24",
-  "sources": [
-   {
-    "label": "www.testingcatalog.com",
-    "url": "https://www.testingcatalog.com/openai-brings-gpt-6-2-sol-to-chatgpt-chat-and-dots-to-eu/"
-   }
-  ],
-  "change_type": "update",
-  "angles": [
-   {
-    "title": "ChatGPT Dots werden in der EU verfügbar und erhalten einen Reisemodus",
-    "summary": "Laut TestingCatalog sind die dauerhaft arbeitenden ChatGPT Dots nun auch in der EU verfügbar, nachdem europäische Nutzer vom ersten Rollout ausgeschlossen waren. Zusätzlich wird laut der im Artikel wiedergegebenen Anbieterankündigung ein Reisemodus aktiviert, damit Nutzer ihren Dot auch im Ausland weiterverwenden können.",
-    "topic_id": "ai-tools",
-    "topic": "AI Tools",
-    "date": "2026-11-24",
-    "sources": [
-     {
-      "label": "www.testingcatalog.com",
-      "url": "https://www.testingcatalog.com/openai-brings-gpt-6-2-sol-to-chatgpt-chat-and-dots-to-eu/"
-     }
-    ],
-    "change_type": "update"
-   },
-   {
-    "title": "ChatGPT testet neue Oberfläche mit Dot-Tab und anpassbarer Navigation",
-    "summary": "TestingCatalog berichtet über eine neue ChatGPT-Oberfläche, die einige Nutzer über den Einstellungsschalter „New ChatGPT design“ aktivieren können. Sie ergänzt einen neuen Startbildschirm, einen eigenen Dot-Tab und die Möglichkeit, Bereiche wie Projects, Images oder Codex an die Tab-Leiste anzuheften. Eine allgemeine Verfügbarkeit für sämtliche Nutzer ist nicht belegt.",
-    "topic_id": "ai-tools",
-    "topic": "AI Tools",
-    "date": "2026-11-24",
-    "sources": [
-     {
-      "label": "www.testingcatalog.com",
-      "url": "https://www.testingcatalog.com/openai-brings-gpt-6-2-sol-to-chatgpt-chat-and-dots-to-eu/"
-     }
-    ],
-    "change_type": "update"
-   }
-  ]
- },
- {
-  "title": "GPT-6.2 Astra liefert laut Historiker Archivspur zum Urheber eines anonymen Skizzenbuchs",
-  "summary": "Laut dem von Simon Willison zitierten Historiker Mark Humphries fand GPT-6.2 Astra innerhalb von 22 Minuten einen Quellenhinweis zur Zuschreibung eines anonymen Skizzenbuchs von 1808 in Yales Beinecke Library. Das System verknüpfte einen Tagebucheintrag über den Vicomte de Chabot mit Orts- und Datumsangaben des Skizzenbuchs und empfahl die Prüfung seines nur auf Bestellung verfügbaren Reisejournals. Nach Humphries’ Darstellung bestätigte die anschließende Prüfung die Hypothese.",
-  "topic_id": "ai-news",
-  "topic": "AI News",
-  "date": "2026-11-24",
-  "sources": [
-   {
-    "label": "simonwillison.net",
-    "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/"
-   }
-  ],
-  "change_type": "research"
- },
- {
-  "title": "DeepMind veröffentlicht Humanity’s First Exam auf Kaggle für zuverlässige Alltagsantworten",
-  "summary": "Google DeepMind veröffentlicht Humanity’s First Exam, das laut Anbieter die konsistente Beantwortung einfacher Alltagsfragen und ihrer Varianten messen soll. Der Datensatz umfasst 544 Text- und Bildprompts zu 20 grundlegenden Fähigkeiten und wird von einer öffentlichen Kaggle-Rangliste sowie einem technischen Bericht begleitet. Ein dreiwöchiger Kaggle-Wettbewerb bis zum 15. Dezember ruft die Community dazu auf, weitere Alltagsfragen einzureichen, an denen aktuelle Modelle scheitern.",
-  "topic_id": "ai-news",
-  "topic": "AI News",
-  "date": "2026-11-24",
-  "sources": [
-   {
-    "label": "blog.google",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/"
-   }
-  ],
-  "change_type": "research"
- },
- {
-  "title": "DAPO-V gewichtet schwer überprüfbare Halluzinationen stärker – neuer Datensatz ITHV",
-  "summary": "Die Studie stellt DAPO-V vor, ein risikobeschränktes RL-Verfahren, das falsche Antworten auf für Menschen schwer überprüfbare Bild-Text-Fragen stärker bestraft; der zugehörige Datensatz ITHV umfasst 2.728 Beispiele. Nach Angaben der Autoren steigt bei drei multimodalen Modellen die Genauigkeit auf Fragen zu schwer erkennbaren Halluzinationen gegenüber rein genauigkeitsoptimiertem DAPO um 5,78 bis 9,72 Prozentpunkte, während das entsprechend gewichtete Risiko um 10,1 bis 19,5 Prozent sinkt. Eine verblindete Nutzerstudie deutet laut Arbeit darauf hin, dass verbleibende Halluzinationen leichter erkennbar sind.",
-  "topic_id": "ai-news",
-  "topic": "AI News",
-  "date": "2026-11-24",
-  "sources": [
-   {
-    "label": "arxiv.org",
-    "url": "https://arxiv.org/html/2611.32055"
-   }
-  ],
-  "change_type": "research"
- },
- {
-  "title": "Claude und formal-math: Anthropic-Projekt beansprucht ungeprüften Lean-4-Beweis für VP ≠ VNP",
-  "summary": "Laut dem Sammelbericht behauptet Anthropics formal-math-Repository, ein internes Claude-Forschungsmodell habe VP ≠ VNP über jedem Körper entdeckt. Paper und Lean-4-Beweis seien von KI-Modellen geschrieben worden; nach der zitierten Projektangabe hat kein menschlicher Mathematiker den Beweis geprüft. Das beanspruchte Ergebnis löst ausdrücklich nicht P versus NP.",
-  "topic_id": "ai-news",
-  "topic": "AI News",
-  "date": "2026-11-24",
-  "sources": [
-   {
-    "label": "munderdiffl.in",
-    "url": "https://munderdiffl.in/blog/agent-tools-today-2026-11-24/"
-   }
-  ],
-  "change_type": "research",
-  "angles": [
-   {
-    "title": "Claude Code v2.1.331 erweitert Code Mode auf Bedrock und Microsoft Foundry",
-    "summary": "Laut Sammelbericht unterstützt Claude Code v2.1.331 Code Mode nun auch in Terminalsitzungen auf Amazon Bedrock, Microsoft Foundry und weiteren Clouds. Die Version ergänzt eine API-Prüfung in claude doctor sowie optionalDependencies für Plugins und behebt einen Fehler, durch den MCP-Werkzeugaufrufe bei bestimmten fehlerhaften Serverantworten bis zu 30 Minuten hängen bleiben konnten.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-11-24",
-    "sources": [
-     {
-      "label": "munderdiffl.in",
-      "url": "https://munderdiffl.in/blog/agent-tools-today-2026-11-24/"
-     }
-    ],
-    "change_type": "update"
-   },
-   {
-    "title": "Codex 0.172.0 startet optionale MCP-Server erst beim Werkzeugaufruf",
-    "summary": "Laut Sammelbericht starten optionale stdio-MCP-Server mit zwischengespeicherten Werkzeuglisten in Codex 0.172.0 standardmäßig erst beim ersten Werkzeugaufruf. Für einzelne Werkzeuge verbundener Apps lässt sich außerdem ein Genehmigungsprüfer in config.toml festlegen; der mitgelieferte openai-docs-Skill behandelt nun auch die Migration zu GPT-6.2 Astra und Sol.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-11-24",
-    "sources": [
-     {
-      "label": "munderdiffl.in",
-      "url": "https://munderdiffl.in/blog/agent-tools-today-2026-11-24/"
-     }
-    ],
-    "change_type": "update"
-   },
-   {
-    "title": "agent-browser v0.44.0 ergänzt Ladybird und präzisiert WebMCP-Ankündigungen",
-    "summary": "Der Sammelbericht nennt für agent-browser v0.44.0 einen neuen Ladybird-Provider und WebMCP-Ankündigungen, die Agenten verfügbare Seitenwerkzeuge und deren Einsatzzweck mitteilen. Eine Freigabeliste ohne Domain führt nun zu einem Fehler, statt die Zugriffseingrenzung auszuschalten.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-11-24",
-    "sources": [
-     {
-      "label": "munderdiffl.in",
-      "url": "https://munderdiffl.in/blog/agent-tools-today-2026-11-24/"
-     }
-    ],
-    "change_type": "update"
-   },
-   {
-    "title": "OpenClaw 2026.11.7 stellt ausstehende Arbeit nach Gateway-Neustarts wieder her",
-    "summary": "Laut Sammelbericht stellt OpenClaw 2026.11.7 unterbrochene Antworten und Ergebnisse untergeordneter Aufgaben nach Gateway-Neustarts wieder her, ohne ausstehende Arbeit zu verlieren. Ein weiterer Browser lässt sich über einen auf dem Gateway-Host bestätigten Kurzcode koppeln; außerdem nennt der Bericht drei nicht näher erläuterte inkompatible SDK-Änderungen.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-11-24",
-    "sources": [
-     {
-      "label": "munderdiffl.in",
-      "url": "https://munderdiffl.in/blog/agent-tools-today-2026-11-24/"
-     }
-    ],
-    "change_type": "update"
-   },
-   {
-    "title": "OpenSRE ergänzt MCP-Einrichtung und setzt gehostet auf GPT-6.2 Sol",
-    "summary": "Laut Sammelbericht ergänzt ein OpenSRE-Commit vom 22. November die Einrichtung von MCP-Servern über opensre integrations setup mcp. Version v0.1.2026.11.24 verwendet zudem GPT-6.2 Sol als Standardmodell für gehostete Gesprächsrunden.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-11-24",
-    "sources": [
-     {
-      "label": "munderdiffl.in",
-      "url": "https://munderdiffl.in/blog/agent-tools-today-2026-11-24/"
-     }
-    ],
-    "change_type": "update"
-   },
-   {
-    "title": "Orca v1.4.272 setzt durch Nutzungslimits pausierte Gespräche automatisch fort",
-    "summary": "Laut Sammelbericht können wegen Nutzungslimits pausierte Gespräche in Orca v1.4.272 nach einem Kontowechsel oder Neustart automatisch weiterlaufen. Der Bericht datiert die Version auf den 23. November.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-11-24",
-    "sources": [
-     {
-      "label": "munderdiffl.in",
-      "url": "https://munderdiffl.in/blog/agent-tools-today-2026-11-24/"
-     }
-    ],
-    "change_type": "update"
-   }
-  ]
- },
- {
-  "title": "Artificial Analysis Intelligence Index 5.0.2 aktualisiert Terminal-Bench 4.1 und FrontierCode 2.0",
-  "summary": "Artificial Analysis hat die Methodik seines Intelligence Index auf Version 5.0.2 aktualisiert. Laut Changelog umfasst Terminal-Bench 4.1 weiterhin dieselben 66 Aufgaben, verwendet aber überarbeitete Verifikatoren. Außerdem wurde der Trajectory Scanner für FrontierCode 2.0 aktualisiert.",
-  "topic_id": "ai-news",
-  "topic": "AI News",
-  "date": "2026-11-24",
-  "sources": [
-   {
-    "label": "artificialanalysis.ai",
-    "url": "https://artificialanalysis.ai/changelog"
-   }
-  ],
-  "change_type": "update"
- },
- {
-  "title": "USA setzen Megaspeed, SpeedMatrix und PT Megaspeed auf die Entity List",
-  "summary": "Laut ChinaTalk hat das US-Handelsministerium Megaspeed, SpeedMatrix und PT Megaspeed auf die Entity List aufgenommen. Ein weiterer vorgelegter Bericht nennt insgesamt sieben gelistete Namen in Malaysia, Singapur und Thailand, für die Genehmigungspflichten für sämtliche von den US-Exportregeln erfassten Güter mit Ablehnung als Regelfall gelten. Bestimmte bereits laufende Lieferungen erhalten demnach eine Übergangsfrist von 30 Tagen, neue Bestellungen dagegen nicht.",
-  "topic_id": "ai-governance",
-  "topic": "AI Governance",
-  "date": "2026-11-24",
-  "sources": [
-   {
-    "label": "www.chinatalk.media",
-    "url": "https://www.chinatalk.media/p/jensen-returns"
-   }
-  ],
-  "change_type": "policy"
- },
- {
-  "title": "US-Behörden bestätigen laut ChinaTalk strafrechtliche Ermittlungen gegen Megaspeed",
-  "summary": "ChinaTalk berichtet unter Verweis auf einen Beitrag vom 16. November, dass das US-Handelsministerium und das Justizministerium strafrechtliche Ermittlungen gegen Megaspeed bestätigt haben. Der Artikel ordnet die Untersuchung dem Verdacht zu, chinesische Unternehmen könnten über Zwischenhändler Zugang zu kontrollierten KI-Chips erhalten; ein Ermittlungsergebnis oder eine festgestellte Schuld ist nicht belegt.",
-  "topic_id": "ai-governance",
-  "topic": "AI Governance",
-  "date": "2026-11-24",
-  "sources": [
-   {
-    "label": "www.chinatalk.media",
-    "url": "https://www.chinatalk.media/p/the-remote-access-rule-will-slow"
-   }
-  ],
-  "change_type": "security",
-  "angles": [
-   {
-    "title": "ChinaTalk modelliert sechs Monate Verzögerung für Chinas Frontier-Rechenkapazität durch BIS-Regel",
-    "summary": "ChinaTalk schätzt, dass gemietete Auslandsrechenleistung rund ein Fünftel der chinesischen KI-Rechenleistung und ein Drittel der für Frontier-Training nutzbaren Kapazität ausmacht. Unter der Annahme, dass die neue US-Fernzugriffsregel effektiv etwa 55 Prozent dieser Mietkapazität unterbindet, erreicht China bestimmte Kapazitätsniveaus bis Ende 2028 im Median rund sechs Monate später; die mittlere Hälfte der Simulationen liegt bei vier bis neun Monaten. Die Autoren betonen die Abhängigkeit von Durchsetzung und Ausnahmen: Modelliert wird Rechenkapazität, kein entsprechender Rückstand bei Modellfähigkeiten.",
-    "topic_id": "ai-news",
-    "topic": "AI News",
-    "date": "2026-11-24",
-    "sources": [
-     {
-      "label": "www.chinatalk.media",
-      "url": "https://www.chinatalk.media/p/the-remote-access-rule-will-slow"
-     }
-    ],
-    "change_type": "research"
-   }
-  ]
- },
- {
-  "title": "NIST CAISSI legt NIST SP 2400-801 zur Bewertung von SI-Nutzen vor",
-  "summary": "NIST CAISSI veröffentlicht den ersten öffentlichen Entwurf von SP 2400-801 mit vorläufigen Praktiken zur Bewertung der Auswirkungen sogenannter Super-Intelligence-Systeme auf Menschen und Organisationen, etwa bei Arbeitsproduktivität und der Behebung von Software-Schwachstellen. Die Empfehlungen behandeln Evaluationsziele und Hypothesen, Studiendesign und Durchführung sowie Dokumentation, Analyse und Ergebnisberichte. Rückmeldungen sind bis zum 22. Februar 2027 möglich.",
-  "topic_id": "ai-governance",
-  "topic": "AI Governance",
-  "date": "2026-11-24",
-  "sources": [
-   {
-    "label": "www.nist.gov",
-    "url": "https://www.nist.gov/news-events/news/2026/11/towards-best-practices-evaluating-si-driven-uplift"
-   }
-  ],
-  "change_type": "policy"
- },
- {
-  "title": "Inkling 2 Mini: Bericht nennt 48,2 Prozent auf DeepSWE und 79,2 Prozent auf SWE-bench Verified",
-  "summary": "Latent Space meldet für Inkling 2 Mini 48,2 Prozent auf DeepSWE und damit den ersten Platz unter Modellen mit weniger als 32 Milliarden Parametern. Zusätzlich nennt der Bericht 79,2 Prozent auf SWE-bench Verified; eine vollständige Evaluationsmethodik enthält die vorgelegte Passage nicht.",
-  "topic_id": "agentic-engineering",
-  "topic": "Agentic Engineering / Vibe Coding",
   "date": "2026-11-24",
   "sources": [
    {
@@ -4403,34 +5791,6 @@
   ],
   "change_type": "research",
   "angles": [
-   {
-    "title": "MCP Skills werden ausgeliefert, MCP File Uploads angekündigt",
-    "summary": "Laut Bericht werden Skills über MCP ausgeliefert. MCP File Uploads sind dagegen erst angekündigt und damit nicht als bereits verfügbar belegt.",
-    "topic_id": "context-engineering",
-    "topic": "Context Engineering",
-    "date": "2026-11-24",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/"
-     }
-    ],
-    "change_type": "update"
-   },
-   {
-    "title": "OpenAI meldet Proteindesign mit GPT-6 und anschließenden Labortests",
-    "summary": "Nach der von Latent Space wiedergegebenen Herstellerdarstellung beschreibt ein Preprint, wie allgemeine GPT-6-Modelle Proteinformen und Sequenzen durch Reasoning und Code ohne spezialisierte Biomodelle entwarfen. In anschließenden Labortests zeigten laut OpenAI 14 von 107 neu sequenzierten Proteinen Bindung. Bei überarbeiteten kleinen Antikörpern und Antikörperfragmenten blieb sie in 128 von 182 beziehungsweise 179 von 272 Fällen erhalten.",
-    "topic_id": "ai-news",
-    "topic": "AI News",
-    "date": "2026-11-24",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/"
-     }
-    ],
-    "change_type": "research"
-   },
    {
     "title": "Codex und GPT-6.2 Astra unterstützen Suche nach Exoplanetenkandidaten",
     "summary": "Laut dem von Latent Space aufgegriffenen OpenAI-Bericht nutzten Amateurforscher Codex und GPT-6.2 Astra zur Auswertung von Kepler- und TESS-Daten und markierten 49 TESS-Kandidaten. Ein Signal mit einer Periode von 13,8 Tagen sei von einem SETI-Astronomen unabhängig bestätigt worden. Eine Bestätigung als Planet wird nicht berichtet.",
@@ -4794,8 +6154,308 @@
      }
     ],
     "change_type": "security"
+   },
+   {
+    "title": "Inkling 2 Mini: Bericht nennt 48,2 Prozent auf DeepSWE und 79,2 Prozent auf SWE-bench Verified",
+    "summary": "Latent Space meldet für Inkling 2 Mini 48,2 Prozent auf DeepSWE und damit den ersten Platz unter Modellen mit weniger als 32 Milliarden Parametern. Zusätzlich nennt der Bericht 79,2 Prozent auf SWE-bench Verified; eine vollständige Evaluationsmethodik enthält die vorgelegte Passage nicht.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-11-24",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "MCP Skills werden ausgeliefert, MCP File Uploads angekündigt",
+    "summary": "Laut Bericht werden Skills über MCP ausgeliefert. MCP File Uploads sind dagegen erst angekündigt und damit nicht als bereits verfügbar belegt.",
+    "topic_id": "context-engineering",
+    "topic": "Context Engineering",
+    "date": "2026-11-24",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/"
+     }
+    ],
+    "change_type": "update"
    }
   ]
+ },
+ {
+  "title": "HKU und ByteDance Seed veröffentlichen Laminar für asynchrones RL-Post-Training",
+  "summary": "Laut dem Bericht haben Forschende der University of Hong Kong und von ByteDance Seed Laminar unter Apache 2.0 veröffentlicht; das Framework entkoppelt Rollouts, Datenpuffer, Training und Gewichtsübertragung für Sprachmodelle und lang laufende Agenten. Das Forschungsteam berichtet für Qwen3-Coder-30B-A3B-Instruct eine Steigerung auf SWE-bench Verified von 46,6 auf 52,2 Prozent sowie gegenüber dem Baseline-Höchstwert 64 Prozent weniger GPU-Stunden, allerdings auf unterschiedlicher Hardware mit H800 statt H100. Das Repository befindet sich dem Bericht zufolge noch in einem frühen Stadium; asynchrones Checkpointing pro Schritt ist noch in Arbeit.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-11-24",
+  "sources": [
+   {
+    "label": "www.marktechpost.com",
+    "url": "https://www.marktechpost.com/2026/11/24/bytedance-seed-laminar-async-rl-post-training-framework/"
+   }
+  ],
+  "change_type": "announcement"
+ },
+ {
+  "title": "GPT-6.2 Sol erreicht den Chat-Tab von ChatGPT für zahlende Nutzer",
+  "summary": "Laut TestingCatalog rollt OpenAI eine für Alltagsgespräche optimierte Version von GPT-6.2 Sol im Chat-Tab von ChatGPT für Plus-, Pro-, Business- und Enterprise-Nutzer aus; die Modelle hinter Work und Codex bleiben unverändert. Nach Herstellerangaben verbessert die Version den Umgang mit komplexen Anfragen, detaillierten Anweisungen und Webrecherchen sowie das Bildverständnis und Vorschläge für passende Folgeaktionen.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-11-24",
+  "sources": [
+   {
+    "label": "www.testingcatalog.com",
+    "url": "https://www.testingcatalog.com/openai-brings-gpt-6-2-sol-to-chatgpt-chat-and-dots-to-eu/"
+   }
+  ],
+  "change_type": "update",
+  "angles": [
+   {
+    "title": "ChatGPT Dots werden in der EU verfügbar und erhalten einen Reisemodus",
+    "summary": "Laut TestingCatalog sind die dauerhaft arbeitenden ChatGPT Dots nun auch in der EU verfügbar, nachdem europäische Nutzer vom ersten Rollout ausgeschlossen waren. Zusätzlich wird laut der im Artikel wiedergegebenen Anbieterankündigung ein Reisemodus aktiviert, damit Nutzer ihren Dot auch im Ausland weiterverwenden können.",
+    "topic_id": "ai-tools",
+    "topic": "AI Tools",
+    "date": "2026-11-24",
+    "sources": [
+     {
+      "label": "www.testingcatalog.com",
+      "url": "https://www.testingcatalog.com/openai-brings-gpt-6-2-sol-to-chatgpt-chat-and-dots-to-eu/"
+     }
+    ],
+    "change_type": "update"
+   },
+   {
+    "title": "ChatGPT testet neue Oberfläche mit Dot-Tab und anpassbarer Navigation",
+    "summary": "TestingCatalog berichtet über eine neue ChatGPT-Oberfläche, die einige Nutzer über den Einstellungsschalter „New ChatGPT design“ aktivieren können. Sie ergänzt einen neuen Startbildschirm, einen eigenen Dot-Tab und die Möglichkeit, Bereiche wie Projects, Images oder Codex an die Tab-Leiste anzuheften. Eine allgemeine Verfügbarkeit für sämtliche Nutzer ist nicht belegt.",
+    "topic_id": "ai-tools",
+    "topic": "AI Tools",
+    "date": "2026-11-24",
+    "sources": [
+     {
+      "label": "www.testingcatalog.com",
+      "url": "https://www.testingcatalog.com/openai-brings-gpt-6-2-sol-to-chatgpt-chat-and-dots-to-eu/"
+     }
+    ],
+    "change_type": "update"
+   }
+  ]
+ },
+ {
+  "title": "GPT-6.2 Astra liefert laut Historiker Archivspur zum Urheber eines anonymen Skizzenbuchs",
+  "summary": "Laut dem von Simon Willison zitierten Historiker Mark Humphries fand GPT-6.2 Astra innerhalb von 22 Minuten einen Quellenhinweis zur Zuschreibung eines anonymen Skizzenbuchs von 1808 in Yales Beinecke Library. Das System verknüpfte einen Tagebucheintrag über den Vicomte de Chabot mit Orts- und Datumsangaben des Skizzenbuchs und empfahl die Prüfung seines nur auf Bestellung verfügbaren Reisejournals. Nach Humphries’ Darstellung bestätigte die anschließende Prüfung die Hypothese.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-11-24",
+  "sources": [
+   {
+    "label": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/"
+   }
+  ],
+  "change_type": "research"
+ },
+ {
+  "title": "DeepMind veröffentlicht Humanity’s First Exam auf Kaggle für zuverlässige Alltagsantworten",
+  "summary": "Google DeepMind veröffentlicht Humanity’s First Exam, das laut Anbieter die konsistente Beantwortung einfacher Alltagsfragen und ihrer Varianten messen soll. Der Datensatz umfasst 544 Text- und Bildprompts zu 20 grundlegenden Fähigkeiten und wird von einer öffentlichen Kaggle-Rangliste sowie einem technischen Bericht begleitet. Ein dreiwöchiger Kaggle-Wettbewerb bis zum 15. Dezember ruft die Community dazu auf, weitere Alltagsfragen einzureichen, an denen aktuelle Modelle scheitern.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-11-24",
+  "sources": [
+   {
+    "label": "blog.google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/"
+   }
+  ],
+  "change_type": "research"
+ },
+ {
+  "title": "DAPO-V gewichtet schwer überprüfbare Halluzinationen stärker – neuer Datensatz ITHV",
+  "summary": "Die Studie stellt DAPO-V vor, ein risikobeschränktes RL-Verfahren, das falsche Antworten auf für Menschen schwer überprüfbare Bild-Text-Fragen stärker bestraft; der zugehörige Datensatz ITHV umfasst 2.728 Beispiele. Nach Angaben der Autoren steigt bei drei multimodalen Modellen die Genauigkeit auf Fragen zu schwer erkennbaren Halluzinationen gegenüber rein genauigkeitsoptimiertem DAPO um 5,78 bis 9,72 Prozentpunkte, während das entsprechend gewichtete Risiko um 10,1 bis 19,5 Prozent sinkt. Eine verblindete Nutzerstudie deutet laut Arbeit darauf hin, dass verbleibende Halluzinationen leichter erkennbar sind.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-11-24",
+  "sources": [
+   {
+    "label": "arxiv.org",
+    "url": "https://arxiv.org/html/2611.32055"
+   }
+  ],
+  "change_type": "research"
+ },
+ {
+  "title": "Claude und formal-math: Anthropic-Projekt beansprucht ungeprüften Lean-4-Beweis für VP ≠ VNP",
+  "summary": "Laut dem Sammelbericht behauptet Anthropics formal-math-Repository, ein internes Claude-Forschungsmodell habe VP ≠ VNP über jedem Körper entdeckt. Paper und Lean-4-Beweis seien von KI-Modellen geschrieben worden; nach der zitierten Projektangabe hat kein menschlicher Mathematiker den Beweis geprüft. Das beanspruchte Ergebnis löst ausdrücklich nicht P versus NP.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-11-24",
+  "sources": [
+   {
+    "label": "munderdiffl.in",
+    "url": "https://munderdiffl.in/blog/agent-tools-today-2026-11-24/"
+   }
+  ],
+  "change_type": "research",
+  "angles": [
+   {
+    "title": "Claude Code v2.1.331 erweitert Code Mode auf Bedrock und Microsoft Foundry",
+    "summary": "Laut Sammelbericht unterstützt Claude Code v2.1.331 Code Mode nun auch in Terminalsitzungen auf Amazon Bedrock, Microsoft Foundry und weiteren Clouds. Die Version ergänzt eine API-Prüfung in claude doctor sowie optionalDependencies für Plugins und behebt einen Fehler, durch den MCP-Werkzeugaufrufe bei bestimmten fehlerhaften Serverantworten bis zu 30 Minuten hängen bleiben konnten.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-11-24",
+    "sources": [
+     {
+      "label": "munderdiffl.in",
+      "url": "https://munderdiffl.in/blog/agent-tools-today-2026-11-24/"
+     }
+    ],
+    "change_type": "update"
+   },
+   {
+    "title": "Codex 0.172.0 startet optionale MCP-Server erst beim Werkzeugaufruf",
+    "summary": "Laut Sammelbericht starten optionale stdio-MCP-Server mit zwischengespeicherten Werkzeuglisten in Codex 0.172.0 standardmäßig erst beim ersten Werkzeugaufruf. Für einzelne Werkzeuge verbundener Apps lässt sich außerdem ein Genehmigungsprüfer in config.toml festlegen; der mitgelieferte openai-docs-Skill behandelt nun auch die Migration zu GPT-6.2 Astra und Sol.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-11-24",
+    "sources": [
+     {
+      "label": "munderdiffl.in",
+      "url": "https://munderdiffl.in/blog/agent-tools-today-2026-11-24/"
+     }
+    ],
+    "change_type": "update"
+   },
+   {
+    "title": "agent-browser v0.44.0 ergänzt Ladybird und präzisiert WebMCP-Ankündigungen",
+    "summary": "Der Sammelbericht nennt für agent-browser v0.44.0 einen neuen Ladybird-Provider und WebMCP-Ankündigungen, die Agenten verfügbare Seitenwerkzeuge und deren Einsatzzweck mitteilen. Eine Freigabeliste ohne Domain führt nun zu einem Fehler, statt die Zugriffseingrenzung auszuschalten.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-11-24",
+    "sources": [
+     {
+      "label": "munderdiffl.in",
+      "url": "https://munderdiffl.in/blog/agent-tools-today-2026-11-24/"
+     }
+    ],
+    "change_type": "update"
+   },
+   {
+    "title": "OpenClaw 2026.11.7 stellt ausstehende Arbeit nach Gateway-Neustarts wieder her",
+    "summary": "Laut Sammelbericht stellt OpenClaw 2026.11.7 unterbrochene Antworten und Ergebnisse untergeordneter Aufgaben nach Gateway-Neustarts wieder her, ohne ausstehende Arbeit zu verlieren. Ein weiterer Browser lässt sich über einen auf dem Gateway-Host bestätigten Kurzcode koppeln; außerdem nennt der Bericht drei nicht näher erläuterte inkompatible SDK-Änderungen.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-11-24",
+    "sources": [
+     {
+      "label": "munderdiffl.in",
+      "url": "https://munderdiffl.in/blog/agent-tools-today-2026-11-24/"
+     }
+    ],
+    "change_type": "update"
+   },
+   {
+    "title": "OpenSRE ergänzt MCP-Einrichtung und setzt gehostet auf GPT-6.2 Sol",
+    "summary": "Laut Sammelbericht ergänzt ein OpenSRE-Commit vom 22. November die Einrichtung von MCP-Servern über opensre integrations setup mcp. Version v0.1.2026.11.24 verwendet zudem GPT-6.2 Sol als Standardmodell für gehostete Gesprächsrunden.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-11-24",
+    "sources": [
+     {
+      "label": "munderdiffl.in",
+      "url": "https://munderdiffl.in/blog/agent-tools-today-2026-11-24/"
+     }
+    ],
+    "change_type": "update"
+   },
+   {
+    "title": "Orca v1.4.272 setzt durch Nutzungslimits pausierte Gespräche automatisch fort",
+    "summary": "Laut Sammelbericht können wegen Nutzungslimits pausierte Gespräche in Orca v1.4.272 nach einem Kontowechsel oder Neustart automatisch weiterlaufen. Der Bericht datiert die Version auf den 23. November.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-11-24",
+    "sources": [
+     {
+      "label": "munderdiffl.in",
+      "url": "https://munderdiffl.in/blog/agent-tools-today-2026-11-24/"
+     }
+    ],
+    "change_type": "update"
+   }
+  ]
+ },
+ {
+  "title": "ChinaTalk modelliert sechs Monate Verzögerung für Chinas Frontier-Rechenkapazität durch BIS-Regel",
+  "summary": "ChinaTalk schätzt, dass gemietete Auslandsrechenleistung rund ein Fünftel der chinesischen KI-Rechenleistung und ein Drittel der für Frontier-Training nutzbaren Kapazität ausmacht. Unter der Annahme, dass die neue US-Fernzugriffsregel effektiv etwa 55 Prozent dieser Mietkapazität unterbindet, erreicht China bestimmte Kapazitätsniveaus bis Ende 2028 im Median rund sechs Monate später; die mittlere Hälfte der Simulationen liegt bei vier bis neun Monaten. Die Autoren betonen die Abhängigkeit von Durchsetzung und Ausnahmen: Modelliert wird Rechenkapazität, kein entsprechender Rückstand bei Modellfähigkeiten.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-11-24",
+  "sources": [
+   {
+    "label": "www.chinatalk.media",
+    "url": "https://www.chinatalk.media/p/the-remote-access-rule-will-slow"
+   }
+  ],
+  "change_type": "research",
+  "angles": [
+   {
+    "title": "US-Behörden bestätigen laut ChinaTalk strafrechtliche Ermittlungen gegen Megaspeed",
+    "summary": "ChinaTalk berichtet unter Verweis auf einen Beitrag vom 16. November, dass das US-Handelsministerium und das Justizministerium strafrechtliche Ermittlungen gegen Megaspeed bestätigt haben. Der Artikel ordnet die Untersuchung dem Verdacht zu, chinesische Unternehmen könnten über Zwischenhändler Zugang zu kontrollierten KI-Chips erhalten; ein Ermittlungsergebnis oder eine festgestellte Schuld ist nicht belegt.",
+    "topic_id": "ai-governance",
+    "topic": "AI Governance",
+    "date": "2026-11-24",
+    "sources": [
+     {
+      "label": "www.chinatalk.media",
+      "url": "https://www.chinatalk.media/p/the-remote-access-rule-will-slow"
+     }
+    ],
+    "change_type": "security"
+   }
+  ]
+ },
+ {
+  "title": "Artificial Analysis Intelligence Index 5.0.2 aktualisiert Terminal-Bench 4.1 und FrontierCode 2.0",
+  "summary": "Artificial Analysis hat die Methodik seines Intelligence Index auf Version 5.0.2 aktualisiert. Laut Changelog umfasst Terminal-Bench 4.1 weiterhin dieselben 66 Aufgaben, verwendet aber überarbeitete Verifikatoren. Außerdem wurde der Trajectory Scanner für FrontierCode 2.0 aktualisiert.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-11-24",
+  "sources": [
+   {
+    "label": "artificialanalysis.ai",
+    "url": "https://artificialanalysis.ai/changelog"
+   }
+  ],
+  "change_type": "update"
+ },
+ {
+  "title": "USA setzen Megaspeed, SpeedMatrix und PT Megaspeed auf die Entity List",
+  "summary": "Laut ChinaTalk hat das US-Handelsministerium Megaspeed, SpeedMatrix und PT Megaspeed auf die Entity List aufgenommen. Ein weiterer vorgelegter Bericht nennt insgesamt sieben gelistete Namen in Malaysia, Singapur und Thailand, für die Genehmigungspflichten für sämtliche von den US-Exportregeln erfassten Güter mit Ablehnung als Regelfall gelten. Bestimmte bereits laufende Lieferungen erhalten demnach eine Übergangsfrist von 30 Tagen, neue Bestellungen dagegen nicht.",
+  "topic_id": "ai-governance",
+  "topic": "AI Governance",
+  "date": "2026-11-24",
+  "sources": [
+   {
+    "label": "www.chinatalk.media",
+    "url": "https://www.chinatalk.media/p/jensen-returns"
+   }
+  ],
+  "change_type": "policy"
+ },
+ {
+  "title": "NIST CAISSI legt NIST SP 2400-801 zur Bewertung von SI-Nutzen vor",
+  "summary": "NIST CAISSI veröffentlicht den ersten öffentlichen Entwurf von SP 2400-801 mit vorläufigen Praktiken zur Bewertung der Auswirkungen sogenannter Super-Intelligence-Systeme auf Menschen und Organisationen, etwa bei Arbeitsproduktivität und der Behebung von Software-Schwachstellen. Die Empfehlungen behandeln Evaluationsziele und Hypothesen, Studiendesign und Durchführung sowie Dokumentation, Analyse und Ergebnisberichte. Rückmeldungen sind bis zum 22. Februar 2027 möglich.",
+  "topic_id": "ai-governance",
+  "topic": "AI Governance",
+  "date": "2026-11-24",
+  "sources": [
+   {
+    "label": "www.nist.gov",
+    "url": "https://www.nist.gov/news-events/news/2026/11/towards-best-practices-evaluating-si-driven-uplift"
+   }
+  ],
+  "change_type": "policy"
  },
  {
   "title": "Google veröffentlicht experimentellen Frontend-Design-Skill für Gemini 4 Neon",
@@ -5206,6 +6866,20 @@
    }
   ],
   "change_type": "announcement"
+ },
+ {
+  "title": "Microsoft 365 Copilot: CVE-2026-50691 ermöglicht laut Microsoft Rechteausweitung",
+  "summary": "Der NVD-Eintrag zu CVE-2026-50691 beschreibt nach Microsoft-Angaben eine fehlerhafte Autorisierung in Microsoft 365 Copilot, durch die ein bereits autorisierter Angreifer seine Rechte über das Netzwerk ausweiten kann. Microsoft bewertet die Lücke mit CVSS 3.1 von 9,9 als kritisch; der Vektor setzt geringe vorhandene Rechte, aber keine Nutzerinteraktion voraus. Der Eintrag kennzeichnet das Produkt als ausschließlich gehosteten Dienst und enthält keine Angaben zur Behebung.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-11-23",
+  "sources": [
+   {
+    "label": "services.nvd.nist.gov",
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-50691"
+   }
+  ],
+  "change_type": "security"
  },
  {
   "title": "Elastic 9.6 soll 143 KI-Sicherheitsregeln und zusätzlichen Schutz durch Elastic Defend erhalten",
@@ -7170,6 +8844,20 @@
   "change_type": "research"
  },
  {
+  "title": "World Labs demonstriert Atlas: Luftbildvideo aus 25 Bodenfotos",
+  "summary": "Laut ChinaTalk hat Fei-Fei Li auf der CoRL das Weltmodell Atlas von World Labs vorgestellt. In der beschriebenen Demonstration erzeugte es aus 25 Bodenaufnahmen des Stanford Main Quad ein Luftbildvideo, das die Autoren als überzeugend bewerten. Der Bericht nennt vielfältigere Simulationsumgebungen für das Robotertraining als mögliche Anwendung, legt aber keinen Nachweis einer verbesserten Trainingswirkung vor.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-11-20",
+  "sources": [
+   {
+    "label": "www.chinatalk.media",
+    "url": "https://www.chinatalk.media/p/we-went-to-austin-to-see-robots"
+   }
+  ],
+  "change_type": "announcement"
+ },
+ {
   "title": "Vals berichtet über Anthropics Lean-Formalisierung von Fermats letztem Satz",
   "summary": "Latent Space gibt eine Aussage von Vals wieder, wonach Anthropic Fermats letzten Satz mithilfe von Lean formalisiert habe. Vals beziffert den Projektumfang auf 13 Millionen Zeilen. Ein Abschlussdatum, das eingesetzte Modell und eine unabhängige Prüfung sind im vorgelegten Artikel nicht ausgewiesen.",
   "topic_id": "ai-news",
@@ -7240,6 +8928,36 @@
    }
   ],
   "change_type": "research"
+ },
+ {
+  "title": "Maniformer meldet mehr als eine Million Stunden Robotik-Trainingsdaten",
+  "summary": "ChinaTalk berichtet, dass Maniformer nach eigenen Angaben bereits mehr als eine Million Stunden realer Daten gesammelt hat; Auftragnehmer zeichnen mit Greifern und Headsets unter anderem Hausarbeit und Sortieraufgaben auf. Laut Unternehmensauskunft werden 80 RMB je Stunde nutzbarer Daten bezahlt, nicht je Arbeitsstunde. Eine App bewirbt gezielt benötigte Aufgaben, während ein erheblicher Teil der eingereichten Aufnahmen wegen Qualitätsproblemen verworfen wird.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-11-20",
+  "sources": [
+   {
+    "label": "www.chinatalk.media",
+    "url": "https://www.chinatalk.media/p/we-went-to-austin-to-see-robots"
+   }
+  ],
+  "change_type": "business",
+  "angles": [
+   {
+    "title": "Dyna zeigt autonomen Wäschetransfer mit Taku und Dyna 2.1",
+    "summary": "Das ChinaTalk-Team beobachtete auf der CoRL einen humanoiden Dyna-Roboter, der Handtücher aus einer Frontlader-Waschmaschine in einen Trockner bewegte. Der eingebettete Messebericht bezeichnet das System als Taku mit Dyna 2.1 und beschreibt die Vorführung als kontinuierlich autonom. Die Demonstration belegt eine begrenzte Messeaufgabe, nicht die allgemeine Beherrschung von Hausarbeit oder eine kommerzielle Freigabe.",
+    "topic_id": "ai-tools",
+    "topic": "AI Tools",
+    "date": "2026-11-20",
+    "sources": [
+     {
+      "label": "www.chinatalk.media",
+      "url": "https://www.chinatalk.media/p/we-went-to-austin-to-see-robots"
+     }
+    ],
+    "change_type": "other"
+   }
+  ]
  },
  {
   "title": "METR erweitert Leistungstests um offene Aufgaben – auch Opus 5.5 zeigt Grenzen",
@@ -9268,6 +10986,204 @@
   "change_type": "preview"
  },
  {
+  "title": "miHoYo Gamer kombiniert Bildschirmbeobachtung mit schnelleren Echtzeiteingaben",
+  "summary": "miHoYo stellt laut Bericht mit Gamer einen generalistischen Spielagenten vor, der den Bildschirm mit fünf Hertz ausliest und Tastatur- sowie Mausaktivität mit 30 Hertz erzeugt. In der Evaluation der Autoren löst die RL-Version ungefähr die Hälfte der zurückgehaltenen Honkai-Rätselaufgaben.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2026-11-18",
+  "sources": [
+   {
+    "label": "latent.space",
+    "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
+   }
+  ],
+  "change_type": "research",
+  "angles": [
+   {
+    "title": "Marin Mochi: 57 Zwischen-Checkpoints des 535B-A23B-Trainings veröffentlicht",
+    "summary": "Laut Bericht hat Marin 57 Zwischen-Checkpoints seines Mochi-Trainingslaufs mit 535B-A23B veröffentlicht. Die beschriebene Architektur kombiniert Latent MoE und zusätzliche RMSNorm mit einem 3:1-Verhältnis von Sliding-Window- zu globaler Aufmerksamkeit sowie lokalem RoPE und globalem NoPE.",
+    "topic_id": "lokale-llms",
+    "topic": "Lokale LLMs",
+    "date": "2026-11-18",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "K2 Horizon veröffentlicht Trainingsvergleich und Decoding-Adapter",
+    "summary": "Der Bericht zu K2 Horizon vergleicht vier Modellgrößen, die laut Artikel jeweils auf denselben 22 Billionen Tokens trainiert wurden. Zusätzlich beschreibt das Team einen Decoding-Adapter und beansprucht dafür eine 2,2-fache Beschleunigung; diese Geschwindigkeitsangabe stammt vom Projekt selbst.",
+    "topic_id": "lokale-llms",
+    "topic": "Lokale LLMs",
+    "date": "2026-11-18",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "vLLM setzt Sliding-Window-Draft für Kimi K3.1 Pro ein",
+    "summary": "vLLM setzt laut Bericht beim spekulativen Decoding für Kimi K3.1 Pro einen Sliding-Window-Draft ein. Das Projekt meldet eine um bis zu 30 Prozent höhere akzeptierte Sequenzlänge, nennt jedoch keine daraus unmittelbar abgeleitete End-to-End-Beschleunigung.",
+    "topic_id": "lokale-llms",
+    "topic": "Lokale LLMs",
+    "date": "2026-11-18",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
+     }
+    ],
+    "change_type": "update"
+   },
+   {
+    "title": "NVIDIA stellt 4B-Draft für Qwen3.8-27B vor",
+    "summary": "Laut Bericht stellt NVIDIA einen Draft-Modell-Ansatz mit vier Milliarden Parametern für spekulatives Decoding mit Qwen3.8-27B vor. Konkrete Beschleunigungswerte, Lizenzbedingungen und eine Freigabestufe werden im vorgelegten Abschnitt nicht genannt.",
+    "topic_id": "lokale-llms",
+    "topic": "Lokale LLMs",
+    "date": "2026-11-18",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Baseten: Agent Harnesses unterscheiden sich im Test um Faktor 4,4 bei den Kosten",
+    "summary": "Baseten vergleicht 22 Agenten-Harnesses mit fünf offenen Modellen. Nach Angaben des Anbieters unterscheiden sich die Kosten pro erfolgreich gelöster Aufgabe um bis zum Faktor 4,4. Das Ergebnis gilt für den untersuchten Versuchsaufbau und ist keine allgemeine Kostengarantie.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-11-18",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Google SIM: Harness-Optimierung auf Opus verschlechtert im Versuch das Gemini-Ergebnis",
+    "summary": "Googles selbstoptimierender Harness SIM speichert laut Bericht Begründungen und Ergebnisse früherer Harness-Änderungen. In dem wiedergegebenen Google-Versuch erreicht ein auf Opus entwickelter Harness auf Gemini 68,41 Punkte gegenüber 73,89 Punkten für den Ausgangs-Harness. Das deutet in diesem Versuch auf eine Spezialisierung auf das Optimierungsmodell hin.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-11-18",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Perplexity meldet Vorteile gemischter Agententeams auf Terminal-Bench und WANDR",
+    "summary": "Perplexity berichtet, dass Teams aus unterschiedlichen Modellen auf Terminal-Bench und WANDR vier Instanzen des jeweiligen Leitmodells übertreffen. Die Erfolgsaussage stammt vom Anbieter; vollständige Messwerte nennt die vorgelegte Forschungszusammenfassung nicht.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-11-18",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Replit: 32 statt 16 Agenten bringen bei NumPy-Aufgaben abnehmenden Zusatznutzen",
+    "summary": "Replit untersucht die Skalierung von 16 auf 32 Agenten bei NumPy-Aufgaben. Nach den berichteten Unternehmensangaben bringt die Verdopplung abnehmende zusätzliche Erträge. Daraus lässt sich keine generelle Obergrenze für Multi-Agenten-Systeme ableiten.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-11-18",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "SemiAnalysis: Prompt-Cache-Misses verursachen in Stichprobe überproportionale Kosten",
+    "summary": "Laut der im Artikel referierten SemiAnalysis-Auswertung verursachen 1,8 Prozent ungecachte Anfragen ungefähr 15 Prozent der Ausgaben in der untersuchten Stichprobe. Die Zahlen beziehen sich auf diese Stichprobe und sind keine allgemeingültige Kostenquote für API-Nutzung.",
+    "topic_id": "context-engineering",
+    "topic": "Context Engineering",
+    "date": "2026-11-18",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "NVIDIA meldet 115,8 Milliarden Dollar Quartalsumsatz und Auslieferung von Vera Rubin NVL72",
+    "summary": "Laut dem Bericht meldet NVIDIA unter Interimschefin Colette Kress einen Quartalsumsatz von 115,8 Milliarden US-Dollar, 103 Prozent mehr als im Vorjahr. Das Unternehmen erklärt außerdem, Vera-Rubin-NVL72-Systeme ausgeliefert zu haben. Dem Bericht zufolge beabsichtigt der Vorstand nicht, Jensen Huang wieder einzusetzen.",
+    "topic_id": "enterprise",
+    "topic": "Enterprise",
+    "date": "2026-11-18",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
+     }
+    ],
+    "change_type": "business"
+   },
+   {
+    "title": "Isomorphic Labs nimmt fünf Milliarden Dollar in Series C auf",
+    "summary": "Laut Bericht hat Isomorphic Labs eine Series C über fünf Milliarden US-Dollar abgeschlossen, angeführt von Greenoaks und Sequoia. Das Unternehmen will damit nach eigener Aussage seine Wirkstoffdesign-Plattform skalieren und die therapeutische Pipeline weiterentwickeln.",
+    "topic_id": "enterprise",
+    "topic": "Enterprise",
+    "date": "2026-11-18",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
+     }
+    ],
+    "change_type": "business"
+   },
+   {
+    "title": "Genesis AI erhält 500 Millionen Dollar für den Einsatz des Eno-Roboters",
+    "summary": "Laut Bericht hat Genesis AI eine Series A über 500 Millionen US-Dollar bei einer Post-Money-Bewertung von 3,5 Milliarden US-Dollar aufgenommen. Das Unternehmen plant damit den Einsatz seines Eno-Roboters sowie den Ausbau von Training und Datenerhebung.",
+    "topic_id": "enterprise",
+    "topic": "Enterprise",
+    "date": "2026-11-18",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
+     }
+    ],
+    "change_type": "business"
+   },
+   {
+    "title": "GPT-6.2 Astra: Epoch verifiziert sieben Lösungen für FrontierMath Erdős",
+    "summary": "Laut Latent Space hat Epoch sieben Lösungen von GPT-6.2 Astra aus einem Satz von 68 FrontierMath-Erdős-Problemen in Lean verifiziert. Der zuvor beste gemeldete Wert lag bei drei Lösungen.",
+    "topic_id": "ai-news",
+    "topic": "AI News",
+    "date": "2026-11-18",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/"
+     }
+    ],
+    "change_type": "research"
+   }
+  ]
+ },
+ {
   "title": "Project Genie erhält Genie 4, den Project Genie agent und längere Genie-3-Sitzungen",
   "summary": "Google rollt in Project Genie erstmals Genie 4 für berechtigte AI-Ultra-Abonnenten aus; laut Hersteller lassen sich Welten während der Erkundung per Text verändern, während natives Echtzeit-Audio Geräusche und Dialoge anpasst. Der neue Project Genie agent orchestriert multimodale Modelle zur Erstellung von Welten und Hintergrundmusik; eine Community-Galerie ermöglicht das Entdecken, Teilen und Remixen von Welten. Das weiterhin auswählbare Genie 3 erhält laut Google bis zu drei Minuten statt 60 Sekunden pro Generierung, verkettete Welten, 360-Grad-Panoramen als Ausgangsbilder und Änderungen per natürlichsprachlichen Prompts.",
   "topic_id": "ai-news",
@@ -9608,204 +11524,6 @@
    }
   ],
   "change_type": "update"
- },
- {
-  "title": "GPT-6.2 Astra: Epoch verifiziert sieben Lösungen für FrontierMath Erdős",
-  "summary": "Laut Latent Space hat Epoch sieben Lösungen von GPT-6.2 Astra aus einem Satz von 68 FrontierMath-Erdős-Problemen in Lean verifiziert. Der zuvor beste gemeldete Wert lag bei drei Lösungen.",
-  "topic_id": "ai-news",
-  "topic": "AI News",
-  "date": "2026-11-18",
-  "sources": [
-   {
-    "label": "latent.space",
-    "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/"
-   }
-  ],
-  "change_type": "research",
-  "angles": [
-   {
-    "title": "miHoYo Gamer kombiniert Bildschirmbeobachtung mit schnelleren Echtzeiteingaben",
-    "summary": "miHoYo stellt laut Bericht mit Gamer einen generalistischen Spielagenten vor, der den Bildschirm mit fünf Hertz ausliest und Tastatur- sowie Mausaktivität mit 30 Hertz erzeugt. In der Evaluation der Autoren löst die RL-Version ungefähr die Hälfte der zurückgehaltenen Honkai-Rätselaufgaben.",
-    "topic_id": "ai-news",
-    "topic": "AI News",
-    "date": "2026-11-18",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "Marin Mochi: 57 Zwischen-Checkpoints des 535B-A23B-Trainings veröffentlicht",
-    "summary": "Laut Bericht hat Marin 57 Zwischen-Checkpoints seines Mochi-Trainingslaufs mit 535B-A23B veröffentlicht. Die beschriebene Architektur kombiniert Latent MoE und zusätzliche RMSNorm mit einem 3:1-Verhältnis von Sliding-Window- zu globaler Aufmerksamkeit sowie lokalem RoPE und globalem NoPE.",
-    "topic_id": "lokale-llms",
-    "topic": "Lokale LLMs",
-    "date": "2026-11-18",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "K2 Horizon veröffentlicht Trainingsvergleich und Decoding-Adapter",
-    "summary": "Der Bericht zu K2 Horizon vergleicht vier Modellgrößen, die laut Artikel jeweils auf denselben 22 Billionen Tokens trainiert wurden. Zusätzlich beschreibt das Team einen Decoding-Adapter und beansprucht dafür eine 2,2-fache Beschleunigung; diese Geschwindigkeitsangabe stammt vom Projekt selbst.",
-    "topic_id": "lokale-llms",
-    "topic": "Lokale LLMs",
-    "date": "2026-11-18",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "vLLM setzt Sliding-Window-Draft für Kimi K3.1 Pro ein",
-    "summary": "vLLM setzt laut Bericht beim spekulativen Decoding für Kimi K3.1 Pro einen Sliding-Window-Draft ein. Das Projekt meldet eine um bis zu 30 Prozent höhere akzeptierte Sequenzlänge, nennt jedoch keine daraus unmittelbar abgeleitete End-to-End-Beschleunigung.",
-    "topic_id": "lokale-llms",
-    "topic": "Lokale LLMs",
-    "date": "2026-11-18",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
-     }
-    ],
-    "change_type": "update"
-   },
-   {
-    "title": "NVIDIA stellt 4B-Draft für Qwen3.8-27B vor",
-    "summary": "Laut Bericht stellt NVIDIA einen Draft-Modell-Ansatz mit vier Milliarden Parametern für spekulatives Decoding mit Qwen3.8-27B vor. Konkrete Beschleunigungswerte, Lizenzbedingungen und eine Freigabestufe werden im vorgelegten Abschnitt nicht genannt.",
-    "topic_id": "lokale-llms",
-    "topic": "Lokale LLMs",
-    "date": "2026-11-18",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "Baseten: Agent Harnesses unterscheiden sich im Test um Faktor 4,4 bei den Kosten",
-    "summary": "Baseten vergleicht 22 Agenten-Harnesses mit fünf offenen Modellen. Nach Angaben des Anbieters unterscheiden sich die Kosten pro erfolgreich gelöster Aufgabe um bis zum Faktor 4,4. Das Ergebnis gilt für den untersuchten Versuchsaufbau und ist keine allgemeine Kostengarantie.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-11-18",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "Google SIM: Harness-Optimierung auf Opus verschlechtert im Versuch das Gemini-Ergebnis",
-    "summary": "Googles selbstoptimierender Harness SIM speichert laut Bericht Begründungen und Ergebnisse früherer Harness-Änderungen. In dem wiedergegebenen Google-Versuch erreicht ein auf Opus entwickelter Harness auf Gemini 68,41 Punkte gegenüber 73,89 Punkten für den Ausgangs-Harness. Das deutet in diesem Versuch auf eine Spezialisierung auf das Optimierungsmodell hin.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-11-18",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "Perplexity meldet Vorteile gemischter Agententeams auf Terminal-Bench und WANDR",
-    "summary": "Perplexity berichtet, dass Teams aus unterschiedlichen Modellen auf Terminal-Bench und WANDR vier Instanzen des jeweiligen Leitmodells übertreffen. Die Erfolgsaussage stammt vom Anbieter; vollständige Messwerte nennt die vorgelegte Forschungszusammenfassung nicht.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-11-18",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "Replit: 32 statt 16 Agenten bringen bei NumPy-Aufgaben abnehmenden Zusatznutzen",
-    "summary": "Replit untersucht die Skalierung von 16 auf 32 Agenten bei NumPy-Aufgaben. Nach den berichteten Unternehmensangaben bringt die Verdopplung abnehmende zusätzliche Erträge. Daraus lässt sich keine generelle Obergrenze für Multi-Agenten-Systeme ableiten.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-11-18",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "SemiAnalysis: Prompt-Cache-Misses verursachen in Stichprobe überproportionale Kosten",
-    "summary": "Laut der im Artikel referierten SemiAnalysis-Auswertung verursachen 1,8 Prozent ungecachte Anfragen ungefähr 15 Prozent der Ausgaben in der untersuchten Stichprobe. Die Zahlen beziehen sich auf diese Stichprobe und sind keine allgemeingültige Kostenquote für API-Nutzung.",
-    "topic_id": "context-engineering",
-    "topic": "Context Engineering",
-    "date": "2026-11-18",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "NVIDIA meldet 115,8 Milliarden Dollar Quartalsumsatz und Auslieferung von Vera Rubin NVL72",
-    "summary": "Laut dem Bericht meldet NVIDIA unter Interimschefin Colette Kress einen Quartalsumsatz von 115,8 Milliarden US-Dollar, 103 Prozent mehr als im Vorjahr. Das Unternehmen erklärt außerdem, Vera-Rubin-NVL72-Systeme ausgeliefert zu haben. Dem Bericht zufolge beabsichtigt der Vorstand nicht, Jensen Huang wieder einzusetzen.",
-    "topic_id": "enterprise",
-    "topic": "Enterprise",
-    "date": "2026-11-18",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
-     }
-    ],
-    "change_type": "business"
-   },
-   {
-    "title": "Isomorphic Labs nimmt fünf Milliarden Dollar in Series C auf",
-    "summary": "Laut Bericht hat Isomorphic Labs eine Series C über fünf Milliarden US-Dollar abgeschlossen, angeführt von Greenoaks und Sequoia. Das Unternehmen will damit nach eigener Aussage seine Wirkstoffdesign-Plattform skalieren und die therapeutische Pipeline weiterentwickeln.",
-    "topic_id": "enterprise",
-    "topic": "Enterprise",
-    "date": "2026-11-18",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
-     }
-    ],
-    "change_type": "business"
-   },
-   {
-    "title": "Genesis AI erhält 500 Millionen Dollar für den Einsatz des Eno-Roboters",
-    "summary": "Laut Bericht hat Genesis AI eine Series A über 500 Millionen US-Dollar bei einer Post-Money-Bewertung von 3,5 Milliarden US-Dollar aufgenommen. Das Unternehmen plant damit den Einsatz seines Eno-Roboters sowie den Ausbau von Training und Datenerhebung.",
-    "topic_id": "enterprise",
-    "topic": "Enterprise",
-    "date": "2026-11-18",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
-     }
-    ],
-    "change_type": "business"
-   }
-  ]
  },
  {
   "title": "GPT-6.2 Astra und GPT-6.2 Sol führen MathArena an – Astra löst 42 ArXivLean-Aufgaben",
@@ -14844,6 +16562,20 @@
   "change_type": "other"
  },
  {
+  "title": "Aligning AI Teams: Klare Sicherheitszuständigkeiten helfen Agententeams; magelab veröffentlicht",
+  "summary": "Die Studie „Aligning AI Teams“ führt Sicherheitsverluste in zwei Softwareentwicklungsaufgaben und zehn Aufgaben zur Erstellung von Beratungsangeboten wesentlich auf verteilte Verantwortung zurück; gegenseitige Kritik und Gruppenchats helfen laut Autoren nicht zuverlässig. Ein dedizierter Sicherheitsagent sowie ein vom Koordinator veröffentlichtes Sicherheitsanforderungsdokument stellen in den untersuchten Aufgaben das Alignment-Niveau einzelner Agenten wirksam wieder her. Begleitend veröffentlichen die Autoren magelab zur Orchestrierung und experimentellen Untersuchung von Multi-Agenten-Systemen.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-11-13",
+  "sources": [
+   {
+    "label": "arxiv.org",
+    "url": "https://arxiv.org/abs/2611.17820"
+   }
+  ],
+  "change_type": "research"
+ },
+ {
   "title": "ARTEX: AWS berichtet über automatisierten KI-Schlüsseldiebstahl anhand von Amazon-MadPot-Protokollen",
   "summary": "Laut Amazon Threat Intelligence zeigen über Amazon MadPot erfasste Agentenprotokolle eine ARTEX-Kampagne, die öffentlich erreichbare KI-Anwendungen und Modell-Gateways nach Zugangsdaten durchsuchte, Schlüssel validierte und in einem verwalteten Pool sammelte. Gestohlene Schlüssel seien in das eigene Modell-Gateway eingespeist worden, um die weitere Suche nach Zugangsdaten zu betreiben; genutzt wurden unter anderem bekannte Schwachstellen, Standardzugänge und offene Konfigurationsschnittstellen. AWS konnte die außerhalb seiner MadPot-Sensoren protokollierten Aktivitäten und die gemeldeten Ergebnisse nicht verifizieren.",
   "topic_id": "ai-security",
@@ -16769,6 +18501,20 @@
    {
     "label": "github.com",
     "url": "https://github.com/simonw/llm/releases/tag/0.37.2"
+   }
+  ],
+  "change_type": "security"
+ },
+ {
+  "title": "Kimi Code: CVE-2026-126757 dokumentiert offene Weiterleitung bis Version 2.5.2",
+  "summary": "Laut dem von VulDB gelieferten NVD-Eintrag lässt sich in Kimi Code bis einschließlich Version 2.5.2 über den Parameter „kimi_origin“ in der Funktion „isOriginAllowed“ eine offene Weiterleitung aus der Ferne auslösen. Der Eintrag meldet einen öffentlich verfügbaren Exploit und nennt Bewertungen von 2,1 nach CVSS 4.0 beziehungsweise 4,3 nach CVSS 3.1. Eine behobene Version wird nicht genannt; nach Angaben der meldenden Stelle blieb eine frühzeitige Kontaktaufnahme mit dem Hersteller unbeantwortet.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2026-11-11",
+  "sources": [
+   {
+    "label": "services.nvd.nist.gov",
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-126757"
    }
   ],
   "change_type": "security"
@@ -32060,50 +33806,6 @@
   "change_type": "preview"
  },
  {
-  "title": "Agentic API mit Gemini Nano 4 startet als ML-Kit-Alpha",
-  "summary": "Google ergänzt ML Kit um eine lokale Agentic API auf Basis von Gemini Nano 4, einschließlich Funktionsaufrufen und Chatverlauf.[8] Der Status ist Alpha, keine allgemein verfügbare Agentenplattform.[8]",
-  "topic_id": "lokale-llms",
-  "topic": "Lokale LLMs",
-  "date": "2026-10-28",
-  "sources": [
-   {
-    "label": "[8] Bericht / The Decoder",
-    "url": "https://the-decoder.com/google-opens-android-development-to-third-party-ai-agents-and-unveils-new-gemini-apis/"
-   }
-  ],
-  "change_type": "preview",
-  "angles": [
-   {
-    "title": "Agent-to-UI erprobt interaktive Antworten in Jetpack Compose",
-    "summary": "Google stellt Agent-to-UI für Jetpack Compose als Alpha vor: Agenten können interaktive Oberflächen aus Komponenten der App erzeugen statt nur Textblöcke auszugeben.[8] Die frühe Vorschau ist keine allgemeine Freigabe.[8]",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-10-28",
-    "sources": [
-     {
-      "label": "[8] Bericht / The Decoder",
-      "url": "https://the-decoder.com/google-opens-android-development-to-third-party-ai-agents-and-unveils-new-gemini-apis/"
-     }
-    ],
-    "change_type": "preview"
-   },
-   {
-    "title": "Lightbuild erprobt deklarative Android-Builds für Coding-Agenten",
-    "summary": "Google testet Lightbuild als deklaratives YAML-Buildsystem, das Menschen und Coding-Agenten lesen und bearbeiten können.[8] Belegt ist eine Testphase, nicht der Ersatz aller bestehenden Android-Buildsysteme.[8]",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-10-28",
-    "sources": [
-     {
-      "label": "[8] Bericht / The Decoder",
-      "url": "https://the-decoder.com/google-opens-android-development-to-third-party-ai-agents-and-unveils-new-gemini-apis/"
-     }
-    ],
-    "change_type": "preview"
-   }
-  ]
- },
- {
   "title": "ServiceNow MCP plugin ist im OpenAI-Marktplatz verfügbar",
   "summary": "Das ServiceNow MCP plugin steht im OpenAI-Marktplatz bereit.[28] Erweiterte Fähigkeiten werden erst bis Ende 2026 erwartet; die separat angekündigten Sicherheits-, Sprach- und Codex-Produkte sind damit nicht bereits freigegeben.[28]",
   "topic_id": "enterprise",
@@ -32674,36 +34376,6 @@
   "change_type": "public_beta"
  },
  {
-  "title": "Copilot in JetBrains gibt lokale Sandboxes allgemein frei",
-  "summary": "Lokale Sandboxes für Copilot in JetBrains erreichen die allgemeine Verfügbarkeit und begrenzen Werkzeuge und Befehle nach Entwickler- oder Organisationsrichtlinien.[82] Die clientbezogene GA ist ein anderer Plattformschritt als frühere Freigaben in CLI, App oder VS Code.[82]",
-  "topic_id": "ai-security",
-  "topic": "AI Security",
-  "date": "2026-10-28",
-  "sources": [
-   {
-    "label": "[82] Original / GitHub",
-    "url": "https://github.blog/changelog/2026-10-28-github-copilot-in-jetbrains-universe-releases"
-   }
-  ],
-  "change_type": "general_availability",
-  "angles": [
-   {
-    "title": "Next edit suggestions erreicht GA in JetBrains-IDEs",
-    "summary": "GitHub gibt Copilots Next edit suggestions in JetBrains-IDEs allgemein frei.[59] Das ist ein eigener Client-Meilenstein neben der bereits gemeldeten Sandbox-GA; Qualitätsvorteile bleiben Anbieterangaben.[59]",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-10-28",
-    "sources": [
-     {
-      "label": "[59] Original / GitHub",
-      "url": "https://github.blog/changelog/2026-10-28-github-copilot-in-jetbrains-universe-releases"
-     }
-    ],
-    "change_type": "general_availability"
-   }
-  ]
- },
- {
   "title": "Copilot approvals wird allgemein verfügbar",
   "summary": "Copilot approvals kann nun zu den erforderlichen Pull-Request-Freigaben zählen und erreicht GA.[73] Die Funktion ist standardmäßig aus, administrativ und pfadbezogen steuerbar und verwirft Freigaben nach neuen Commits; sie ist keine Garantie fehlerfreier Reviews.[73]",
   "topic_id": "ai-security",
@@ -32978,6 +34650,36 @@
   "change_type": "update"
  },
  {
+  "title": "Next edit suggestions erreicht GA in JetBrains-IDEs",
+  "summary": "GitHub gibt Copilots Next edit suggestions in JetBrains-IDEs allgemein frei.[59] Das ist ein eigener Client-Meilenstein neben der bereits gemeldeten Sandbox-GA; Qualitätsvorteile bleiben Anbieterangaben.[59]",
+  "topic_id": "agentic-engineering",
+  "topic": "Agentic Engineering / Vibe Coding",
+  "date": "2026-10-28",
+  "sources": [
+   {
+    "label": "[59] Original / GitHub",
+    "url": "https://github.blog/changelog/2026-10-28-github-copilot-in-jetbrains-universe-releases"
+   }
+  ],
+  "change_type": "general_availability",
+  "angles": [
+   {
+    "title": "Copilot in JetBrains gibt lokale Sandboxes allgemein frei",
+    "summary": "Lokale Sandboxes für Copilot in JetBrains erreichen die allgemeine Verfügbarkeit und begrenzen Werkzeuge und Befehle nach Entwickler- oder Organisationsrichtlinien.[82] Die clientbezogene GA ist ein anderer Plattformschritt als frühere Freigaben in CLI, App oder VS Code.[82]",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-10-28",
+    "sources": [
+     {
+      "label": "[82] Original / GitHub",
+      "url": "https://github.blog/changelog/2026-10-28-github-copilot-in-jetbrains-universe-releases"
+     }
+    ],
+    "change_type": "general_availability"
+   }
+  ]
+ },
+ {
   "title": "Microsoft Copilot harness startet als öffentliche Vorschau in Foundry",
   "summary": "Microsoft stellt den Copilot harness in Foundry Agent Service als Public Preview bereit.[61] Der verwaltete Agentenloop verbindet konfigurierte Werkzeuge, Skills, Sandbox und begrenzte Unteragenten; die Vorschau ist keine allgemeine Produktionsfreigabe.[61][62]",
   "topic_id": "agentic-engineering",
@@ -33182,20 +34884,6 @@
   "change_type": "integration",
   "angles": [
    {
-    "title": "Copilot Automations erhält AI-Credit-Limits pro Lauf und Zeitraum",
-    "summary": "Optionale AI-Credit-Limits begrenzen Copilot Automations je Ausführung sowie pro Tag, Woche oder Monat.[76] Am Lauf-Limit stoppt die Ausführung; bei Periodenlimits starten neue Läufe erst nach dem Reset, während unkonfigurierte Automationen unverändert bleiben.[76]",
-    "topic_id": "ai-governance",
-    "topic": "AI Governance",
-    "date": "2026-10-28",
-    "sources": [
-     {
-      "label": "[76] Original / GitHub",
-      "url": "https://github.blog/changelog/2026-10-28-new-tools-triggers-and-cost-controls-for-copilot-automations"
-     }
-    ],
-    "change_type": "update"
-   },
-   {
     "title": "Copilot Automations erhält REST-Trigger für externe Systeme",
     "summary": "Externe Systeme können Copilot Automations über die GitHub-REST-API auslösen und Kontext übergeben.[56] Das ist eine neue Triggerintegration, getrennt von bereits veröffentlichten MCP-Werkzeugen und Kostenlimits.[56]",
     "topic_id": "agentic-engineering",
@@ -33218,6 +34906,20 @@
     "sources": [
      {
       "label": "[56] Original / GitHub",
+      "url": "https://github.blog/changelog/2026-10-28-new-tools-triggers-and-cost-controls-for-copilot-automations"
+     }
+    ],
+    "change_type": "update"
+   },
+   {
+    "title": "Copilot Automations erhält AI-Credit-Limits pro Lauf und Zeitraum",
+    "summary": "Optionale AI-Credit-Limits begrenzen Copilot Automations je Ausführung sowie pro Tag, Woche oder Monat.[76] Am Lauf-Limit stoppt die Ausführung; bei Periodenlimits starten neue Läufe erst nach dem Reset, während unkonfigurierte Automationen unverändert bleiben.[76]",
+    "topic_id": "ai-governance",
+    "topic": "AI Governance",
+    "date": "2026-10-28",
+    "sources": [
+     {
+      "label": "[76] Original / GitHub",
       "url": "https://github.blog/changelog/2026-10-28-new-tools-triggers-and-cost-controls-for-copilot-automations"
      }
     ],
@@ -33254,10 +34956,10 @@
   "change_type": "announcement",
   "angles": [
    {
-    "title": "ServiceNow und OpenAI kündigen gemeinsame Sicherheitslösung an",
-    "summary": "ServiceNow und OpenAI planen gemeinsame Sicherheitsfunktionen mit Unternehmens-, Asset- und Identitätskontext.[28] Early Access ist für Januar 2027 und GA für das zweite Quartal 2027 vorgesehen; die Ankündigung ist keine heutige Freigabe oder unabhängig bestätigte Schutzwirkung.[28]",
-    "topic_id": "ai-security",
-    "topic": "AI Security",
+    "title": "Super Intelligence Control Tower soll OpenAI-Sprachfunktionen erhalten",
+    "summary": "ServiceNow kündigt eine OpenAI-gestützte Sprachoberfläche zum Beschreiben und Bewerten von KI-Anwendungsfällen im Super Intelligence Control Tower an.[28] Die Funktionen werden für das erste Quartal 2027 erwartet, nicht bereits allgemein angeboten.[28]",
+    "topic_id": "ai-governance",
+    "topic": "AI Governance",
     "date": "2026-10-28",
     "sources": [
      {
@@ -33268,10 +34970,10 @@
     "change_type": "announcement"
    },
    {
-    "title": "Super Intelligence Control Tower soll OpenAI-Sprachfunktionen erhalten",
-    "summary": "ServiceNow kündigt eine OpenAI-gestützte Sprachoberfläche zum Beschreiben und Bewerten von KI-Anwendungsfällen im Super Intelligence Control Tower an.[28] Die Funktionen werden für das erste Quartal 2027 erwartet, nicht bereits allgemein angeboten.[28]",
-    "topic_id": "ai-governance",
-    "topic": "AI Governance",
+    "title": "ServiceNow und OpenAI kündigen gemeinsame Sicherheitslösung an",
+    "summary": "ServiceNow und OpenAI planen gemeinsame Sicherheitsfunktionen mit Unternehmens-, Asset- und Identitätskontext.[28] Early Access ist für Januar 2027 und GA für das zweite Quartal 2027 vorgesehen; die Ankündigung ist keine heutige Freigabe oder unabhängig bestätigte Schutzwirkung.[28]",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
     "date": "2026-10-28",
     "sources": [
      {
@@ -33338,6 +35040,50 @@
      }
     ],
     "change_type": "update"
+   }
+  ]
+ },
+ {
+  "title": "Agent-to-UI erprobt interaktive Antworten in Jetpack Compose",
+  "summary": "Google stellt Agent-to-UI für Jetpack Compose als Alpha vor: Agenten können interaktive Oberflächen aus Komponenten der App erzeugen statt nur Textblöcke auszugeben.[8] Die frühe Vorschau ist keine allgemeine Freigabe.[8]",
+  "topic_id": "agentic-engineering",
+  "topic": "Agentic Engineering / Vibe Coding",
+  "date": "2026-10-28",
+  "sources": [
+   {
+    "label": "[8] Bericht / The Decoder",
+    "url": "https://the-decoder.com/google-opens-android-development-to-third-party-ai-agents-and-unveils-new-gemini-apis/"
+   }
+  ],
+  "change_type": "preview",
+  "angles": [
+   {
+    "title": "Lightbuild erprobt deklarative Android-Builds für Coding-Agenten",
+    "summary": "Google testet Lightbuild als deklaratives YAML-Buildsystem, das Menschen und Coding-Agenten lesen und bearbeiten können.[8] Belegt ist eine Testphase, nicht der Ersatz aller bestehenden Android-Buildsysteme.[8]",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-10-28",
+    "sources": [
+     {
+      "label": "[8] Bericht / The Decoder",
+      "url": "https://the-decoder.com/google-opens-android-development-to-third-party-ai-agents-and-unveils-new-gemini-apis/"
+     }
+    ],
+    "change_type": "preview"
+   },
+   {
+    "title": "Agentic API mit Gemini Nano 4 startet als ML-Kit-Alpha",
+    "summary": "Google ergänzt ML Kit um eine lokale Agentic API auf Basis von Gemini Nano 4, einschließlich Funktionsaufrufen und Chatverlauf.[8] Der Status ist Alpha, keine allgemein verfügbare Agentenplattform.[8]",
+    "topic_id": "lokale-llms",
+    "topic": "Lokale LLMs",
+    "date": "2026-10-28",
+    "sources": [
+     {
+      "label": "[8] Bericht / The Decoder",
+      "url": "https://the-decoder.com/google-opens-android-development-to-third-party-ai-agents-and-unveils-new-gemini-apis/"
+     }
+    ],
+    "change_type": "preview"
    }
   ]
  },
