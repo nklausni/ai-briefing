@@ -17482,6 +17482,734 @@
    ],
    "first_seen": "2026-10-30",
    "change_type": "update"
+  },
+  {
+   "topic_id": "agentic-engineering",
+   "title": "AgentCore Session endpoints ermöglichen authentifizierte Live-Webvorschauen",
+   "category": "agents",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "AWS dokumentiert authentifizierte Session-URLs, die HTTP- und WebSocket-Verbindungen an erlaubte Ports derselben Coding-Agent-Sitzung weiterleiten.[51] Die Vorschau endet mit der Sitzung und ersetzt kein Produktionshosting; unterstützt werden microVM-Runtimes, aber kein eingehender PrivateLink-Zugang.[51]",
+   "sources": [
+    {
+     "label": "[51] Original / AWS",
+     "url": "https://aws.amazon.com/blogs/machine-learning/preview-web-apps-live-as-your-coding-agent-builds-them-with-amazon-bedrock-agentcore-runtime/"
+    }
+   ],
+   "first_seen": "2026-10-31",
+   "change_type": "update"
+  },
+  {
+   "topic_id": "agentic-engineering",
+   "title": "AgentControl führt Offline-Evaluationen aus Anwendungscode und CI aus",
+   "category": "agents",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "LaunchDarkly erlaubt AgentControl-Evaluationen aus Python-/Node.js-Skripten und CI-Jobs gegen den eigenen Anwendungscode.[52] Die Tests protokollieren Tool-Aufrufe und liefern Pass/Fail, sodass eine Regression den Build stoppen kann.[52]",
+   "sources": [
+    {
+     "label": "[52] LaunchDarkly",
+     "url": "https://launchdarkly.com/changelog/run-offline-evaluations-from-code-agent-skills-ai-sdk/"
+    }
+   ],
+   "first_seen": "2026-11-04",
+   "change_type": "update"
+  },
+  {
+   "topic_id": "ai-governance",
+   "title": "OpenAI kündigt gemeinsames robots.txt-Signal für Trainingspräferenzen an",
+   "category": "security",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "OpenAI sagt zu, ein gemeinsames robots.txt-Signal für Website-Präferenzen beim generativen KI-Training zu unterstützen.[14] Die Umsetzung ist erst für die kommenden Monate vorgesehen; bestehende Crawler-Kontrollen bleiben erhalten, eine bereits überall wirksame Trainingssperre ist damit nicht belegt.[14]",
+   "sources": [
+    {
+     "label": "[14] Originalzusage / OpenAI",
+     "url": "https://openai.com/index/helping-websites-express-ai-training-preferences/"
+    }
+   ],
+   "first_seen": "2026-10-31",
+   "change_type": "announcement"
+  },
+  {
+   "topic_id": "ai-governance",
+   "title": "ChinaTalk hinterfragt die 55-Prozent-Behauptung über chinesische KI-Tokens",
+   "category": "security",
+   "impact": 2,
+   "date": "2026-10-30",
+   "summary": "Zilan Qian untersucht in ChinaTalk die verbreitete Behauptung, 55 Prozent chinesischer KI-Tokens entfielen auf Kurzdramen und Video, und bezeichnet die zugrunde liegenden Zahlen als unzureichend belegt.[47] Der Essay ist Quellenkritik und kulturelle Einordnung, keine unabhängig bestätigte nationale Nutzungsstatistik.[47]",
+   "sources": [
+    {
+     "label": "[47] Autorenanalyse / ChinaTalk",
+     "url": "https://www.chinatalk.media/p/is-half-of-chinas-ai-making-slop"
+    }
+   ],
+   "first_seen": "2026-10-31",
+   "change_type": "research"
+  },
+  {
+   "topic_id": "ai-governance",
+   "title": "AI Grounding: Microsoft kündigt separate Publisher-Kontrollen ab Februar 2027 an",
+   "category": "security",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "Microsoft kündigt neben AI Training eine separate seitenbezogene AI Grounding-Präferenz an. DisallowExtended soll Grounding in Microsoft-eigenen Produkten zulassen, aber Grounding-Dienste für Dritte ausschließen. Die neuen Regeln gelten beim Crawlen ab 1. Februar 2027; bisherige NoArchive-/NoCache-Nutzer müssen die dokumentierte Umstellung bis 1. März beachten. Die klassische Bing-Suchzulassung ändert sich dadurch nicht; es ist kein Lizenz- oder Zahlungsmodell.[16]",
+   "sources": [
+    {
+     "label": "[16] blogs.bing.com",
+     "url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/"
+    }
+   ],
+   "first_seen": "2026-11-01",
+   "change_type": "policy"
+  },
+  {
+   "topic_id": "ai-governance",
+   "title": "AI Training: mehrere Anbieter unterstützen gemeinsames robots.txt-Signal",
+   "category": "security",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "OpenAI, Google, Microsoft und Anthropic unterstützen laut The Verge eine gemeinsame AI Training-Präferenz in robots.txt. Neu ist der anbieterübergreifende Ansatz, nicht allein OpenAIs bereits gemeldete Zusage. Das Signal gehört zu einem noch nicht finalisierten IETF-Entwurf: Anthropic nutzt es dem Bericht zufolge bereits, Microsoft und Google planen Unterstützung 2027 und OpenAI in den kommenden Monaten. Es ist kein bereits weltweit durchgesetztes Scraping-Verbot.[15]",
+   "sources": [
+    {
+     "label": "[15] www.theverge.com",
+     "url": "https://www.theverge.com/tech/1023763/openai-google-microsoft-ai-scraping-standard-opt-out"
+    }
+   ],
+   "first_seen": "2026-11-01",
+   "change_type": "policy"
+  },
+  {
+   "topic_id": "ai-governance",
+   "title": "ChatGPT: fortlaufende Altersschätzung mit neuen Nutzungssignalen",
+   "category": "security",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "OpenAI beschreibt verstärkte laufende Altersschätzung und den Wechsel mutmaßlicher Minderjähriger in die geschützte Erfahrung. Genauigkeit ist nicht unabhängig belegt.[6]",
+   "sources": [
+    {
+     "label": "[6] openai.com",
+     "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens/"
+    }
+   ],
+   "first_seen": "2026-11-02",
+   "change_type": "update"
+  },
+  {
+   "topic_id": "ai-governance",
+   "title": "Community Safety Report: Start für Anfang 2027 angekündigt",
+   "category": "security",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "OpenAI plant den ersten Bericht für Anfang 2027, danach halbjährlich. Er soll Gewaltprävention und Schutzmaßnahmen behandeln, ist noch nicht erschienen.[6]",
+   "sources": [
+    {
+     "label": "[6] openai.com",
+     "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens/"
+    }
+   ],
+   "first_seen": "2026-11-02",
+   "change_type": "announcement"
+  },
+  {
+   "topic_id": "ai-governance",
+   "title": "ChatGPT: Elternhinweise bei gewaltbedingten Kontopausen geplant",
+   "category": "security",
+   "impact": 2,
+   "date": "2026-10-30",
+   "summary": "OpenAI plant zusätzliche Elternbenachrichtigungen nach gewaltbedingten Kontopausen Jugendlicher. Diese Ergänzung vorhandener Elternkontrollen ist noch nicht ausgeliefert.[6]",
+   "sources": [
+    {
+     "label": "[6] openai.com",
+     "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens/"
+    }
+   ],
+   "first_seen": "2026-11-02",
+   "change_type": "announcement"
+  },
+  {
+   "topic_id": "ai-governance",
+   "title": "ChatGPT: engere Grenzen für Rekonstruktionen von Massengewalt angekündigt",
+   "category": "security",
+   "impact": 2,
+   "date": "2026-10-30",
+   "summary": "OpenAI will detaillierte Rekonstruktionen vergangener Massengewalttaten altersunabhängig begrenzen. Der Rollout soll in den kommenden Wochen beginnen.[6]",
+   "sources": [
+    {
+     "label": "[6] openai.com",
+     "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens/"
+    }
+   ],
+   "first_seen": "2026-11-02",
+   "change_type": "announcement"
+  },
+  {
+   "topic_id": "ai-news",
+   "title": "GPT-Rosalind-6 erscheint mit beschränktem Forschungszugang",
+   "category": "modelle",
+   "impact": 4,
+   "date": "2026-10-30",
+   "summary": "OpenAI meldet die neue Rosalind-Version für biologische Forschung; Zugang erhalten nur genehmigte Organisationen und autorisierte Forschungsnutzer.[15] Laut System Card verwendet GPT-Rosalind-6 dieselben Gewichte wie GPT-6 Astra ohne zusätzliches Training; dies ist weder eine allgemeine Freigabe noch ein Nachweis klinischer Wirksamkeit.[16]",
+   "sources": [
+    {
+     "label": "[15] API-Changelog / OpenAI",
+     "url": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+     "label": "[16] System Card / OpenAI",
+     "url": "https://deploymentsafety.openai.com/gpt-rosalind-6"
+    }
+   ],
+   "first_seen": "2026-10-31",
+   "change_type": "update"
+  },
+  {
+   "topic_id": "ai-news",
+   "title": "Project Suncatcher liefert erste Gemma-Antwort einer TPU im Orbit",
+   "category": "modelle",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "Google berichtet erstmals eine Modellantwort von Gemma 4 auf der TPU seines Suncatcher-Prototyps im Orbit.[21] Neu ist die erfolgreiche Inferenz, nicht der schon im Oktober erfolgte Satellitenstart; Tests unter Strahlung und thermischer Belastung stehen noch bevor, ein kommerzielles Weltraum-Rechenzentrum ist damit nicht belegt.[21]",
+   "sources": [
+    {
+     "label": "[21] Original / Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/"
+    }
+   ],
+   "first_seen": "2026-10-31",
+   "change_type": "research"
+  },
+  {
+   "topic_id": "ai-security",
+   "title": "VeriCUA prüft Computer-Agentenaufgaben durch aktive Evidenzsuche",
+   "category": "security",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "VeriCUA sammelt zusätzliche GUI- und Code-Evidenz zu offenen Aufgabenkriterien, statt nur vorgegebene Screenshots zu bewerten.[28] Die Autoren melden bessere Verifikation in ihren Tests; der Preprint bleibt Work in progress, keine allgemeine Korrektheitsgarantie.[28] Einreichung am 29. und öffentliche Erstlistung am 30. Oktober sind separat belegt.[28][26][27]",
+   "sources": [
+    {
+     "label": "[28] Original / arXiv",
+     "url": "https://arxiv.org/abs/2610.40578"
+    },
+    {
+     "label": "[26] Öffentliche Liste / arXiv",
+     "url": "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000"
+    },
+    {
+     "label": "[27] New-Ankündigung / arXiv",
+     "url": "https://arxiv.org/list/cs.AI/new?skip=0&show=2000"
+    }
+   ],
+   "first_seen": "2026-10-30",
+   "change_type": "research"
+  },
+  {
+   "topic_id": "ai-security",
+   "title": "GLM 5.3 nutzt in Epoch-AI-Tests die Patch-Lücke von Firefox",
+   "category": "security",
+   "impact": 4,
+   "date": "2026-10-30",
+   "summary": "Epoch AI beschreibt vorbereitete Offline-Tests, in denen GLM 5.3 öffentliche, noch nicht ausgelieferte Sicherheitskorrekturen zu Firefox-Angriffsketten verarbeitete.[5][4] Rund 1.000 Dollar sind marginale API-Kosten je neuer kompromittierter Version nach Aufbau des Testsystems, nicht die gesamten Forschungskosten.[5] Eine dabei zusätzlich verwendete unveröffentlichte Schwachstelle wurde laut Forschern in Firefox 159.0 am 27. Oktober behoben; ein erfolgreicher Angriff auf diese neue Version ist damit nicht belegt.[5][4]",
+   "sources": [
+    {
+     "label": "[5] Originalstudie / Epoch AI",
+     "url": "https://epoch.ai/publications/open-weight-models-patch-gap"
+    },
+    {
+     "label": "[4] Bericht / The Decoder",
+     "url": "https://the-decoder.com/open-weight-model-glm-5-3-built-full-firefox-exploit-chains-with-zero-human-input-in-under-48-hours/"
+    }
+   ],
+   "first_seen": "2026-10-31",
+   "change_type": "research"
+  },
+  {
+   "topic_id": "ai-security",
+   "title": "Wiz dokumentiert LLMJacking mit gestohlenen Unternehmensschlüsseln",
+   "category": "security",
+   "impact": 4,
+   "date": "2026-10-30",
+   "summary": "Wiz dokumentiert neuen nachgelagerten LLMJacking-Missbrauch von Unternehmenszugängen nach Vorfällen bei KI-Entwicklerplattformen. Für zwei beobachtete Fälle nennt Wiz rund 800.000 beziehungsweise 1,7 Millionen Bedrock-Aufrufe, nicht ausschließlich erfolgreiche Requests. Railway bestätigt getrennt die gezielte Suche nach KI-Provider-Schlüsseln. Die Zählwerte bleiben Wiz-Beobachtungen; ein gemeinsamer Exploit aller Plattformen oder gesicherte gemeinsame Täterschaft ist nicht belegt.[29][30]",
+   "sources": [
+    {
+     "label": "[29] www.wiz.io",
+     "url": "https://www.wiz.io/blog/black-october-for-ai-developer-platforms"
+    },
+    {
+     "label": "[30] blog.railway.com",
+     "url": "https://blog.railway.com/p/preliminary-report-october-security-incident"
+    }
+   ],
+   "first_seen": "2026-11-01",
+   "change_type": "security"
+  },
+  {
+   "topic_id": "ai-security",
+   "title": "ChatGPT: Chatabbruch und Kontopausen bei Gewaltfixierung geplant",
+   "category": "security",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "OpenAI entwickelt automatische Gesprächsabbrüche bei Gewaltfixierung und mögliche Kontopausen nach wiederholten Abbrüchen. Allgemeine Verfügbarkeit ist noch nicht belegt.[6]",
+   "sources": [
+    {
+     "label": "[6] openai.com",
+     "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens/"
+    }
+   ],
+   "first_seen": "2026-11-02",
+   "change_type": "announcement"
+  },
+  {
+   "topic_id": "ai-security",
+   "title": "ChatGPT kündigt strengere Waffeninformationsgrenzen für Minderjährige an",
+   "category": "security",
+   "impact": 2,
+   "date": "2026-10-30",
+   "summary": "Praktische Waffen- und Sicherheitssysteminformationen sollen für Minderjährige stärker begrenzt werden, auch ohne erkennbare Gewaltabsicht. Der Rollout steht noch bevor.[6]",
+   "sources": [
+    {
+     "label": "[6] openai.com",
+     "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens/"
+    }
+   ],
+   "first_seen": "2026-11-02",
+   "change_type": "announcement"
+  },
+  {
+   "topic_id": "ai-tools",
+   "title": "Claude Ultra: Fünf-Stunden-Limit entfällt für verifizierte Konten",
+   "category": "tools",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "Anthropic beginnt, das Fünf-Stunden-Limit für verifizierte Ultra-Konten zu entfernen, zunächst für die meisten Bestandsabonnenten.[36][46] Neuere Konten behalten bis zur Verifikation ein temporäres Limit; Wochenlimits bleiben bestehen, Ultra ist daher nicht generell unbegrenzt nutzbar.[36][46]",
+   "sources": [
+    {
+     "label": "[36] Originalankündigung / Anthropic",
+     "url": "https://x.com/claudeai/status/2116220869479428500"
+    },
+    {
+     "label": "[46] Ultra-Bedingungen / Anthropic",
+     "url": "https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan"
+    },
+    {
+     "label": "[45] Bericht / Latent Space",
+     "url": "https://latent.space/p/ainews-google-admits-ai-mode-hurts-search-revenue-15-500b-drop-worst-since-2004-ipo-ai-bear-market-c/"
+    }
+   ],
+   "first_seen": "2026-10-31",
+   "change_type": "update"
+  },
+  {
+   "topic_id": "ai-tools",
+   "title": "Ollie kündigt Abschaltung seines KI-Assistenten für den 6. November an",
+   "category": "tools",
+   "impact": 2,
+   "date": "2026-10-30",
+   "summary": "Ollie kündigt an, seine KI-Assistenten-App am 6. November 2026 einzustellen; Kunden sollen Informationen zu Datenexport und Erstattungen erhalten.[32] Dies ist die Abschaltungsankündigung, nicht eine bereits vollzogene Einstellung des Dienstes.[32]",
+   "sources": [
+    {
+     "label": "[32] Originalbericht / TechCrunch",
+     "url": "https://techcrunch.com/2026/10/30/ollie-a-privacy-focused-ai-assistant-is-shutting-down/"
+    }
+   ],
+   "first_seen": "2026-10-31",
+   "change_type": "business"
+  },
+  {
+   "topic_id": "ai-tools",
+   "title": "Gemini Computer Use erreicht allgemeine Verfügbarkeit in zwei APIs",
+   "category": "tools",
+   "impact": 4,
+   "date": "2026-10-30",
+   "summary": "Google gibt Gemini Computer Use am 30. Oktober über die Interactions API und GenerateContent API allgemein frei. Die Dokumentation beschreibt weiterhin clientseitige Ausführung und Sicherheitskontrollen: Der API-Status GA macht autonome GUI-Steuerung nicht risikofrei und ersetzt keine Überwachung durch die Anwendung.[25][26]",
+   "sources": [
+    {
+     "label": "[25] ai.google.dev",
+     "url": "https://ai.google.dev/gemini-api/docs/changelog"
+    },
+    {
+     "label": "[26] ai.google.dev",
+     "url": "https://ai.google.dev/gemini-api/docs/computer-use"
+    }
+   ],
+   "first_seen": "2026-11-01",
+   "change_type": "general_availability"
+  },
+  {
+   "topic_id": "ai-tools",
+   "title": "Figma agent integriert Google Drive auf allen Tarifen",
+   "category": "tools",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "Figma erlaubt dem Figma agent und Make, Google-Drive-Dateien als Kontext einzubinden und neue Drive-Dateien anzulegen. Konnektoren stehen laut Release Notes auch im Starter-Tarif bereit.[31]",
+   "sources": [
+    {
+     "label": "[31] www.figma.com",
+     "url": "https://www.figma.com/release-notes/"
+    }
+   ],
+   "first_seen": "2026-11-02",
+   "change_type": "integration"
+  },
+  {
+   "topic_id": "context-engineering",
+   "title": "TokenEconomizer lernt repositorybezogene Kostenkontrolle für Coding-Agenten",
+   "category": "agents",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "TokenEconomizer nutzt Erfahrungen früherer Repository-Sitzungen, blendet ungenutzte Tools aus und greift bei Fehlerschleifen ein.[6][7] Die Autoren berichten 18,4–30,9 Prozent geringere mittlere Kosten in fünf SWE-Bench-Agent-Modell-Konfigurationen; das ist keine allgemeine Spargarantie.[7]",
+   "sources": [
+    {
+     "label": "[7] Originalrepository / Microsoft",
+     "url": "https://github.com/microsoft/TokenEconomizer"
+    },
+    {
+     "label": "[6] Bericht / MarkTechPost",
+     "url": "https://www.marktechpost.com/2026/10/30/microsoft-tokeneconomizer-coding-agent-cost-control/"
+    }
+   ],
+   "first_seen": "2026-10-31",
+   "change_type": "announcement"
+  },
+  {
+   "topic_id": "context-engineering",
+   "title": "Retrieval as Traversal erprobt zustandsbehafteten lokalen Speicherzugriff",
+   "category": "agents",
+   "impact": 2,
+   "date": "2026-10-30",
+   "summary": "Der Preprint untersucht einen persistenten lokalen Traversierungskopf statt wiederholter globaler Speicheradressierung und zeigt einen begrenzten MiniGrid-Memory-Proof-of-Principle.[22] Gelernte Geometrie und wiederholtes Retrieval wurden nicht getestet; ein allgemeiner Vorteil für LLM-Agenten ist nicht nachgewiesen.[22] Einreichung am 29. Oktober und öffentliche New-Listung am 30. Oktober sind getrennt belegt.[22][23][24]",
+   "sources": [
+    {
+     "label": "[22] Original / arXiv",
+     "url": "https://arxiv.org/abs/2610.40545"
+    },
+    {
+     "label": "[23] Öffentliche Liste / arXiv",
+     "url": "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000"
+    },
+    {
+     "label": "[24] New-Ankündigung / arXiv",
+     "url": "https://arxiv.org/list/cs.AI/new?skip=0&show=2000"
+    }
+   ],
+   "first_seen": "2026-10-31",
+   "change_type": "research"
+  },
+  {
+   "topic_id": "context-engineering",
+   "title": "MemSteer erzeugt beleggestützte Trainingssignale für Agentengedächtnisse",
+   "category": "agents",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "MemSteer erzeugt aus unbeschrifteten Nutzerhistorien Fragen, Referenzantworten und unterstützende Belege zur Optimierung von Agentengedächtnissen. MemSteer-Opt verändert Speicherung, Retrieval und Kontextaufbau ohne Aktualisierung der Modellparameter; die Autoren melden Verbesserungen auf ATM-Bench und RHELM, keine allgemeine Überlegenheit. Die v1 wurde am 29. Oktober eingereicht und am 30. Oktober als New submission öffentlich gelistet.[9][10][11]",
+   "sources": [
+    {
+     "label": "[9] arxiv.org",
+     "url": "https://arxiv.org/abs/2610.39276"
+    },
+    {
+     "label": "[10] arxiv.org",
+     "url": "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000"
+    },
+    {
+     "label": "[11] arxiv.org",
+     "url": "https://arxiv.org/list/cs.AI/new?skip=0&show=2000"
+    }
+   ],
+   "first_seen": "2026-11-01",
+   "change_type": "research"
+  },
+  {
+   "topic_id": "context-engineering",
+   "title": "ChatGPT soll frühere Gewaltwarnzeichen in weiteren Chats berücksichtigen",
+   "category": "security",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "Kürzliche Gewaltwarnzeichen sollen spätere Antworten vorsichtiger machen. OpenAI erweitert einen vorhandenen Kontextmechanismus; eine abgeschlossene Auslieferung ist nicht belegt.[6]",
+   "sources": [
+    {
+     "label": "[6] openai.com",
+     "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens/"
+    }
+   ],
+   "first_seen": "2026-11-02",
+   "change_type": "announcement"
+  },
+  {
+   "topic_id": "context-engineering",
+   "title": "LaunchDarkly Agent Skills verlässt die Beta",
+   "category": "agents",
+   "impact": 2,
+   "date": "2026-10-30",
+   "summary": "Agent Skills wird in AgentControl allgemein verfügbar.[52] Teams können Anweisungsdateien in der Library verwalten, versionieren und Konfigurationsvarianten zuordnen, ohne Anwendungscode neu auszuliefern.[52] Das ist ein eigener Freigabeschritt neben den Offline-Evaluationen.[52]",
+   "sources": [
+    {
+     "label": "[52] LaunchDarkly",
+     "url": "https://launchdarkly.com/changelog/run-offline-evaluations-from-code-agent-skills-ai-sdk/"
+    }
+   ],
+   "first_seen": "2026-11-04",
+   "change_type": "general_availability"
+  },
+  {
+   "topic_id": "enterprise",
+   "title": "ChatGPT Desktop lässt sich über Bedrock in AWS GovCloud betreiben",
+   "category": "business",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "AWS dokumentiert die ChatGPT-Desktop-Integration mit Work und Codex über Amazon Bedrock in AWS GovCloud US-West und nennt Geräte-, Netzwerk- und Identitätsvorgaben.[52] Die Konfiguration allein erteilt ausdrücklich keine behördliche Autorisierung der Arbeitslast und eröffnet keinen allgemein freien GovCloud-Zugang.[52]",
+   "sources": [
+    {
+     "label": "[52] Konfigurationsleitfaden / AWS",
+     "url": "https://aws.amazon.com/blogs/machine-learning/configure-the-chatgpt-desktop-app-with-amazon-bedrock-in-aws-govcloud-us/"
+    }
+   ],
+   "first_seen": "2026-10-31",
+   "change_type": "integration"
+  },
+  {
+   "topic_id": "enterprise",
+   "title": "Cohere plant mehr als vier Milliarden CAD und 1.500 zusätzliche Stellen in Kanada",
+   "category": "business",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "Cohere aktualisiert seine seit 2024 laufende Kanada-Zusage: Bis 2031 sollen mehr als vier Milliarden kanadische Dollar in Forschung und KI-Infrastruktur fließen und mehr als 1.500 Stellen entstehen.[48] Die Summe verbindet bestehende und neue Zusagen; sie ist weder bereits vollständig ausgegebenes Kapital noch eine heutige Einstellung aller Beschäftigten.[48]",
+   "sources": [
+    {
+     "label": "[48] Unternehmenszusage / Cohere",
+     "url": "https://cohere.com/blog/cohere-canada-commitment"
+    }
+   ],
+   "first_seen": "2026-10-31",
+   "change_type": "business"
+  },
+  {
+   "topic_id": "enterprise",
+   "title": "Claude Max 5x und Max 20x heißen künftig Max und Ultra",
+   "category": "business",
+   "impact": 2,
+   "date": "2026-10-30",
+   "summary": "Anthropic benennt Claude Max 5x in Max und Max 20x in Ultra um; die genannten Monatspreise bleiben bei 100 beziehungsweise 200 US-Dollar.[36] Bestehende Abonnenten müssen laut Ankündigung nichts unternehmen; die Tarifumbenennung ist ein eigener Schritt neben der Änderung des Sitzungslimits.[36]",
+   "sources": [
+    {
+     "label": "[36] Originalankündigung / Anthropic",
+     "url": "https://x.com/claudeai/status/2116220869479428500"
+    }
+   ],
+   "first_seen": "2026-10-31",
+   "change_type": "business"
+  },
+  {
+   "topic_id": "enterprise",
+   "title": "Meta: S&P setzt Ausblick auf negativ und bestätigt AA-",
+   "category": "business",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "S&P Global Ratings ändert Metas Ausblick von stabil auf negativ, bestätigt aber das AA--Rating. Die Agentur verweist auf Unsicherheit über Investitionsausgaben und freien operativen Cashflow; künftige Verschuldung bleibt eine Prognose. CNBC berichtet auch über Metas Widerspruch zur Einschätzung seiner KI-Monetarisierung. Dies ist eine Ausblickänderung, keine Herabstufung des Ratings.[21][22]",
+   "sources": [
+    {
+     "label": "[21] www.cnbc.com",
+     "url": "https://www.cnbc.com/2026/10/30/meta-outlook-to-revised-to-negative-by-sp-after-cash-flow-negative.html"
+    },
+    {
+     "label": "[22] www.spglobal.com",
+     "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/sourceId/101715788"
+    }
+   ],
+   "first_seen": "2026-11-01",
+   "change_type": "business"
+  },
+  {
+   "topic_id": "enterprise",
+   "title": "Deep Trust AI Architecture bündelt Oracles datenbankseitige Agentenkontrollen",
+   "category": "business",
+   "impact": 2,
+   "date": "2026-10-30",
+   "summary": "Oracle bündelt unter Deep Trust AI Architecture datenbankseitige Identitäts-, Zugriffs- und Geschäftsregeln für Agentenzugriffe. Der Architekturansatz verbindet unter anderem Deep Data Security, SQL Assertions, kontrollierte Daten-APIs und APEX. Laut heise ist dies kein einzelner neuer Dienst; einen gemeinsamen Einführungstermin oder Gesamtpreis nennt Oracle nicht. Die Verfügbarkeit muss je Komponente geprüft werden.[18]",
+   "sources": [
+    {
+     "label": "[18] www.heise.de",
+     "url": "https://www.heise.de/news/Oracle-will-Geschaeftsregeln-vor-eigenmaechtigen-KI-Agenten-schuetzen-11505277.html"
+    }
+   ],
+   "first_seen": "2026-11-01",
+   "change_type": "announcement"
+  },
+  {
+   "topic_id": "enterprise",
+   "title": "DoorDash meldet erst einige Hundert Bestellungen durch externe KI-Agenten",
+   "category": "business",
+   "impact": 2,
+   "date": "2026-10-30",
+   "summary": "DoorDash-CEO Tony Xu nennt im Quartalsgespräch erst einige Hundert Bestellungen durch externe KI-Agenten seit deren Start. Ars weist darauf hin, dass der MCP-Zugang weniger als einen Monat besteht und auf frühe Beta-Partner beschränkt ist. DoorDashs eigene KI-Funktionen sind in dieser Zahl nicht enthalten; sie ist kein allgemeiner Beleg gegen Agentic Commerce.[19]",
+   "sources": [
+    {
+     "label": "[19] arstechnica.com",
+     "url": "https://arstechnica.com/ai/2026/10/doordash-says-outside-ai-agents-have-only-led-to-hundreds-of-orders-so-far/"
+    }
+   ],
+   "first_seen": "2026-11-01",
+   "change_type": "business"
+  },
+  {
+   "topic_id": "enterprise",
+   "title": "Runware plant Serienfertigung seiner Sonic Inference Pods",
+   "category": "business",
+   "impact": 2,
+   "date": "2026-10-30",
+   "summary": "Runware will seine Sonic Inference Pods in einer weiteren Fabrik in Rumänien auf einer Produktionslinie fertigen; der Standort soll laut Unternehmen Anfang 2027 anlaufen. Die angestrebten 48 Stunden betreffen Installation und Inbetriebnahme beim Kunden, nicht Herstellung oder Gesamtbauzeit. TechCrunch weist darauf hin, dass die Umsetzung erst bewiesen werden muss; ein erreichtes Produktionsvolumen ist nicht belegt.[14]",
+   "sources": [
+    {
+     "label": "[14] techcrunch.com",
+     "url": "https://techcrunch.com/2026/10/30/can-ai-data-centers-be-mass-produced-like-cars-and-online-in-48-hours-this-startup-aims-to-find-out/"
+    }
+   ],
+   "first_seen": "2026-11-01",
+   "change_type": "announcement"
+  },
+  {
+   "topic_id": "enterprise",
+   "title": "Smplify erläutert Freigabe-Kontrollschicht für Agenten in der Geräteverwaltung",
+   "category": "business",
+   "impact": 2,
+   "date": "2026-10-30",
+   "summary": "Smplify beschreibt im Computerworld-Interview eine API-/CLI-basierte Geräteverwaltung, die riskante Agentenaktionen bis zur menschlichen Freigabe zurückhalten und Änderungen mit Absicht und Genehmigung protokollieren soll. Das ist eine Anbieterbeschreibung der Architektur, kein unabhängiger Wirksamkeitsnachweis. Der 30. Oktober ist das Interviewdatum, kein belegter allgemeiner Produktstart.[20]",
+   "sources": [
+    {
+     "label": "[20] www.computerworld.com",
+     "url": "https://www.computerworld.com/article/4242772/smplify-wants-a-human-checkpoint-between-ai-agents-and-your-device-fleet.html"
+    }
+   ],
+   "first_seen": "2026-11-01",
+   "change_type": "other"
+  },
+  {
+   "topic_id": "enterprise",
+   "title": "Figma Weave erlaubt interne Veröffentlichung von Tools",
+   "category": "tools",
+   "impact": 2,
+   "date": "2026-10-30",
+   "summary": "Organisationen können Weave-Tools innerhalb ihrer Figma-Organisation veröffentlichen. Die interne Verteilung ist auf Organization- und Enterprise-Tarife begrenzt.[31]",
+   "sources": [
+    {
+     "label": "[31] www.figma.com",
+     "url": "https://www.figma.com/release-notes/"
+    }
+   ],
+   "first_seen": "2026-11-02",
+   "change_type": "update"
+  },
+  {
+   "topic_id": "lokale-llms",
+   "title": "GAAC untersucht verlustfreie KV-Kompression auf DGX Spark und Apple M4",
+   "category": "lokal",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "GAAC bewahrt KV-Werte bitgenau und dekomprimiert Cache-Kacheln im Attention-Kernel; die Autoren melden rund 1,4-fache BF16-KV-Kompression in fünf Modelltests.[25] Beschleunigungen auf DGX Spark und Apple M4 hängen vom Testaufbau ab.[25] Einreichung am 28. Oktober und öffentliche Erstlistung am 30. Oktober sind getrennt belegt.[25][26][27]",
+   "sources": [
+    {
+     "label": "[25] Original / arXiv",
+     "url": "https://arxiv.org/abs/2610.38210"
+    },
+    {
+     "label": "[26] Öffentliche Liste / arXiv",
+     "url": "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000"
+    },
+    {
+     "label": "[27] New-Ankündigung / arXiv",
+     "url": "https://arxiv.org/list/cs.AI/new?skip=0&show=2000"
+    }
+   ],
+   "first_seen": "2026-10-30",
+   "change_type": "research"
+  },
+  {
+   "topic_id": "lokale-llms",
+   "title": "Audio8-TTS-Realistic erweitert kompaktes Voice Cloning auf 23 Sprachen",
+   "category": "lokal",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "MarkTechPost stellt Audio8-TTS-Realistic als offenes 0,6B-Modell vor, das aus einem Referenzclip und Transkript eine Stimme nachbildet und 23 Sprachen unterstützt.[9] Der gelesene Feed datiert den Beitrag auf den 30. Oktober, während die Artikel-URL den 29. Oktober trägt; unabhängige Qualitätsführerschaft ist damit nicht belegt.[9]",
+   "sources": [
+    {
+     "label": "[9] Gelesener Bericht / MarkTechPost",
+     "url": "https://www.marktechpost.com/2026/10/29/edge0-audio8-tts-realistic-0-6b-voice-cloning/"
+    }
+   ],
+   "first_seen": "2026-10-30",
+   "change_type": "announcement"
+  },
+  {
+   "topic_id": "lokale-llms",
+   "title": "nesformer demonstriert eine NES-CPU in Qwen-Modellgewichten",
+   "category": "lokal",
+   "impact": 2,
+   "date": "2026-10-30",
+   "summary": "Simon Willison beschreibt Drew Breunigs nesformer: Eine NES-6502-CPU-Emulation ist in die Gewichte von Qwen3.5-4B eingebaut.[1] NES-ROMs laufen dabei sehr langsam; die spezielle Gewichtskonstruktion belegt weder spontane Emulation durch ein unverändertes Sprachmodell noch Echtzeitspiele.[1]",
+   "sources": [
+    {
+     "label": "[1] Praxisbericht / Simon Willison",
+     "url": "https://simonwillison.net/2026/Oct/30/nesformer/"
+    }
+   ],
+   "first_seen": "2026-10-31",
+   "change_type": "research"
+  },
+  {
+   "topic_id": "lokale-llms",
+   "title": "MonsterHouse verbindet lokale Sprachagenten mit Halloween-Animation",
+   "category": "lokal",
+   "impact": 2,
+   "date": "2026-10-30",
+   "summary": "Ein NVIDIA-Autor dokumentiert MonsterHouse als interaktive Projektion mit lokaler Spracherkennung, Nemotron-Antworten, Magpie-Sprachausgabe und Audio2Face-Animation auf einer Workstation.[25] Der neue Anwendungsbericht ist keine neue Modellfreigabe und kein unabhängig reproduzierter Latenzbenchmark.[25]",
+   "sources": [
+    {
+     "label": "[25] Anwendungsbericht / NVIDIA auf Hugging Face",
+     "url": "https://huggingface.co/blog/nvidia/nemotron-halloween"
+    }
+   ],
+   "first_seen": "2026-10-31",
+   "change_type": "integration"
+  },
+  {
+   "topic_id": "lokale-llms",
+   "title": "Clover-35B-A3B-Preview veröffentlicht offene Diffusionsmodell-Gewichte",
+   "category": "lokal",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "DiffuSpace veröffentlicht Clover-35B-A3B-Preview mit offenen Gewichten unter Apache 2.0. Das von Qwen3.6-35B-A3B abgeleitete textbasierte Block-Diffusionsmodell hat laut Model Card 35 Milliarden Gesamtparameter, rund drei Milliarden aktive Parameter je Token und 128K Kontext. Die BF16-Gewichte benötigen laut README ungefähr 69 GB zuzüglich Inferenzzustand; Preview und Herstellerbenchmarks belegen keinen allgemeinen Reife- oder Geschwindigkeitsvorsprung.[12][13]",
+   "sources": [
+    {
+     "label": "[12] huggingface.co",
+     "url": "https://huggingface.co/blog/Diffuspace/clover-35b-a3b-preview"
+    },
+    {
+     "label": "[13] huggingface.co",
+     "url": "https://huggingface.co/Diffuspace/Clover-35B-A3B-Preview/resolve/main/README.md"
+    }
+   ],
+   "first_seen": "2026-11-01",
+   "change_type": "preview"
+  },
+  {
+   "topic_id": "lokale-llms",
+   "title": "Drex Max v1 erhält offene Gewichte für lokale Inferenz",
+   "category": "lokal",
+   "impact": 3,
+   "date": "2026-10-30",
+   "summary": "Nace kündigt die Gewichtsfreigabe am 30. Oktober an; der Modell-Card zufolge läuft das 27B-Entscheidungsmodell auch lokal. Apple-Silicon-Pfade unterstützen den Text-Backbone, nicht automatisch Bildverarbeitung. Dies ist ein neuer Freigabeschritt gegenüber der bereits berichteten gehosteten Drex-Max-API vom 19. Oktober; die Lizenz heißt Nace.AI Open RAIL-M, nicht uneingeschränktes Open Source.[28][29]",
+   "sources": [
+    {
+     "label": "[28] huggingface.co",
+     "url": "https://huggingface.co/nace-ai/drex-max-v1"
+    },
+    {
+     "label": "[29] x.com",
+     "url": "https://x.com/NaceAI/status/2116163656480428220"
+    }
+   ],
+   "first_seen": "2026-11-02",
+   "change_type": "general_availability"
   }
  ],
  "summaries": [
@@ -19287,6 +20015,54 @@
   {
    "topic_id": "lokale-llms",
    "date": "2026-10-29",
+   "summary": "",
+   "skip": []
+  },
+  {
+   "topic_id": "agentic-engineering",
+   "date": "2026-10-30",
+   "summary": "",
+   "skip": []
+  },
+  {
+   "topic_id": "ai-governance",
+   "date": "2026-10-30",
+   "summary": "",
+   "skip": []
+  },
+  {
+   "topic_id": "ai-news",
+   "date": "2026-10-30",
+   "summary": "",
+   "skip": []
+  },
+  {
+   "topic_id": "ai-security",
+   "date": "2026-10-30",
+   "summary": "",
+   "skip": []
+  },
+  {
+   "topic_id": "ai-tools",
+   "date": "2026-10-30",
+   "summary": "",
+   "skip": []
+  },
+  {
+   "topic_id": "context-engineering",
+   "date": "2026-10-30",
+   "summary": "",
+   "skip": []
+  },
+  {
+   "topic_id": "enterprise",
+   "date": "2026-10-30",
+   "summary": "",
+   "skip": []
+  },
+  {
+   "topic_id": "lokale-llms",
+   "date": "2026-10-30",
    "summary": "",
    "skip": []
   }
