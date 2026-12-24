@@ -497,7 +497,7 @@ SCALE_BLOCK = """  <div class="scale">
 
 
 RANGES = [
-    ("new", "Neu", None),
+    ("new", "Neu", 2),
     ("7d", "7 Tage", 7),
     ("14d", "14 Tage", 14),
     ("30d", "30 Tage", 30),
@@ -559,9 +559,7 @@ def edition_label(meta, range_key):
 
 
 def calendar_script(meta, range_key):
-    if range_key == "new":
-        return ""
-    prefix = "../"
+    prefix = "" if range_key == "new" else "../"
     days = next(days for key, _, days in RANGES if key == range_key)
     day = esc(history_mod.parse_date(meta.get("generated")) or "")
     return f'<script defer src="{prefix}calendar.js" data-edition="{day}" data-days="{days}"></script>'
@@ -885,17 +883,14 @@ def main():
 
     topics = briefing["topics"]
 
-    additions = history_mod.additions_for_issue(hist, briefing, end_iso)
     for key, _, days in RANGES:
         rmeta = dict(briefing["meta"])
         if key != "new":
             rmeta["period"] = history_mod.format_period(end_iso, days)
         rtopics = []
         for t in topics:
-            if key == "new":
-                items = additions.get(t["id"], [])
-            else:
-                items = history_mod.items_for_range(hist, t["id"], end_iso, days)
+            items = history_mod.items_for_range(hist, t["id"], end_iso, days,
+                                                new_only=(key == "new"))
             # Keep the editorial summary only when its source stories are visible.
             visible_titles = {item["title"] for item in items}
             whole_topic = bool(t["items"]) and all(item["title"] in visible_titles for item in t["items"])

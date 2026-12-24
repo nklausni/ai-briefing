@@ -89,7 +89,7 @@ class TestRenderVariants(unittest.TestCase):
             self.assertIn('Ausgabe vom 10. Juni 2026</title>', root)
             self.assertNotIn('9.–10. Juni 2026', root)
             self.assertIn('>Neu</a>', meta_block)
-            self.assertNotIn('calendar.js', root)
+            self.assertIn('src="calendar.js" data-edition="2026-06-10" data-days="2"', root)
             self.assertIn('09.06.2026', root if page == 'ai-news.html' else
                           (render.SITE / 'ai-news.html').read_text())
         sub = (render.SITE / "7d" / "index.html").read_text(encoding="utf-8")
@@ -124,7 +124,7 @@ class TestRenderVariants(unittest.TestCase):
         history.HISTORY.unlink()
         render.DATA.write_text(json.dumps(issue))
         render.main()
-        for sub, count in [("", 8), ("7d", 3), ("14d", 5), ("30d", 7)]:
+        for sub, count in [("", 2), ("7d", 3), ("14d", 5), ("30d", 7)]:
             detail = (render.SITE / sub / "ai-news.html").read_text()
             overview = (render.SITE / sub / "index.html").read_text()
             self.assertEqual(detail.count('class="dcard"'), count)
@@ -134,6 +134,28 @@ class TestRenderVariants(unittest.TestCase):
                 if n >= count:
                     self.assertNotIn(f"Story [{day}]", overview)
             self.assertIn(f'class="ov-count">{count} Meldung', overview)
+
+    def test_late_anthropic_story_stays_searchable_but_out_of_new(self):
+        issue = json.loads(render.DATA.read_text())
+        issue["meta"]["generated"] = "2026-12-15"
+        topic = issue["topics"][0]
+        url = "https://www.anthropic.com/claude-fable-and-mythos-5-2?trk=public_post_comment-text"
+        base = topic["items"][0]
+        topic["items"] = [
+            dict(base, title="Claude Fable 5.2", date="2026-11-09", impact=5,
+                 sources=[{"label": "Anthropic", "url": url}]),
+            dict(base, title="Frische Nachricht", date="2026-12-14"),
+        ]
+        render.DATA.write_text(json.dumps(issue))
+        render.main()
+        for name in ("index.html", "ai-news.html"):
+            page = (render.SITE / name).read_text()
+            self.assertIn("Frische Nachricht", page)
+            self.assertNotIn("Claude Fable 5.2", page)
+            self.assertNotIn(url, page)
+            self.assertNotIn("Heute-Lede.", page)
+            self.assertNotIn("Intro.", page)
+        self.assertIn(url, (render.SITE / "search-index.json").read_text())
 
     def test_rerender_is_idempotent(self):
         render.main()

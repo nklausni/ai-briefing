@@ -299,32 +299,17 @@ def rotate(history, end_iso, keep_days=KEEP_DAYS, archive_dir=None):
     return len(stale_items), len(stale_sums)
 
 
-def items_for_range(history, topic_id, end_iso, days):
+def items_for_range(history, topic_id, end_iso, days, *, new_only=False):
     """Items eines Topics der letzten `days` Tage (inkl. end_iso),
     sortiert nach Impact ↓ dann Datum ↓, neu nummeriert ab 1,
-    Datum für die Anzeige als TT.MM.JJJJ."""
+    Datum für die Anzeige als TT.MM.JJJJ. Für „Neu“ zusätzlich auf
+    Erstaufnahmen der Ausgabe am end_iso beschränken."""
     end = datetime.date.fromisoformat(end_iso)
     start = (end - datetime.timedelta(days=days - 1)).isoformat()
     picked = [e for e in history["items"]
-              if e["topic_id"] == topic_id and start <= e["date"] <= end_iso]
+              if e["topic_id"] == topic_id and start <= e["date"] <= end_iso
+              and (not new_only or e.get("first_seen") == end_iso)]
     return display_items(picked)
-
-
-def additions_for_issue(history, briefing, issue_day):
-    """First appearances in the published edition, including late archived stories."""
-    months = {date[:7] for topic in briefing["topics"] for item in topic["items"]
-              if (date := parse_date(item.get("date")))}
-    records = [item for item in history["items"] if item.get("first_seen") == issue_day]
-    for month in months:
-        path = _archive_path(month, HISTORY.parent / ARCHIVE.name)
-        if path.is_file():
-            records.extend(item for item in _load_archive(path)["items"]
-                           if item.get("first_seen") == issue_day)
-    by_topic = {}
-    for item in records:
-        if item["date"] <= issue_day:
-            by_topic.setdefault(item["topic_id"], []).append(item)
-    return {topic: display_items(items) for topic, items in by_topic.items()}
 
 
 def display_items(picked):

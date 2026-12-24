@@ -92,19 +92,21 @@ geschrieben und immer weiter wachsen.
 Die Seite wird in vier Ansichten gerendert, umschaltbar über die Zeile
 „Zeitraum" in der Navigation (reine Links, weiterhin kein JavaScript):
 
-- **Neu** zeigt alle Meldungen, die erstmals in der letzten veröffentlichten Ausgabe ins Briefing aufgenommen wurden (`first_seen`). Am Artikel steht das ursprüngliche Veröffentlichungsdatum.
+- **Neu** zeigt erstmals in der letzten Ausgabe aufgenommene Meldungen (`first_seen`),
+  deren ursprüngliches Veröffentlichungsdatum (`date`) heute oder gestern liegt.
+  Später entdeckte ältere Beiträge bleiben über die Suche und die passenden Zeiträume erreichbar.
 - **7, 14 und 30 Tage** umfassen heute und die jeweils 6, 13 oder 29 vorhergehenden
   Kalendertage. Eine Meldung erscheint in jedem passenden Zeitraum.
 
 Der Renderer übergibt dieselbe Auswahl an Übersicht, Themenberichte und Radar.
-Die Auswahl unter **Neu** gilt bis zur nächsten Ausgabe. Die drei Zeiträume
-rücken im Browser beim Berliner Datumswechsel weiter. Ohne JavaScript gelten die auf der Seite angegebenen Daten.
+Alle vier Zeitfenster rücken im Browser um Mitternacht in Berlin weiter.
+Ohne JavaScript gilt der Stand am Ausgabetag.
 
 In jeder Ansicht erscheint ein datierter Quellenbeitrag einmal, mit der am höchsten
 bewerteten Perspektive im zugehörigen Ressort. Weitere Einzelheiten stehen
 aufklappbar im Feld-Report. Maßgeblich sind der konkrete Link zum Hauptbeleg und
 das Originaldatum. Erkennbare getrennte Release-Stufen bleiben eigenständig.
-Die Auswahl für „Neu“ erfolgt vor dem Bündeln über das Aufnahmedatum.
+Für „Neu“ prüft der Renderer beide Daten vor dem Bündeln.
 
 Tests:
 
