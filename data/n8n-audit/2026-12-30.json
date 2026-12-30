@@ -1,0 +1,1654 @@
+{
+  "schema_version": 2,
+  "pipeline": "n8n-visible-v2",
+  "date": "2026-12-30",
+  "run_id": "2026-12-30",
+  "policy": "news-editorial-v2",
+  "sources": [
+    {
+      "unit_id": "simonwillison-net",
+      "kind": "source",
+      "name": "Simon Willison",
+      "domain": "simonwillison.net",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/255 Links gesichtet",
+        "Der Praxisbericht belegt keine neue Produktfreigabe und nennt keinen Verfügbarkeitsstatus."
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 1,
+      "search_ok": true
+    },
+    {
+      "unit_id": "testingcatalog-com",
+      "kind": "source",
+      "name": "TestingCatalog",
+      "domain": "testingcatalog.com",
+      "warnings": [
+        "OpenRouter hatte den Bericht laut eingebettetem Herstellerbeitrag bereits am 8. Dezember 2026 veröffentlicht; der ausgewertete TestingCatalog-Artikel erschien am 29. Dezember.",
+        "Der genaue Zeitpunkt des TinyASR-Lizenzwechsels geht aus dem Artikel nicht hervor.",
+        "Zu Tencent WorkBuddy und Hy4 Flash lag nur ein verlinkter Teaser vor, kein Artikelvolltext; daraus wurde kein Kandidat abgeleitet.",
+        "Der WorkBuddy-Artikel enthält einen als gesponsert markierten Werbeblock. Die Tests mit einer Präsentation und einem 3D-Spiel zeigen bestehende Funktionen und belegen keine neue Freigabe im Zeitfenster.",
+        "Die Artikel zu Kimi K3.2 Flash vom 22. Dezember und Perplexity for Engineering vom 17. Dezember liegen außerhalb des Zeitfensters.",
+        "Zu Google Antigravity, Telegram TinyASR und OpenRouter State of AI 2026 liegen nur verlinkte Hinweise oder Teaser vor, keine Artikeltexte.",
+        "Die beiden vorgelegten Volltexte liegen außerhalb des Zeitfensters: OpenAI Voyager mit GPT-Ada erschien am 21.12.2026, Mistral Bytes für Vibe am 19.12.2026.",
+        "Zu Antigravity, TinyASR, OpenRouter State of AI 2026 und Tencent WorkBuddy liegen für den 29.12.2026 nur Verweise unter „Related Articles“ vor. Die zugehörigen Artikeltexte wurden nicht mitgeliefert; aus den Teasern wurden keine Kandidaten abgeleitet."
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 4,
+      "search_ok": true
+    },
+    {
+      "unit_id": "the-decoder-com",
+      "kind": "source",
+      "name": "The Decoder",
+      "domain": "the-decoder.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/93 Links gesichtet",
+        "Original nicht lesbar: https://x.com/OpenAIDevs/status/2137619257206976604",
+        "Original nicht lesbar: https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b",
+        "Original nicht lesbar: https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a",
+        "Der The-Decoder-Plus-Artikel zu Microsofts Tests mit Coding-Agenten liegt nur als Teaser vor. Der Volltext ist kostenpflichtig, und ein frei zugänglicher Originalbeleg wurde nicht vorgelegt; daher kein Kandidat.",
+        "Die gelieferte Google-Seite ist am Ende abgeschnitten; der Meldungstext zum Vorfall liegt vor. Für die Claude-Meldung dient der frei zugängliche Artikel von The Decoder als Beleg; der verlinkte Claude-Supportartikel wurde nicht separat vorgelegt.",
+        "Der Meldungstext liegt vor; das verlinkte Repository und die Prüfseite wurden nicht als eigene Originaltexte mitgeliefert. Die Urheberschaft bleibt unbestätigt.",
+        "Weitere Themen erscheinen nur als verlinkte Überschriften ohne vorgelegten Artikeltext und wurden deshalb nicht als Kandidaten aufgenommen.",
+        "Originaltext nur teilweise im AI-Kontext: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 3,
+      "search_ok": true
+    },
+    {
+      "unit_id": "marktechpost-com",
+      "kind": "source",
+      "name": "MarkTechPost",
+      "domain": "marktechpost.com",
+      "warnings": [
+        "Der Gemini-Artikel wurde nicht aufgenommen: Das sichtbare Veröffentlichungsdatum ist der 28. Dezember 2026 (19:48 Uhr UTC−08:00). Die Artikelmetadaten geben denselben Zeitpunkt als 29. Dezember in UTC an; für das Zeitfenster wurde das auf der Artikelseite ausgewiesene Datum verwendet.",
+        "Weitere Meldungen im Newsletter-Overlay waren nur als Teaser sichtbar oder erst nach Anmeldung zugänglich. Daraus wurden keine Kandidaten abgeleitet."
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 1,
+      "search_ok": true
+    },
+    {
+      "unit_id": "venturebeat-com",
+      "kind": "source",
+      "name": "VentureBeat",
+      "domain": "venturebeat.com",
+      "warnings": [
+        "Originalabruf eingeschränkt: venturebeat.com",
+        "Original nicht lesbar: https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours",
+        "Original nicht lesbar: https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later",
+        "Original nicht lesbar: https://venturebeat.com/ai/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "anthropic-com",
+      "kind": "source",
+      "name": "Anthropic",
+      "domain": "anthropic.com",
+      "warnings": [
+        "Das einzige vorgelegte Original ist Anthro­pics Bericht „Piloting a speed limit on AI self-improvement“. Er wurde am 21. Dezember 2026 veröffentlicht und liegt damit außerhalb des Zeitfensters vom 29. bis 30. Dezember 2026."
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "openai-com",
+      "kind": "source",
+      "name": "OpenAI",
+      "domain": "openai.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/913 Links gesichtet",
+        "Für den 29.–30. Dezember 2026 liegt kein datierter Originalbeleg vor. Der jüngste sichtbare Eintrag auf der OpenAI-News-Übersicht ist vom 23. Dezember 2026; die verlinkten Artikeltexte wurden nicht mitgeliefert.",
+        "Der bereitgestellte Auszug des OpenAI-API-Changelogs bricht in der Navigation ab. Datierte Changelog-Einträge sind darin nicht sichtbar.",
+        "Originaltext nur teilweise im AI-Kontext: https://developers.openai.com/api/docs/changelog"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "openrouter-ai",
+      "kind": "source",
+      "name": "OpenRouter Blog",
+      "domain": "openrouter.ai",
+      "warnings": [],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "blog-google",
+      "kind": "source",
+      "name": "Google AI Blog",
+      "domain": "blog.google",
+      "warnings": [
+        "Der 29. Dezember 2026 ist das Veröffentlichungsdatum des Google-Monatsrückblicks, nicht das einzeln belegte Ankündigungs- oder Startdatum der Produkte. Die verlinkten Einzelartikel wurden nicht vorgelegt.",
+        "Der vorgelegte Rückblick bricht nach dem Abschnitt zu Gemini Decision 2 ab. Weitere Entwicklungen im fehlenden Teil sind nicht auswertbar.",
+        "Gemini 4 Live und Live Translate erscheinen nur als frühere Einführung ohne eigenes Datum im vorgelegten Text. Der Verweis auf Nano-Banana-Trends belegt keine eigenständige Produktänderung.",
+        "Wo der Rückblick keine Preview, öffentliche Beta oder allgemeine Verfügbarkeit ausdrücklich ausweist, wurde keine solche Freigabestufe abgeleitet.",
+        "Originaltext nur teilweise im AI-Kontext: https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 9,
+      "search_ok": true
+    },
+    {
+      "unit_id": "microsoft-ai",
+      "kind": "source",
+      "name": "Microsoft AI",
+      "domain": "microsoft.ai",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/164 Links gesichtet",
+        "Für den 29.–30. Dezember 2026 liegt kein Original mit einem Veröffentlichungsdatum im Zeitfenster vor.",
+        "Die beiden Microsoft-AI-Texte wurden nur gekürzt vorgelegt, ihre Veröffentlichungsdaten sind aber sichtbar: „MAI Transcribe 2.5“ erschien am 3. Dezember 2026, „Frontier Pre-training at Microsoft AI“ am 15. Oktober 2026.",
+        "Originaltext nur teilweise im AI-Kontext: https://microsoft.ai/news/mai-transcribe-2-5",
+        "Originaltext nur teilweise im AI-Kontext: https://microsoft.ai/news/frontier-pre-training-at-microsoft-ai"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "arxiv-org",
+      "kind": "source",
+      "name": "arXiv",
+      "domain": "arxiv.org",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/490 Links gesichtet",
+        "Die Zusammenfassungen stützen sich auf die Abstracts der vorgelegten arXiv-Originalseiten; die verlinkten Volltexte wurden nicht ausgewertet.",
+        "Die Zusammenfassungen stützen sich auf die frei zugänglichen Abstracts der vorgelegten arXiv-Seiten; verlinkte Volltexte und Begleitmaterialien wurden nicht ausgewertet.",
+        "Beide Kandidaten stützen sich auf die vorgelegten arXiv-Abstracts. Verlinkte Volltexte und Projektseiten lagen nicht als Belege vor."
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 8,
+      "search_ok": true
+    },
+    {
+      "unit_id": "llm-stats-com",
+      "kind": "source",
+      "name": "LLM Stats",
+      "domain": "llm-stats.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/90 Links gesichtet",
+        "Für den 29.–30. Dezember 2026 liegt kein datierter Originalartikel vor, der eine Entwicklung belegt.",
+        "https://llm-stats.com/ai-news zeigt einen Hinweis zur menschlichen Verifizierung. Zu den Meldungen über Oracle und Broadcom sowie die OpenAI Foundation liegen nur Teaser vor; die Originalartikel wurden nicht mitgeliefert.",
+        "Die verlinkten arXiv-Arbeiten sind nur durch gekürzte Vorschauen belegt. Die Paper-Seiten mit ihren Veröffentlichungs- oder Aktualisierungsdaten fehlen.",
+        "https://llm-stats.com/llm-updates zeigt ebenfalls einen Verifizierungshinweis. Die jüngste sichtbare Modellveröffentlichung ist auf den 25. Dezember 2026 datiert und liegt damit außerhalb des Zeitfensters."
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "ollama-com",
+      "kind": "source",
+      "name": "Ollama",
+      "domain": "ollama.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/81 Links gesichtet"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "huggingface-co",
+      "kind": "source",
+      "name": "Hugging Face",
+      "domain": "huggingface.co",
+      "warnings": [
+        "Die separat erwähnten Supermarktaufnahmen für Lebensmittelverkostungen sind laut LingYu Robotics nicht Teil der öffentlichen Version; Forschungszugang kann angefragt werden."
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 1,
+      "search_ok": true
+    },
+    {
+      "unit_id": "techcrunch-com",
+      "kind": "source",
+      "name": "TechCrunch",
+      "domain": "techcrunch.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/117 Links gesichtet",
+        "Der verlinkte Bericht der New York Times, die Aufnahme und die verlinkten Stellungnahmen auf X lagen nicht als eigenständige Belege vor. Der Kandidat stützt sich auf den vorgelegten TechCrunch-Volltext.",
+        "Maßgeblich ist das sichtbare Veröffentlichungsdatum bei TechCrunch (29. Dezember, PST); der UTC-Zeitstempel fällt bereits auf den 30. Dezember."
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 1,
+      "search_ok": true
+    },
+    {
+      "unit_id": "theverge-com",
+      "kind": "source",
+      "name": "The Verge",
+      "domain": "theverge.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/195 Links gesichtet",
+        "Der Google-Seitenauszug ist als gekürzt markiert; der datierte Artikeltext zum Vorfall liegt vor.",
+        "Verlinkte Beiträge und Teaser ohne mitgelieferten Artikeltext wurden nicht als eigenständige Belege gewertet. Der Artikeltext von The Verge liegt vor; der Anmeldehinweis betrifft Benachrichtigungen und Kommentare.",
+        "Der Praxistest belegt die beschriebenen Funktionen, nennt aber weder ein Einführungsdatum noch eine Freigabestufe.",
+        "Weitere Meldungen erscheinen nur als Links oder Teaser; ihre Artikeltexte wurden nicht vorgelegt.",
+        "Originaltext nur teilweise im AI-Kontext: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 4,
+      "search_ok": true
+    },
+    {
+      "unit_id": "heise-de",
+      "kind": "source",
+      "name": "heise online",
+      "domain": "heise.de",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/88 Links gesichtet",
+        "Alle drei vorgelegten heise-Seitentexte enthalten einen Abo- und Login-Hinweis, aber auch den vollständigen redaktionellen Artikelkörper. Die Kandidaten stützen sich auf diesen Volltext, nicht auf Teaser oder Zugangshinweise.",
+        "Ob Umber Finch tatsächlich die Anzahl von Tastaturanschlägen und Mausaktionen erfasste, bleibt laut heise ungeklärt.",
+        "Beide vorgelegten heise-Seiten enthalten den vollständigen Artikeltext. Die nachgestellten heise+-Hinweise lassen im gelieferten Material keine Lücke im Artikeltext erkennen.",
+        "Für Pangram 4.2 nennt heise kein genaues Freigabedatum. published_at bezeichnet das Datum der Berichterstattung, nicht das Datum der Freigabe.",
+        "Verlinkte Quellen und Empfehlungen wurden nicht als eigenständige Belege gewertet, da ihre Volltexte nicht vorlagen."
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 6,
+      "search_ok": true
+    },
+    {
+      "unit_id": "arstechnica-com",
+      "kind": "source",
+      "name": "Ars Technica",
+      "domain": "arstechnica.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/121 Links gesichtet"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "computerworld-com",
+      "kind": "source",
+      "name": "Computerworld",
+      "domain": "computerworld.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/142 Links gesichtet"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "cnbc-com",
+      "kind": "source",
+      "name": "CNBC",
+      "domain": "cnbc.com",
+      "warnings": [
+        "Originalabruf eingeschränkt: cnbc.com"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "github-blog",
+      "kind": "source",
+      "name": "GitHub Blog",
+      "domain": "github.blog",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/1036 Links gesichtet"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "thenewstack-io",
+      "kind": "source",
+      "name": "The New Stack",
+      "domain": "thenewstack.io",
+      "warnings": [],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "embracethered-com",
+      "kind": "source",
+      "name": "Embrace The Red",
+      "domain": "embracethered.com",
+      "warnings": [
+        "Originalabruf eingeschränkt: embracethered.com"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "importai-substack-com",
+      "kind": "source",
+      "name": "Import AI",
+      "domain": "importai.substack.com",
+      "warnings": [],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "interconnects-ai",
+      "kind": "source",
+      "name": "Interconnects",
+      "domain": "interconnects.ai",
+      "warnings": [
+        "Der Jahresrückblick vom 29. Dezember nennt keinen genauen Verkaufsstart der Anthologie. Die darin verlinkten älteren Meldungen sind keine neuen Entwicklungen im Zeitfenster.",
+        "„Latest open artifacts (#26)“ erschien am 14. Dezember 2026 außerhalb des Zeitfensters. Der vorgelegte Text endet zudem an einer Bezahlschranke; der vollständige Beitrag liegt nicht vor.",
+        "„Artificial Analysis v5 and the benchmarker's dilemma“ erschien am 28. Oktober 2026 und liegt außerhalb des Zeitfensters.",
+        "Für den 29.–30. Dezember 2026 liegt kein Original mit einem Veröffentlichungsdatum im Zeitfenster vor. Die einzige vorgelegte Quelle, Interconnects Podcast #21, erschien am 2. Dezember 2026.",
+        "Das vorgelegte Transkript ist am Ende abgeschnitten. Die darin verlinkten Beiträge wurden nicht als eigenständige Originaltexte vorgelegt.",
+        "Originaltext nur teilweise im AI-Kontext: https://interconnects.ai/p/podcast-21-amazons-ergo-open-model"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 1,
+      "search_ok": true
+    },
+    {
+      "unit_id": "latent-space",
+      "kind": "source",
+      "name": "Latent Space",
+      "domain": "latent.space",
+      "warnings": [
+        "Die Ausgabe „#DeClaude“ ist im Artikelkopf auf den 28. Dezember 2026 datiert und liegt damit außerhalb des Zeitfensters. Der daneben stehende UTC-Zeitstempel vom 29. Dezember wurde nicht anstelle des sichtbaren Artikeldatums verwendet.",
+        "Zur Übernahme von Daily durch Deepgram, zur unabhängigen Pipecat Foundation sowie zu Apriel Voice und Skydive enthält der vorgelegte Podcasttext nur Kapitelhinweise oder Verweise. Das verlinkte Transkript und die verlinkten Originale lagen nicht vor; daraus wurden keine weiteren Kandidaten abgeleitet.",
+        "Originaltext nur teilweise im AI-Kontext: https://latent.space/p/ainews-declaude/"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 1,
+      "search_ok": true
+    },
+    {
+      "unit_id": "chinatalk-media",
+      "kind": "source",
+      "name": "ChinaTalk",
+      "domain": "chinatalk.media",
+      "warnings": [
+        "Originalabruf eingeschränkt: chinatalk.media"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "artificialanalysis-ai",
+      "kind": "source",
+      "name": "Artificial Analysis",
+      "domain": "artificialanalysis.ai",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/109 Links gesichtet",
+        "Für den 29.–30. Dezember 2026 liegt kein Original mit erkennbarem Veröffentlichungsdatum im Zeitfenster vor.",
+        "Der Artikel zur Optima CLI wurde am 17. Dezember 2026 veröffentlicht. Die verlinkten Empfehlungen sind nur Teaser und ebenfalls auf Tage außerhalb des Zeitfensters datiert.",
+        "Die Tokedex-Produktseite nennt die Version v0.1.14, aber kein Veröffentlichungsdatum. Die Versionsnummer belegt keine Veröffentlichung im Zeitfenster."
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "ai-meta-com",
+      "kind": "source",
+      "name": "Meta AI",
+      "domain": "ai.meta.com",
+      "warnings": [
+        "Für den 29.–30. Dezember 2026 liegt kein Originalbeleg vor. Die drei vorgelegten Meta-Artikel erschienen am 10. August 2026 (Muse Glimmer), am 2. September 2026 (Muse Spark 1.3) und am 15. Oktober 2026 (Muse Spark Open).",
+        "Für den 29.–30. Dezember 2026 liegt kein Original mit einem Veröffentlichungsdatum im Zeitfenster vor.",
+        "Der einzige vorgelegte Originalartikel, Metas Ankündigung von Muse Voice Transcribe, ist auf den 1. September 2026 datiert. Er liegt damit außerhalb des Zeitfensters und wurde nur gekürzt vorgelegt.",
+        "Originaltext nur teilweise im AI-Kontext: https://research.meta.ai/blog/introducing-muse-voice-transcribe"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "mistral-ai",
+      "kind": "source",
+      "name": "Mistral",
+      "domain": "mistral.ai",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/151 Links gesichtet"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "x-ai",
+      "kind": "source",
+      "name": "xAI",
+      "domain": "x.ai",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/251 Links gesichtet",
+        "Original nicht lesbar: https://x.ai/news/grok-bot-1-0",
+        "Die vorgelegten Originale belegen keine Entwicklung für den 29. oder 30. Dezember 2026.",
+        "Die Dokumentation zu GPT-6.3 Astra wurde zuletzt am 11. Dezember 2026 aktualisiert und nennt kein Veröffentlichungsdatum im angefragten Zeitraum.",
+        "Der jüngste sichtbare Eintrag der Release Notes stammt vom 14. Dezember 2026. Der Eintrag „Tokenizer playground“ vom 30. Dezember steht unter Dezember 2024.",
+        "Die News-Übersicht enthält keine Einträge für den angefragten Zeitraum. Die verlinkten Einzelartikel wurden nicht vorgelegt."
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "openclaw-ai",
+      "kind": "source",
+      "name": "OpenClaw Blog",
+      "domain": "openclaw.ai",
+      "warnings": [],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "shopify-engineering",
+      "kind": "source",
+      "name": "Shopify Engineering",
+      "domain": "shopify.engineering",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/104 Links gesichtet"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "technologyreview-com",
+      "kind": "source",
+      "name": "MIT Technology Review",
+      "domain": "technologyreview.com",
+      "warnings": [
+        "Originalabruf eingeschränkt: technologyreview.com"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "cohere-com",
+      "kind": "source",
+      "name": "Cohere",
+      "domain": "cohere.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/113 Links gesichtet"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "qwen-ai",
+      "kind": "source",
+      "name": "Qwen",
+      "domain": "qwen.ai",
+      "warnings": [
+        "Originalabruf eingeschränkt: qwen.ai",
+        "Indexauswahl begrenzt: 80/1497 Links gesichtet",
+        "Die vorgelegte GitHub-API-Antwort bricht im Dokumentationsabschnitt von v0.35.0 ab. Der restliche Eintrag und mögliche weitere Releases in der Liste sind nicht belegt.",
+        "Der Originalartikel zu Qwen-AgentWorld weist den 22. Juni 2026 als Veröffentlichungsdatum aus und liegt außerhalb des Zeitfensters.",
+        "Originaltext nur teilweise im AI-Kontext: https://api.github.com/repos/QwenLM/qwen-code/releases?per_page=30"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 1,
+      "search_ok": true
+    },
+    {
+      "unit_id": "aws-amazon-com",
+      "kind": "source",
+      "name": "AWS Machine Learning",
+      "domain": "aws.amazon.com",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/137 Links gesichtet",
+        "Beide bereitgestellten AWS-Originaltexte sind abgeschnitten. Die Kandidaten stützen sich auf die vorliegenden Artikelpassagen; daraus geht keine neue Preview-, Beta- oder GA-Freigabe hervor.",
+        "Navigationswerbung und lediglich verlinkte Beiträge wurden nicht als eigenständige Belege gewertet.",
+        "Originaltext nur teilweise im AI-Kontext: https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+        "Originaltext nur teilweise im AI-Kontext: https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 2,
+      "search_ok": true
+    },
+    {
+      "unit_id": "deepmind-google",
+      "kind": "source",
+      "name": "Google DeepMind",
+      "domain": "deepmind.google",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/86 Links gesichtet",
+        "Keines der drei vorgelegten Originale wurde im Zeitfenster vom 29. bis 30. Dezember 2026 veröffentlicht.",
+        "Der Beitrag zu Gemini Helium erschien am 18. Dezember 2026 und wurde laut Redaktionshinweis am 23. Dezember ergänzt. Der vorgelegte Text ist abgeschnitten.",
+        "Der DeepMind-Beitrag zur Echtzeit-Sicherheitsaufsicht für KI-Agenten erschien am 21. Dezember 2026; der Beitrag zu Schutzmaßnahmen gegen den Einsatz von Gemini für Kryptoanalyse erschien am 27. Dezember 2026.",
+        "Keines der drei vorgelegten Originale wurde im Zeitfenster vom 29. bis 30. Dezember 2026 veröffentlicht. Der Beitrag zu Gemini Decision 2 ist auf den 15. Dezember datiert, die Beiträge zu Gemini Live 1 und Gemini Live Duplex 1 sowie zu Gemini Titanium auf den 16. Dezember.",
+        "Alle drei Artikeltexte wurden gekürzt vorgelegt; ihre Veröffentlichungsdaten sind jeweils sichtbar.",
+        "Für den 29.–30. Dezember 2026 liegt kein Original mit einem Veröffentlichungsdatum im Zeitfenster vor.",
+        "Der Google-Beitrag zu Lyria 4 erschien am 15. Dezember 2026, der Beitrag zu Gemini Transcribe Live 1 und Gemini Transcribe 1 am 10. Dezember 2026. Beide vorgelegten Texte sind abgeschnitten.",
+        "Originaltext nur teilweise im AI-Kontext: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+        "Originaltext nur teilweise im AI-Kontext: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "Originaltext nur teilweise im AI-Kontext: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+        "Originaltext nur teilweise im AI-Kontext: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+        "Originaltext nur teilweise im AI-Kontext: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+        "Originaltext nur teilweise im AI-Kontext: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "research-google",
+      "kind": "source",
+      "name": "Google Research",
+      "domain": "research.google",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/137 Links gesichtet"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "nist-gov",
+      "kind": "source",
+      "name": "NIST AI",
+      "domain": "nist.gov",
+      "warnings": [
+        "Indexauswahl begrenzt: 80/160 Links gesichtet"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "discovery-0",
+      "kind": "discovery",
+      "name": "AI News",
+      "domain": null,
+      "warnings": [
+        "Die Beiträge zu Tencent Cloud AI Gateway und Flywheel sind als bezahlte Pressemitteilungen gekennzeichnet; eine unabhängige Bestätigung der Herstellerangaben liegt nicht vor.",
+        "Für Qwen-Audio-4 weist der vorgelegte Bericht keine konkrete Freigabestufe aus."
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 3,
+      "search_ok": true
+    },
+    {
+      "unit_id": "discovery-1",
+      "kind": "discovery",
+      "name": "Lokale LLMs",
+      "domain": null,
+      "warnings": [
+        "Der Marlin-Bericht ist laut LinkLoot KI-generiert und wurde nicht substanziell redaktionell geprüft. Die verlinkten Modellkarten, der Release-Commit und der Preprint lagen nicht als gelesene Originale vor. Der Bericht datiert die Freigabe der Artefakte auf den 29. Dezember und erschien am 30. Dezember; der darin erwähnte Preprint und seine Revision liegen laut Bericht vor dem Zeitfenster.",
+        "Qwen4-35B-A3B erschien laut agorum bereits Anfang Dezember. Der Kandidat berücksichtigt den am 29. Dezember veröffentlichten Praxisbericht, nicht den Modellstart. Für die erwähnte automatische Fortsetzung unterbrochener Abläufe nennt der Artikel kein Einführungsdatum.",
+        "Nur verlinkte Beiträge, etwa zu TinyASR, SeedWorld 1.0, LLaDA3.0-Live, MiniCPM-o 5.5 und Camera Coach, lagen lediglich als Titel beziehungsweise Teaser ohne Artikelvolltext vor und wurden nicht als Belege verwendet."
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 7,
+      "search_ok": true
+    },
+    {
+      "unit_id": "discovery-2",
+      "kind": "discovery",
+      "name": "Agentic Engineering / Vibe Coding",
+      "domain": null,
+      "warnings": [
+        "Für den 29.–30. Dezember 2026 liegen nur zwei Übersichtsseiten vor. Die Datumsangaben ihrer Listeneinträge wurden nicht als Veröffentlichungsdaten der verlinkten Artikel übernommen.",
+        "DevAgentRadar zeigt für OpenCode v2.7.0 nur einen gekürzten Auszug; der vollständige GitHub-Changelog und das verlinkte Radar-Briefing wurden nicht vorgelegt. Für den Vorschlag zu Codex CLI 0.180.0 fehlt zudem ein erkennbares Veröffentlichungsdatum.",
+        "Talking Fingers liefert Kurzmeldungen zu Claude Desktop, UI-TARS Desktop, WEX, Amazon Bedrock Managed Agents for OpenAI, der Gemini Managed Agents API, LiteLLM und FlashCodeReview. Die verlinkten Artikel, Herstellerquellen und die arXiv-Paper-Seite wurden nicht vorgelegt. Eine Login- oder Bezahlschranke ist anhand des Materials nicht belegt.",
+        "Originaltext nur teilweise im AI-Kontext: https://talkingfingers.net/topics/building-with-agents/",
+        "Indexauswahl begrenzt: 80/356 Links gesichtet",
+        "Der GitHub-Veröffentlichungszeitstempel für OpenCode zeigt Tag, Monat und Uhrzeit, aber kein Jahr; 2026 ist aus dem vorgelegten Seitenkontext und dem Berichtsfenster erschlossen.",
+        "Codex 0.180.0 („23 Dec 01:47“) und der AWS-Beitrag zum WEX MCP Gateway („28 DEC 2026“) liegen außerhalb des Zeitfensters. Der vorgelegte AWS-Artikeltext ist zudem abgeschnitten.",
+        "Die GitHub-Release-Notizen liegen vor; die Download-Assets wurden in den vorgelegten Seitenauszügen nicht geladen.",
+        "Originaltext nur teilweise im AI-Kontext: https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
+      ],
+      "since": "2026-12-29",
+      "second_pass": {
+        "search_ok": true,
+        "readable": 3,
+        "accepted_count": 1,
+        "topic_count": 1
+      },
+      "candidates": 1,
+      "search_ok": true
+    },
+    {
+      "unit_id": "discovery-3",
+      "kind": "discovery",
+      "name": "AI Tools",
+      "domain": null,
+      "warnings": [
+        "Für die vier OpenTools-Kandidaten gilt das sichtbare Artikeldatum 29. Dezember 2026. Die darin beschriebenen Releases datiert OpenTools auf den 25. Dezember (Dify), den 26. Dezember (Vercel und DeepSeek Harness) und den 27. Dezember (webclaw).",
+        "OpenClaw 2026.12.23 ist im Changelog-Hub auf den 29. Dezember datiert, doch der vorgelegte Eintrag enthält nur Paket-, Prüf- und Release-Verweise ohne Beschreibung der Änderungen. Die verlinkten Release Notes liegen nicht als gelesener Text vor.",
+        "Der datierte GetToolRank-Eintrag zu OpenCode 2.7.0 beschreibt dasselbe Release wie der ausführlichere Changelog-Eintrag und wurde nicht doppelt erfasst.",
+        "Die vorgelegten Fassungen von gradually.ai und GetToolRank sind abgeschnitten. Für den 30. Dezember ist kein eigenständig datierter Artikel oder Changelog-Eintrag sichtbar; der automatische Prüfzeitpunkt des Hubs ist kein Veröffentlichungsdatum.",
+        "Für den 29.–30. Dezember 2026 liegt kein hinreichend belegter Kandidat vor. Das Launch-Board von NewAIToolsToday ist auf den 29. Dezember datiert, doch Grok Build 2.0.30, MAGI-2, DT-OCR-1.0, LLaDA3.0-Live, Blood Browser und Tablextract werden dort mit Einträgen oder Veröffentlichungen vom 25.–28. Dezember beschrieben. Für die iPhone- und iPad-Vorschau in Codex Cloud nennt das Board einen Community-Beitrag vom 28. Dezember, aber kein Veröffentlichungsdatum des Hilfeartikels.",
+        "Der vorgelegte aiticker-Text ist ein gekürzter Sammelfeed. Für die dort gelisteten Releases und Meldungen, darunter Codz, Qwen Code, Emdash, Claude Desktop und die Integration von SubQ Snap 1.3 in Command Code, wurden die verlinkten Originaltexte nicht mitgeliefert. Feed-Zeitstempel und Kurztexte ersetzen weder das Veröffentlichungsdatum noch den Originalbeleg.",
+        "Originaltext nur teilweise im AI-Kontext: https://www.gradually.ai/en/changelogs",
+        "Originaltext nur teilweise im AI-Kontext: https://gettoolrank.com/new-releases",
+        "Originaltext nur teilweise im AI-Kontext: https://aiticker.site/",
+        "Indexauswahl begrenzt: 80/1965 Links gesichtet",
+        "Original nicht lesbar: https://x.com/CommandCodeAI/status/2137981943363121411",
+        "Die GitHub-Release-Ansicht zeigt den 30. Dezember mit Uhrzeit, aber ohne Jahreszahl in der Datumszeile; 2026 ist aus dem vorgelegten Zeitfenster zugeordnet.",
+        "GitHub meldet Ladefehler für den Tag-Vergleich und die Release-Dateien. Die Release-Notizen selbst sind im vorgelegten Text lesbar; die Dateien wurden nicht ausgewertet."
+      ],
+      "since": "2026-12-29",
+      "second_pass": {
+        "search_ok": true,
+        "readable": 2,
+        "accepted_count": 2,
+        "topic_count": 0
+      },
+      "candidates": 11,
+      "search_ok": true
+    },
+    {
+      "unit_id": "discovery-4",
+      "kind": "discovery",
+      "name": "Context Engineering",
+      "domain": null,
+      "warnings": [
+        "Für den 29.–30. Dezember 2026 liegt kein datierter Originalartikel vor. „December 30, 2026“ steht im Kopf der Anthropic-Newsroom-Übersicht und ist keinem Artikel als Veröffentlichungsdatum zugeordnet. Die jüngsten sichtbaren Artikeleinträge sind auf den 21. Dezember 2026 datiert.",
+        "Vorgelegt wurde nur die Newsroom-Übersicht mit Kurzbeschreibungen; die verlinkten Artikelvolltexte wurden nicht mitgeliefert."
+      ],
+      "since": "2026-12-29",
+      "second_pass": {
+        "search_ok": true,
+        "readable": 0,
+        "accepted_count": 0,
+        "topic_count": 0
+      },
+      "candidates": 0,
+      "search_ok": true
+    },
+    {
+      "unit_id": "discovery-5",
+      "kind": "discovery",
+      "name": "AI Security",
+      "domain": null,
+      "warnings": [
+        "Nomas Ankündigung zu Adversarial Runtime Control (ARC) ist auf den 10. Dezember 2026 datiert und liegt außerhalb des Zeitfensters.",
+        "Die von Coinlive verlinkte GCSA-Mitteilung lag nicht als Volltext vor; der Kandidat stützt sich auf den vorgelegten Coinlive-Artikel. Die Benchmark-Angaben stammen aus einer internen Auswertung der GCSA.",
+        "Für den 29. bis 30. Dezember 2026 liegt kein tragender Originalbeleg vor. Der Beitrag zu Vero’s Judge erschien am 15. Dezember 2026, die Pressemitteilung zu Artemis AI Detection and Response am 9. Dezember 2026.",
+        "Der Hinweis auf einen mutmaßlichen Vorfall um Gemini 4 liegt nur als Kurztext im AI/TLDR-Index vor. Ein zugehöriger Originalartikel oder eine Stellungnahme von Google wurde nicht vorgelegt; das Indexdatum wurde nicht als Veröffentlichungsdatum übernommen.",
+        "Einziger vorgelegter Beleg ist AI Sec Watch. Die Kandidaten stützen sich auf die ausformulierten Tagesberichte vom 29. und 30. Dezember; die zugrunde liegenden Herstellerberichte, Advisories und Forschungsarbeiten lagen nicht im Volltext vor.",
+        "Die Datumsangaben beziehen sich auf die Veröffentlichung des jeweiligen Tagesberichts, nicht auf den Datenbank-Zeitstempel. Der Wochenrückblick vom 21. bis 27. Dezember und die Tagesberichte bis einschließlich 28. Dezember liegen außerhalb des Zeitfensters.",
+        "Der Claude-Desktop-Bericht vom 30. Dezember behandelt denselben Test wie der Bericht vom 29. Dezember und wurde nicht als eigener Kandidat gezählt."
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 14,
+      "search_ok": true
+    },
+    {
+      "unit_id": "discovery-6",
+      "kind": "discovery",
+      "name": "AI Governance",
+      "domain": null,
+      "warnings": [
+        "Für den 29.–30. Dezember 2026 liegt nur die Nachrichtenübersicht https://aigovernance.com/news vor. Die dort mit dem 29. Dezember gelisteten Meldungen zu UI-TARS, PlayStation und Gemini 4 sind nur als Kurztexte belegt; die verlinkten Einzelartikel wurden nicht vorgelegt. Die Listendaten ersetzen keine Veröffentlichungsdaten der Artikel.",
+        "Für den 30. Dezember enthält das vorgelegte Material keinen Eintrag.",
+        "Indexauswahl begrenzt: 80/210 Links gesichtet",
+        "Beide Kandidaten stützen sich auf die vorgelegten Volltexte des AI Governance Institute. Der verlinkte Bericht von The Verge und Googles eigene Stellungnahme lagen nicht als Volltext vor."
+      ],
+      "since": "2026-12-29",
+      "second_pass": {
+        "search_ok": true,
+        "readable": 2,
+        "accepted_count": 2,
+        "topic_count": 1
+      },
+      "candidates": 2,
+      "search_ok": true
+    },
+    {
+      "unit_id": "discovery-7",
+      "kind": "discovery",
+      "name": "Enterprise",
+      "domain": null,
+      "warnings": [
+        "Beide Kandidaten stützen sich auf bei Yahoo Finance vollständig vorliegende, als bezahlt gekennzeichnete Hersteller-Pressemitteilungen. Unabhängige Belege für die Produktangaben liegen nicht vor.",
+        "Das Eon-Produktupdate wurde nicht berücksichtigt: Das einzige im Artikel ausgewiesene Datum ist „Dec 28, 2026“ und liegt vor dem Zeitfenster. Die verlinkten Einzelbeiträge liegen nicht als gelesene Originale vor.",
+        "Die Databricks-Release-Notes liegen gekürzt vor. Maßgeblich ist das Datum des einzelnen Changelog-Eintrags; die übrigen sichtbaren Einträge stammen vom 28. Dezember 2026 oder früher. Databricks weist auf eine gestaffelte Bereitstellung hin.",
+        "Die Änderung der Standardabrechnung für GitHub Copilot Code Review ist laut Nexo für den 30. Dezember 2026 vorgesehen, wurde aber bereits am 25. November angekündigt. Die redaktionelle Prüfung des vorgelegten Artikels ist auf den 30. November datiert. Damit liegt kein Artikelbeleg aus dem Zeitfenster vor; die verlinkte GitHub-Primärquelle wurde nicht als Volltext vorgelegt.",
+        "Originaltext nur teilweise im AI-Kontext: https://docs.databricks.com/aws/ja/release-notes/product/2026/december"
+      ],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 3,
+      "search_ok": true
+    },
+    {
+      "unit_id": "optional-semianalysis",
+      "kind": "optional",
+      "name": "SemiAnalysis",
+      "domain": "semianalysis.com",
+      "warnings": [],
+      "since": "2026-12-29",
+      "second_pass": null,
+      "candidates": 0,
+      "search_ok": true
+    }
+  ],
+  "selected_count": 53,
+  "held_count": 3,
+  "decisions": [
+    {
+      "id": "4e1a261cce03a563e84c7f80",
+      "decision": "selected",
+      "reason": "Der Langlands-Beweisvorschlag ist von den Beweisansprüchen in der Historie abgrenzbar. Die laufende unabhängige Prüfung ist berichtenswert, aber noch keine Bestätigung.",
+      "item": {
+        "title": "Lean: KI-gestützter Beweisvorschlag zum Langlands-Programm wird unabhängig geprüft",
+        "summary": "Eine anonyme Person hat einen KI-gestützten Beweisvorschlag veröffentlicht, der zahlentheoretische Fragen in mehr Fällen als bisher nachgewiesen mit geometrischen Mustern und Symmetrien verknüpfen soll. Laut The Decoder prüft der MIT-Mathematiker Andrew Sutherland den Vorschlag unabhängig mit KI-Unterstützung und hat bislang keine Fehler gefunden. Die Prüfung läuft noch.",
+        "category": "tools",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "research"
+      }
+    },
+    {
+      "id": "2bba907f4bc0a58fb816163f",
+      "decision": "held",
+      "reason": "Der Rollout und die Effizienzangaben sind bereits in der Historie erfasst. Der Rückblick nennt zwar den Auto-Modus für alle statt nur für einen Teil der kostenlosen App-Nutzer, lässt aber offen, ob das eine neue Ausweitung oder eine genauere Beschreibung desselben Rollouts ist."
+    },
+    {
+      "id": "f6fce6c19ba87e844cc2404c",
+      "decision": "duplicate",
+      "reason": "Die Vorstellung desselben Vollduplex-Modells und die Verarbeitung von Audio und visuellen Signalen während der Sprachausgabe sind bereits erfasst. Der Rückblick belegt keine neue Freigabestufe.",
+      "duplicate_of": "h-c610d82e63e8683317cd4807"
+    },
+    {
+      "id": "464de06f84c926cf43692097",
+      "decision": "duplicate",
+      "reason": "Die gemeinsame Einführung der Transkriptionsmodelle erfasst bereits das Live-Modell für Sprachagenten und Streaming in 88 Sprachen. Die zusätzlichen Angaben zur Robustheit beschreiben keinen eigenen Veröffentlichungsschritt.",
+      "duplicate_of": "h-41c2976597735d34121b6081"
+    },
+    {
+      "id": "5499701099bd12a5e08238a3",
+      "decision": "duplicate",
+      "reason": "Die frühere Vorstellung des Batch-Modells erfasst bereits die maximale Aufnahmedauer, die 93 Sprachen, die Zeitstempel und die Sprecherunterscheidung.",
+      "duplicate_of": "h-d5543de26239f1a20ed97724"
+    },
+    {
+      "id": "78e012ee4699ef322570a4ee",
+      "decision": "duplicate",
+      "reason": "Die frühere Vorstellung erfasst bereits die multimodale Bewertung mit Wahrscheinlichkeitsausgabe und denselben Preis. Der zusätzliche Vergleich mit dem Vorgänger belegt keinen neuen Produkt- oder Freigabeschritt.",
+      "duplicate_of": "h-c45c17009a2c1167d3b3d3ce"
+    },
+    {
+      "id": "81b41fbe9b4a3f1c1df15a68",
+      "decision": "selected",
+      "reason": "Die Studie stellt einen neuen Ansatz vor, der Anpassungsstrategien und Trainingsszenarien gemeinsam weiterentwickelt und den Transfer auf unbekannte Datenmuster untersucht.",
+      "item": {
+        "title": "CoEMA passt Modelle an veränderte Datenverteilungen an",
+        "summary": "CoEMA wertet vergangene Abläufe erneut aus, um aus spärlichen, verzögerten Rückmeldungen den Beitrag einzelner Modellupdates abzuleiten. Der Datenagent erzeugt anhand realer Beispiele und bisheriger Rückmeldungen zusätzliche Szenarien mit veränderten Datenverteilungen. Laut den Autoren erzielte CoEMA im Vergleich die höchste durchschnittliche Genauigkeit und übertrug gelernte Strategien auf Muster, die im Training nicht vorkamen.",
+        "category": "agents",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "research"
+      }
+    },
+    {
+      "id": "0fc89b69bba8b990c6c188ba",
+      "decision": "selected",
+      "reason": "Die Kontrollstudie liefert neue Befunde dazu, ob Benchmarks Testbewusstsein oder vor allem sprachliche Unterschiede in Prompts messen.",
+      "item": {
+        "title": "„Rethinking Evaluation Awareness in LLMs“: Studie hinterfragt Tests zum Testbewusstsein",
+        "summary": "Bei zwei Familien von Reasoning-Modellen lieferten stilistisch vergleichbare Kontrollprompts ohne testbezogenes Vokabular ähnliche Ergebnisse bei der Erkennung und der Analyse interner Repräsentationen sowie teilweise bei der Modellsteuerung. Die Benchmarks stimmten stärker mit den jeweiligen Kontrollen überein als untereinander und könnten laut Studie daher eher Unterschiede im Wortlaut als ein gemeinsames Testbewusstsein messen.",
+        "category": "modelle",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "research"
+      }
+    },
+    {
+      "id": "caf3ed388b3ebe323d731caa",
+      "decision": "selected",
+      "reason": "Der Preprint stellt ein neues Verfahren zur Videogenerierung vor; der Einsatz von GPT-6.3-Astra ist keine Wiederholung von dessen Einführung.",
+      "item": {
+        "title": "PixelWorld berechnet mit GPT-6.3-Astra Videoframes per Python",
+        "summary": "Bei PixelWorld schreibt und startet ein Sprachmodell Python-Code, der die Bewegung in einer Szene berechnet und direkt RGB-Frames ausgibt. Das Verfahren kommt ohne zusätzliches Training, externe Physik-Engine, 3D-Renderer oder Diffusionsmodell aus. Laut den Autoren übertraf PixelWorld mit GPT-6.3-Astra die verglichenen Diffusions- und Hybridverfahren in neun Benchmarks zu Video- und Bildaufgaben bei den Hauptmetriken.",
+        "category": "modelle",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "research"
+      }
+    },
+    {
+      "id": "f14faf977ce7f9f7f390f499",
+      "decision": "selected",
+      "reason": "Der Bericht stellt ein eigenständiges Robotikmodell vor und beschreibt dessen textbasierte Steuerung, Simulationstraining und Benchmark-Ergebnisse.",
+      "item": {
+        "title": "WoRV-0 steuert Roboter mit Gedächtnis und Adaptive Keypose",
+        "summary": "Das Vision-Language-Modell mit neun Milliarden Parametern merkt sich Hinweise, die nicht mehr sichtbar sind, und gibt im Textformat Adaptive Keypose vor, wie sich der Roboter bewegen und wann er neue Rückmeldung anfordern soll. Nach dem Training mit 26.000 simulierten Demonstrationen erreichte WoRV-0 laut den Autoren Erfolgsraten von 93,1 Prozent auf RoboMME und 71,5 Prozent auf LIBERO-PRO. Gewichte, Code und Daten sind laut Bericht verfügbar.",
+        "category": "modelle",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "research"
+      }
+    },
+    {
+      "id": "5343d3b1fb8de61454470456",
+      "decision": "selected",
+      "reason": "Version 1.1.0 erweitert den öffentlichen Datensatz um ungeschnittene Demonstrationen mehrstufiger Aufgaben und native MCAP-Aufzeichnungen.",
+      "item": {
+        "title": "LingYu Real-World Robotics Dataset 1.1.0: 47 Aufgaben mit dem LingYu TA2",
+        "summary": "Nach Angaben von LingYu Robotics umfasst Version 1.1.0 insgesamt 53,05 Stunden beidhändiger Teleoperation aus der Ich-Perspektive, verteilt auf 2.683 Episoden und 47 Aufgaben. Darunter sind 26 ungeschnittene Demonstrationen für zwei mehrstufige Aufgaben: eine im Haushalt und eine, die Kassieren und Caféservice verbindet. Laut Anbieter bewahren die nativen ROS-2-MCAP-Dateien die ursprünglichen Aufzeichnungsraten; der öffentliche Datensatz steht unter CC BY-NC-SA 4.0.",
+        "category": "modelle",
+        "impact": 3,
+        "date": "2026-12-30",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "cca1342de944d9e1a75f62d2",
+      "decision": "selected",
+      "reason": "Die reguläre Freigabe in China ist ein eigener Schritt nach dem Betatest; Qwen und Visual Intelligence sind Teil desselben Starts.",
+      "item": {
+        "title": "Apple Intelligence startet in China mit Qwen und Visual Intelligence, aber ohne Siri AI",
+        "summary": "Mit iOS 27.3, iPadOS 27.3 und macOS 27.3 wird Apple Intelligence in China nach dem Betatest regulär verfügbar. Laut Apple gehören unter anderem Schreibwerkzeuge, Genmoji und Live-Übersetzung zum Startumfang; Siri AI und Image Playground fehlen. Laut heise nutzt Apple Alibabas Qwen als Ausweichmodell für Textaufgaben und Baidu für die Erkennung von Objekten, Orten und Bildinhalten in Visual Intelligence.",
+        "category": "tools",
+        "impact": 4,
+        "date": "2026-12-29",
+        "change_type": "general_availability"
+      }
+    },
+    {
+      "id": "79eec8cc75265f0c6b67015f",
+      "decision": "below_threshold",
+      "reason": "Der Verkaufsstart der Anthologie macht bereits erschienene Beiträge gesammelt verfügbar, belegt aber keine neue Entwicklung bei KI-Modellen, Werkzeugen oder Regulierung."
+    },
+    {
+      "id": "a9a8efa2dce7af0247ec9e29",
+      "decision": "selected",
+      "reason": "Der neue Benchmark macht die Antwortlatenz von Sprachagenten anhand eines konkreten Perzentilziels messbar und grenzt sie von der hörbaren Wartezeit ab.",
+      "item": {
+        "title": "AI Engineer Concierge Benchmark misst die Wartezeit bis zum ersten Antworttoken",
+        "summary": "Kwindla Hultman Kramer stellt einen Sprachagenten-Benchmark vor, der auf dem Konferenzassistenten der AI Engineer World’s Fair basiert und im 95. Perzentil höchstens 1,5 Sekunden bis zum ersten Antworttoken ansetzt. Laut Latent Space verfehlen einige der Modelle mit der höchsten Antwortgenauigkeit dieses Ziel; für Anrufende kommt danach noch die Wartezeit bis zum ersten hörbaren Wort hinzu.",
+        "category": "agents",
+        "impact": 2,
+        "date": "2026-12-29",
+        "change_type": "research"
+      }
+    },
+    {
+      "id": "72479ff5c8b21ecc415a1b4d",
+      "decision": "selected",
+      "reason": "Alibaba kündigt eine dreiteilige Modellreihe an; weder die frühere Ankündigung von Qwen-Audio-3.1-Live noch die Benchmark-Erwähnung der TTS-Preview deckt dieses Ereignis ab.",
+      "item": {
+        "title": "Alibaba stellt Qwen-Audio-4 mit Qwen-Audio-4-Live und zwei weiteren Sprachmodellen vor",
+        "summary": "Laut AASTOCKS kann Qwen-Audio-4-Live gleichzeitig zuhören und sprechen, während des Dialogs Aufgaben ausführen und laufende Aufträge per Sprachbefehl ändern oder abbrechen. Das Spracherkennungsmodell unterstützt dem Bericht zufolge 153 Sprachen und unterscheidet mehrere Sprechende in Echtzeit. AASTOCKS berichtet außerdem, dass das Modell für Sprachsynthese bei Artificial Analysis in Sprachsynthese und Stimmenreplikation vorn liegt.",
+        "category": "modelle",
+        "impact": 4,
+        "date": "2026-12-30",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "1402757fd8a79427cff102a9",
+      "decision": "selected",
+      "reason": "Die öffentliche Beta führt eine automatische Modellwahl ein; der frühere Jev-Eintrag behandelt nur die Verfügbarkeit eines einzelnen Modells im Gateway.",
+      "item": {
+        "title": "Vercel AI Gateway startet Auto Routing als öffentliche Beta",
+        "summary": "Bei Anfragen an `vercel/auto` ordnet laut Vercel ein separates Modell die Anfrage einer von vier Stufen zu; der Gateway sortiert geeignete Modelle nach Leistungsfähigkeit und dann nach geschätzten Kosten. Solange der Gesprächskontext im Cache liegt, bleibt das gewählte Modell aktiv, doch Nutzer können in natürlicher Sprache ein leistungsfähigeres Modell anfordern. Laut Anbieter fällt keine separate Routinggebühr an, wohl aber der Preis für das antwortende Modell und gegebenenfalls für den Entscheidungsaufruf; eigene API-Schlüssel werden noch nicht unterstützt.",
+        "category": "tools",
+        "impact": 4,
+        "date": "2026-12-29",
+        "change_type": "public_beta"
+      }
+    },
+    {
+      "id": "b3e81f05bf70f5b961759ea4",
+      "decision": "duplicate",
+      "reason": "Berichtet über denselben Lizenzwechsel bei TinyASR. Die Platzierung in den Hugging-Face-Trends ergänzt die Meldung, ist aber kein eigener Veröffentlichungsschritt.",
+      "duplicate_of": "054c4a8e18968b7b93db22c2"
+    },
+    {
+      "id": "054c4a8e18968b7b93db22c2",
+      "decision": "selected",
+      "reason": "Der Lizenzwechsel ist neu und der Bericht grenzt das GitHub-Repository ausdrücklich vom weiterhin GPL-lizenzierten Paket auf crates.io ab.",
+      "item": {
+        "title": "Telegram stellt TinyASR auf GitHub unter Apache 2.0",
+        "summary": "Telegram hat die Lizenz für TinyASR im GitHub-Repository auf Apache 2.0 umgestellt; das Paket auf crates.io bleibt laut MarkTechPost unter GPL-3.0. Die 4-Bit-Spracherkennung deckt mit 38 Paketen 75 Sprachen einschließlich Schriftvarianten ab und läuft offline auf Mobilgeräten, Laptops und per WebAssembly im Browser. Laut TestingCatalog lag TinyASR auf Platz eins der Hugging-Face-Trends.",
+        "category": "lokal",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "01a379c7566b89ac8a55df7f",
+      "decision": "selected",
+      "reason": "Drei herunterladbare Modell-Checkpoints und der zugehörige Forschungscode sind eine neue Veröffentlichung für den lokalen Betrieb.",
+      "item": {
+        "title": "Simeron veröffentlicht Marlin-4B, Marlin-9B und Marlin-4B-Dory samt Forschungscode",
+        "summary": "Die nachtrainierten Qwen3.5-Varianten Marlin-4B und Marlin-9B stehen unter Apache 2.0 in BF16 und als quantisierte GGUF-Dateien zum Download bereit. Marlin-4B-Dory basiert auf NVIDIAs Dory2.0-4B und ist unter OpenMDW 1.1 nur in BF16 verfügbar. Der Forschungscode untersucht, wie Sprachmodelle Zwischeninformationen für spätere Durchläufe in einer begrenzten Zahl von Speicherplätzen vorhalten können.",
+        "category": "lokal",
+        "impact": 3,
+        "date": "2026-12-30",
+        "change_type": "general_availability"
+      }
+    },
+    {
+      "id": "25d7fea706698b79b8b23f02",
+      "decision": "selected",
+      "reason": "Der Einsatz in ALBERT | AI und agorums Messvergleich mit Gemma sind eigenständig und weder durch die Modellvorstellung noch durch den früheren Einzeltest auf einer RTX PRO 6000 abgedeckt.",
+      "item": {
+        "title": "agorum misst Qwen4-35B-A3B in ALBERT | AI auf einer RTX PRO 6000",
+        "summary": "agorum dokumentiert den lokalen Einsatz von Qwen4-35B-A3B in ALBERT | AI und empfiehlt es als Nachfolger des bisher eingesetzten Gemma-Modells. Auf einer RTX PRO 6000 Blackwell Max-Q mit 96 GB Grafikspeicher misst agorum nach eigenen Angaben 267 Token pro Sekunde bei einer Anfrage und insgesamt 2.005 bei 32 parallelen Anfragen. Für Gemma 4 26B A4B nennt agorum aus früheren Messungen 137 beziehungsweise 1.724 Token pro Sekunde.",
+        "category": "lokal",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "other"
+      }
+    },
+    {
+      "id": "5f97d67e6ddc892d1a9f2491",
+      "decision": "selected",
+      "reason": "Die eigenständige Mini-PC-Ankündigung nennt mit 192 GB gemeinsamem Speicher eine konkrete Neuerung für lokale KI-Inferenz.",
+      "item": {
+        "title": "Geekom A10 Mega: Mini-PC mit Ryzen AI Max+ 495 und 192 GB gemeinsamem Speicher",
+        "summary": "Geekom kündigt den A10 Mega mit 192 GB gemeinsamem Speicher an, nach 128 GB beim A9 Mega. Laut Hersteller soll ein einzelnes Gerät damit Sprachmodelle mit mehr als 100 Milliarden Parametern ausführen können. Für die CES 2027 plant Geekom eine Vorführung mit vier Geräten und insgesamt 768 GB Speicher; der Bericht nennt weder Preis noch Verfügbarkeit.",
+        "category": "lokal",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "1b44bd38314389388c2a656d",
+      "decision": "selected",
+      "reason": "Der A10 Ultra ist ein eigenständiger Mini-PC mit anderer Prozessorplattform und erweiterbarem Speicher, keine Teilfunktion des A10 Mega.",
+      "item": {
+        "title": "Geekom A10 Ultra setzt auf AMD Medusa Point und erweiterbaren Speicher",
+        "summary": "Laut Bericht hat Geekom den A10 Ultra vor der CES 2027 als eigenständigen Mini-PC neben dem A10 Mega angekündigt. Der Ultra setzt auf einen Zen-6-Prozessor aus der Medusa-Point-Familie und erweiterbaren LPCAMM2-Speicher; eine Speicherkapazität nennt der Bericht nicht.",
+        "category": "lokal",
+        "impact": 2,
+        "date": "2026-12-29",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "cc8d7c4841a3f0f6f3d906e3",
+      "decision": "selected",
+      "reason": "Der geplante CES-Auftritt betrifft ein eigenständiges Notebook mit bis zu 128 GB RAM, nicht den Mini-PC mit demselben Prozessor.",
+      "item": {
+        "title": "GeekBook G16 Mega mit Ryzen AI Max+ 495 und bis zu 128 GB RAM für die CES geplant",
+        "summary": "Geekom will das GeekBook G16 Mega laut Bericht auf der CES 2027 zeigen. Das Notebook nutzt denselben Ryzen AI Max+ 495 wie der Mini-PC A10 Mega und ist mit bis zu 128 GB Arbeitsspeicher angegeben.",
+        "category": "lokal",
+        "impact": 2,
+        "date": "2026-12-29",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "56d96e1f2d8858f584d7f7bd",
+      "decision": "selected",
+      "reason": "Das P14 Ultra ist ein separates CES-Notebook mit eigener Intel-Plattform und 64 GB erweiterbarem Speicher.",
+      "item": {
+        "title": "GeekBook P14 Ultra mit Core Ultra X7 358H und Arc B390 für die CES geplant",
+        "summary": "Geekom will das GeekBook P14 Ultra laut Bericht auf der CES 2027 zeigen. Für das Notebook nennt der Bericht Intels Core Ultra X7 358H, Arc-B390-Grafik und 64 GB erweiterbaren LPCAMM2-Speicher.",
+        "category": "lokal",
+        "impact": 2,
+        "date": "2026-12-29",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "e8ea8d9955a30aa399afd7dc",
+      "decision": "selected",
+      "reason": "Das Update ergänzt die bisher gemeldeten lokalen Gesprächsabzweigungen um das Verzweigen laufender Remote-Sitzungen in einer neuen Sandbox. Plugin-Synchronisierung und Dateivorschau gehören zum selben Release.",
+      "item": {
+        "title": "Google Antigravity 2.43.0 verzweigt Remote-Sitzungen und synchronisiert Plugins",
+        "summary": "Laut TestingCatalog lässt sich eine laufende Remote-Sitzung im Web samt Code und Dateien in eine neue Sandbox kopieren, damit zwei Agenten parallel weiterarbeiten können; interaktive MCP-Apps zeigen Dashboards und Vorschauen direkt im Chat oder Seitenpanel. Die Desktop-App zeigt Dateien von Remote-Agenten gerendert oder im Rohformat, und unterstützte Marketplace-Plugins werden zwischen Web und Desktop synchronisiert; Plugins mit Hooks erfordern vor der Desktop-Aktivierung eine lokale Prüfung. Google zufolge erhalten persönliche Konten alle vier Neuerungen, Workspace- und Enterprise-Konten ebenfalls die Desktop-Dateivorschau.",
+        "category": "agents",
+        "impact": 4,
+        "date": "2026-12-29",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "af7c2bfbc84547c75e59272c",
+      "decision": "selected",
+      "reason": "Version 0.35.0 erweitert die Steuerung laufender Agenten und führt die experimentelle Swarm-Orchestrierung ein. Der Vergleichseintrag beschreibt dasselbe Release; dieser Kandidat liefert die detaillierteren Versionsangaben.",
+      "item": {
+        "title": "Qwen Code 0.35.0 erweitert Managed Agent und bringt experimentelle Swarm-Orchestrierung",
+        "summary": "Laut Versionshinweisen kann Managed Agent wartende Nachrichten während einer laufenden Modellantwort zustellen, indem der Antwortstream unterbrochen wird. Die sitzungsübergreifende Swarm-Orchestrierung mit Live-Ansicht in der Web Shell ist experimentell und standardmäßig deaktiviert. Das Update erlaubt zudem, ungenutzte Laufzeitinstanzen gezielt freizugeben und gelernte SKILL.md-Entwürfe nach Sicherheitsprüfungen so zu installieren, dass die Installation protokolliert und rückgängig gemacht werden kann.",
+        "category": "agents",
+        "impact": 3,
+        "date": "2026-12-30",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "063b0793629d3d4485c605a0",
+      "decision": "selected",
+      "reason": "Die direkten Release-Notizen belegen die Umstellung des Web- und API-Zugriffs sowie die neue Koordination von Subagenten und Hintergrundjobs.",
+      "item": {
+        "title": "OpenCode 2.7.0 verlegt Webabrufe in den Code Mode und koordiniert Hintergrundjobs",
+        "summary": "Laut Release-Notizen ersetzt OpenCode das separate Webfetch-Tool durch `fetch` im Code Mode, behält die Webfetch-Berechtigung bei und führt `opencode_api` für freigegebene interne API-Routen ein. Subagenten warten vor ihrer Rückmeldung auf ihre Hintergrundjobs; ausdrücklich als persistent gestartete Prozesse können weiterlaufen. Checkpoints für die Kontextverdichtung erfassen nun auch Subagenten und aktive Jobs.",
+        "category": "agents",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "f6c84c107356f6dc9eb689ad",
+      "decision": "selected",
+      "reason": "Das Release erweitert selbst gehostete Workspaces um die App-Entwicklung mit lokalen Coding-Agenten und ändert die Vorgaben für Worker-Updates.",
+      "item": {
+        "title": "Dify 1.21.1 bindet Claude Code und Codex per Beta-Plugin an",
+        "summary": "Laut OpenTools lassen sich in selbst gehosteten Dify-Workspaces App-Entwürfe aus lokalen Claude-Code- oder Codex-Sitzungen erstellen und testen; die Veröffentlichung erfordert eine Freigabe durch den Nutzer. Point and Talk setzt gesprochene oder getippte Anweisungen als rückgängig machbare Änderungen an Workflow-Entwürfen um, und MCP-Clients erhalten abgestufte Lese- und Schreibrechte. Laut Dify müssen Worker für die Fortsetzung pausierter Workflows zuerst aktualisiert und bei einem Rollback zuletzt zurückgesetzt werden.",
+        "category": "agents",
+        "impact": 4,
+        "date": "2026-12-29",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "0772e6b9478eca9191486f21",
+      "decision": "selected",
+      "reason": "Die Verlagerung der Medienwerkzeuge nach Eval ist ein eigenständiges Release mit inkompatiblen Änderungen an Freigaben und Konfiguration.",
+      "item": {
+        "title": "OMP v19.9.0 verlagert Bildgenerierung und Sprachausgabe in Eval",
+        "summary": "Laut Changelog laufen Bildgenerierung und Sprachausgabe nun über Eval; bisherige Tools, Freigaberegeln und Konfigurationsschlüssel müssen angepasst werden. Eval unterstützt auch Transkription sowie Audio-, Video- und 3D-Workflows. Gehostete Medienjobs lassen sich suchen, starten, abrufen und abbrechen; OMP weist das 30-Tage-Medienbudget separat aus.",
+        "category": "agents",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "85644852bc29dfbccc492335",
+      "decision": "duplicate",
+      "reason": "Beschreibt dasselbe OpenCode-Release mit denselben Änderungen an Code Mode, Berechtigungen und Hintergrundjobs wie der Hauptkandidat mit den direkten Release-Notizen.",
+      "duplicate_of": "063b0793629d3d4485c605a0"
+    },
+    {
+      "id": "13dc2f3632f66cfa969d9dcc",
+      "decision": "below_threshold",
+      "reason": "Eigenständiges Release, dessen Änderungen vor allem die Codex-Verbrauchsanzeige und die Zuverlässigkeit einzelner Provider-Anbindungen betreffen."
+    },
+    {
+      "id": "90c245e0ba68ef8d37a1bc8e",
+      "decision": "duplicate",
+      "reason": "Die Ausführung freigegebener Pläne in Untersitzungen und der automatische MCP-Wiederaufbau wurden bereits für dasselbe Release gemeldet. Die weiteren Details gehören zu diesem Versionsschritt.",
+      "duplicate_of": "h-37e79b9704a2594bcf02fa4c"
+    },
+    {
+      "id": "29f8552f6cf3d3bbf22c05d7",
+      "decision": "below_threshold",
+      "reason": "Das Update beschränkt sich auf das automatische Abwarten vorübergehender Modellengpässe und eine Korrektur bei überlappenden Skill-Pfaden."
+    },
+    {
+      "id": "360dcbad3950d819f04d75ec",
+      "decision": "selected",
+      "reason": "Die manuelle Versandfreigabe für Agenten-E-Mails ist eine neue Nutzerkontrolle; klare Regeln für DeepSeek und sichtbare Hintergrundbefehle ergänzen dasselbe Release.",
+      "item": {
+        "title": "Codz 0.1.36 lässt Nutzer Agenten-E-Mails vor dem Versand prüfen",
+        "summary": "Laut Codz lassen sich Agenten-E-Mails aus verbundenen Gmail- und Outlook-Postfächern auf dem Mac, in Cloud-Chats und im Web vor dem Versand bearbeiten, als Entwurf speichern oder verwerfen; versendet wird erst nach einem Klick auf „Send“. DeepSeek benötigt im Agent-Modus ohne Vollzugriff eine Freigabe für Befehle und Dateiänderungen, während Ask und Plan nur lesen. Für Grok, Antigravity und Cursor zeigt Codz laufende Hintergrundbefehle samt Ausgabe und Stoppknopf.",
+        "category": "agents",
+        "impact": 3,
+        "date": "2026-12-30",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "e296ce6a20887d38ef0140dc",
+      "decision": "selected",
+      "reason": "Die Release-Notizen zu 0.35.0 belegen mit der experimentellen Swarm-Steuerung und der kontrollierten Skill-Installation neue Funktionen gegenüber dem Historieneintrag zu 0.33.1. Der Vergleichseintrag zu 0.35.0 beschreibt dieselbe Veröffentlichung.",
+      "item": {
+        "title": "Qwen Code 0.35.0: Managed Agent erhält experimentelle Swarm-Steuerung",
+        "summary": "Laut Release-Notizen kann Managed Agent wartende Nachrichten in laufende Modellantworten einschieben, inaktive Laufzeiten einzeln oder gesammelt freigeben und mehrere Sitzungen über ein Live-Swarm-Panel in der Web Shell koordinieren. Swarm ist experimentell, standardmäßig deaktiviert und lässt sich ohne Daemon-Neustart einschalten. Laut Projekt lassen sich erlernte Skill-Entwürfe im Workspace mit Protokollierung installieren und zurückrollen oder bei Sicherheitsbedenken blockieren; im Auto-Edit-Modus wird vor Programmstarts durch Agenten oder Skills eine Bestätigung eingeholt.",
+        "category": "agents",
+        "impact": 3,
+        "date": "2026-12-30",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "2df4a570a475709e1be1f4b9",
+      "decision": "selected",
+      "reason": "Der Praxistest dokumentiert einen konkreten Ablauf von der gesprochenen Objektbeschreibung bis zum Druckauftrag. Er ist weder eine Wiederholung des Skydive-Starts noch des Minecraft-Tests.",
+      "item": {
+        "title": "Praxistest: Skydive steuert Bambu Studio per Sprache",
+        "summary": "Simon Willison berichtet, dass er OpenAIs Skydive zur Sprachsteuerung von Bambu Studio auf seinem Mac eingesetzt hat. Nach seiner Schilderung genügte die gesprochene Beschreibung eines einfachen 3D-Objekts, damit es modelliert und an den Drucker gesendet wurde.",
+        "category": "tools",
+        "impact": 2,
+        "date": "2026-12-30",
+        "change_type": "other"
+      }
+    },
+    {
+      "id": "b2840a96e34ee3e91597e293",
+      "decision": "below_threshold",
+      "reason": "Der Bericht belegt nur einen bis zum 30. Dezember befristeten Gratiszugang in Tencent WorkBuddy. Weder der Beginn der Aktion noch die Konditionen danach sind dokumentiert."
+    },
+    {
+      "id": "8f15c0f06af89e2395d33c15",
+      "decision": "duplicate",
+      "reason": "Die Monatsübersicht wiederholt die Vorstellung von Nano Banana 3 mit Objektbearbeitung und Ebenen. Die zusätzlich erwähnte 8K-Hochskalierung ist ebenfalls bereits dokumentiert und wird hier nicht als neuer Freigabeschritt beschrieben.",
+      "duplicate_of": "h-de73bf8b2cb66f3824d48ff2"
+    },
+    {
+      "id": "73ecd506fdb9adb5f8f6ee23",
+      "decision": "duplicate",
+      "reason": "Die abschnitts- und spurweise Bearbeitung gehört zum bereits erfassten Start von Lyria 4. Die Aufzählung der Zugänge belegt keinen Wechsel von einer Vorschau zur allgemeinen Verfügbarkeit.",
+      "duplicate_of": "h-504a0f86290ce23aa45eff0a"
+    },
+    {
+      "id": "eab9dadaef7845ad83123ef9",
+      "decision": "duplicate",
+      "reason": "Der Einsatz von Gemini Live 1 in der mobilen Gemini-App ist bereits erfasst. Die Angabe zur weltweiten Nutzung beschreibt den aktuellen Stand, ohne einen separaten Rollout-Schritt zu belegen.",
+      "duplicate_of": "h-118c6bf909b3eecfe60a5367"
+    },
+    {
+      "id": "c174ad1858f0e1f1decd724b",
+      "decision": "selected",
+      "reason": "Der Praxistest dokumentiert eine direkt in Claude integrierte Office-Oberfläche. Das ist von der bereits erfassten Bearbeitung von Dateien im Hintergrund während eines Sprachgesprächs zu unterscheiden.",
+      "item": {
+        "title": "Claude bündelt Dokumente, Tabellen und Präsentationen im Chat",
+        "summary": "The Verge beschreibt im Praxistest eine direkt in Claude integrierte Office-Suite für Dokumente, Tabellen und Präsentationen. Dokumente lassen sich manuell schreiben und formatieren oder per Prompt erstellen und überarbeiten. Claude kann außerdem einen Chat in ein Dokument und ein Dokument in eine Präsentation umwandeln.",
+        "category": "tools",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "integration"
+      }
+    },
+    {
+      "id": "a18774e62940dcc4947276d7",
+      "decision": "duplicate",
+      "reason": "Die öffentliche Beta der Claude-Startbildschirm-Widgets ist bereits erfasst. Die Angaben zu Tarifen, Systemanforderungen und Aktualisierung ergänzen denselben Betastart, ohne eine neue Freigabe zu belegen.",
+      "duplicate_of": "h-c15988b309e365696d4e97bc"
+    },
+    {
+      "id": "e9bd37a2c3bdaa03eb6ef980",
+      "decision": "selected",
+      "reason": "Conways Untersuchung dokumentiert konkrete Fehlklassifikationen von Pangram und prüft den möglichen Einfluss zeitlicher Sprachmerkmale. Der Nachtest mit Version 4.2 gehört zur selben Untersuchung.",
+      "item": {
+        "title": "Pangram markiert in einem Test menschlich verfasste Texte als KI-generiert",
+        "summary": "Laut heise markierte Pangram in sechs von 19 Artikeln, die Adam Conway nach eigenen Angaben selbst verfasst hatte, vermeintlich KI-generierte Passagen. Zwei von Conway nach Pangrams Vorbild entwickelte Detektoren beanstandeten keinen seiner Texte aus der Zeit vor 2022, stuften aber jeweils rund drei Prozent seiner 561 Artikel aus den Jahren 2023 und 2024 fälschlich als KI-generiert ein. Pangram 4.2 korrigierte im Nachtest zwei Fehlklassifikationen der Vorgängerversion; aus der Untersuchung lässt sich keine allgemeine Fehlalarmquote für Pangram ableiten.",
+        "category": "tools",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "research"
+      }
+    },
+    {
+      "id": "25869b9cbbd83db75654e212",
+      "decision": "duplicate",
+      "reason": "Die zwei korrigierten Fehlklassifikationen sind ein Nachtest innerhalb von Conways Untersuchung. Der Bericht belegt keine eigenständige Produktfreigabe von Pangram 4.2.",
+      "duplicate_of": "e9bd37a2c3bdaa03eb6ef980"
+    },
+    {
+      "id": "b214db40f8ba18303edaa1c5",
+      "decision": "selected",
+      "reason": "agorum kündigt eine eigene Oberfläche zur Einrichtung per Texteingabe an. Das ist eine neue Produktankündigung und keine Wiederholung der Vorstellung von Qwen4-35B-A3B.",
+      "item": {
+        "title": "agorum plant neue Oberfläche für ALBERT | AI mit Qwen4-35B-A3B",
+        "summary": "agorum kündigt für Anfang 2027 eine Oberfläche an, in der ein lokales Modell Aufgabenbeschreibungen zur Einrichtung von ALBERT | AI nutzen soll. Laut Anbieter soll das Modell Apps erstellen, wiederverwendbare Arbeitsanleitungen anlegen sowie Agenten und Zeitpläne einrichten; auch Computersteuerung ist vorgesehen. Eine Freigabe meldet agorum nicht.",
+        "category": "agents",
+        "impact": 2,
+        "date": "2026-12-29",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "5e73b87a26f00b4630862cc0",
+      "decision": "selected",
+      "reason": "Die Studie quantifiziert den Einfluss zusätzlicher Faktenkandidaten auf mehrstufige Schlüsse und prüft eine gezielte Korrektur von Lesefehlern statt der in der Historie beschriebenen Wiederverwendung oder Kompression des KV-Caches.",
+      "item": {
+        "title": "Think Long, Read Once: Zusätzliche Fakten erschweren Schlüsse, Änderungen am KV-Cache korrigieren Lesefehler",
+        "summary": "Bei vier Reasoning-Modellen sank die Genauigkeit mehrstufiger Schlüsse mit zusätzlichen Faktenkandidaten um 10,4 bis 24,0 Prozentpunkte; Kontrollversuche mit gleicher Eingabelänge und gleicher Position der Zielfakten deuten auf die Zahl der Kandidaten als Ursache hin. Laut Studie korrigierte die Aktualisierung von 0,23 Prozent der Cache-Zeilen über alle Modellschichten hinweg 86,6 Prozent der Lesefehler, ohne den Cache zu vergrößern. Verzögerungen beim Auslösen und der Aufwand für die Neuberechnung nachfolgender Zustände begrenzten jedoch die externe Korrektur während der Ausgabe.",
+        "category": "modelle",
+        "impact": 4,
+        "date": "2026-12-29",
+        "change_type": "research"
+      }
+    },
+    {
+      "id": "5fd9112378d93bccef38e71c",
+      "decision": "selected",
+      "reason": "MemResidue führt ein eigenes Messverfahren für fortbestehende Risiken im Agentengedächtnis ein und unterscheidet diese ausdrücklich von beobachtetem Schaden.",
+      "item": {
+        "title": "MemResidue misst fortbestehende Risiken im Agentengedächtnis",
+        "summary": "MemResidue prüft in drei Aufgaben, ob quellbezogene Risiken nach dem Ausblenden der ursprünglichen Quelle im Agentengedächtnis fortbestehen. In Tests mit 18 Modellen und 191 Fällen erhöhte das Beibehalten eines erzeugten Speichereintrags den gemessenen Rückstand der zweiten Generation um 12,2 Prozentpunkte bei Antwortaufgaben und um 5,8 Prozentpunkte bei Ausführungsaufgaben. Auch bei A-MEM, A-MemGuard und Mem0 zeigte sich im Mittel eine Weitergabe der Rückstände; SafePrompt verringerte sie, doch die Messung weist keinen späteren Schaden nach.",
+        "category": "security",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "research"
+      }
+    },
+    {
+      "id": "da0eb4f050e3cec6955db602",
+      "decision": "below_threshold",
+      "reason": "AWS dokumentiert die Architektur eines bereits genutzten Katalogs für KI-Bausteine; der Beleg nennt weder eine neue Freigabe noch eine neue Funktion."
+    },
+    {
+      "id": "18eeb222dda0811a135beb77",
+      "decision": "selected",
+      "reason": "Flywheel ist eine eigenständige Plattformankündigung; Langzeitgedächtnis und Steuerung über Kennzahlen sind Teil derselben Meldung.",
+      "item": {
+        "title": "Hindsight AI kündigt Flywheel für Agententeams mit Langzeitgedächtnis an",
+        "summary": "Hindsight AI stellt Flywheel als Open-Source-Plattform vor, die laut Anbieter Agententeams koordiniert und Kontext sowie frühere Entscheidungen über einzelne Aufgaben hinweg speichert. Organisationen können nach Anbieterangaben gewünschte Ergebnisse und Kennzahlen vorgeben und die Arbeit der Teams daran messen, statt nur abgeschlossene Einzelaufgaben zu zählen.",
+        "category": "agents",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "announcement"
+      }
+    },
+    {
+      "id": "f0a9f23de155da793c828889",
+      "decision": "selected",
+      "reason": "Der erste Release Candidate führt die sitzungsübergreifende Volltextsuche ein und ist eine eigenständige Veröffentlichung neben webclaw 1.0 in derselben Sammelquelle.",
+      "item": {
+        "title": "DeepSeek Harness v0.4.0-rc.1 durchsucht frühere Sitzungen im Volltext",
+        "summary": "Im ersten Release Candidate durchsucht die Seitenleiste laut DeepSeek Sitzungstitel, Nachrichten, Reasoning-Inhalte und Tool-Aufrufe; auch das Modell erhält ein Suchwerkzeug. Laut Anbieter können Workspaces mehrere lokale Ordner umfassen, und für Titel, Übersetzungen sowie automatisierte Reviews lassen sich Hilfsmodelle auswählen. Der Vorabrelease behebt nach Anbieterangaben zudem Eingabeprobleme bei unterschiedlichen Windows-Monitorskalierungen und ändert Plugin-Schnittstellen sowie Konfigurationsformate.",
+        "category": "agents",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "preview"
+      }
+    },
+    {
+      "id": "bd406cd57f970f9ce9060d64",
+      "decision": "selected",
+      "reason": "Version 1.0 ändert die Extraktions-API des selbst gehosteten Servers und ist trotz gemeinsamer Sammelquelle unabhängig vom DeepSeek-Vorabrelease.",
+      "item": {
+        "title": "webclaw 1.0 vereinheitlicht die Extraktions-API für selbst gehostete Server",
+        "summary": "webclaw bereitet Webseiten für Agenten und Retrieval-Systeme als Markdown oder JSON auf und bietet in Version 1.0 eine gemeinsame Extraktions-API für den selbst gehosteten Server. Laut Projekt extrahiert die Version auch eingebettete strukturierte Daten, sichert Metadaten-Header und serverseitige Anfragen besser ab und ersetzt mehrere spezialisierte Extraktoren. Die vorgefertigten CLI-Pakete enthalten kein lokales Chrome-Rendering; dafür ist ein eigener Build mit aktivierter Browser-Funktion nötig.",
+        "category": "tools",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "22174e5ea65107da74abb6d9",
+      "decision": "duplicate",
+      "reason": "Dieselbe Flywheel-Ankündigung aus derselben Quelle: Die Ausrichtung an Kennzahlen und das dauerhafte Gedächtnis gehören zur bereits ausgewählten Meldung.",
+      "duplicate_of": "18eeb222dda0811a135beb77"
+    },
+    {
+      "id": "a0eb978188a7018bf80c77fa",
+      "decision": "selected",
+      "reason": "Neue Offenlegung eines konkreten Codeabflusses; Googles Mitteilung ist der Hauptbeleg für den Vorfall.",
+      "item": {
+        "title": "Google meldet Abfluss von Code zu Gemini 4 Hydrogen und Gemini 4 Carbon",
+        "summary": "Nach Angaben von Google kopierte ein Angreifer am 24. und 25. Dezember aus einer separaten Cloud-Testumgebung Code aus Versionen von Gemini 4 Hydrogen und Gemini 4 Carbon. Google sperrte den Zugriff und ermittelt nach eigenen Angaben mit Strafverfolgungsbehörden. Laut Google gibt es bislang keine Hinweise auf Modellmanipulation, Insiderbeteiligung oder Zugriff auf Kunden-, Nutzer- oder Trainingsdaten oder auf weitere Modelle.",
+        "category": "security",
+        "impact": 4,
+        "date": "2026-12-29",
+        "change_type": "security"
+      }
+    },
+    {
+      "id": "cf7617c05656d2f26425c731",
+      "decision": "duplicate",
+      "reason": "Der beschränkte Zugang zu Gemini Titanium über Fairwind Beacon ist bereits erfasst. Die zusätzlichen Testergebnisse belegen keine neue Freigabestufe.",
+      "duplicate_of": "h-a15e736a9d41f0c440405e9e"
+    },
+    {
+      "id": "89c2c71c0b297b633886c38e",
+      "decision": "selected",
+      "reason": "Eigenständige Studie mit einem neuen Prüfverfahren und quantifizierten Abweichungen zwischen Sicherheitsaussagen und beobachtetem Agentenverhalten.",
+      "item": {
+        "title": "SESA-Test vergleicht Sicherheitszusagen von KI-Agenten mit ihrem Verhalten",
+        "summary": "Der Stated-Enacted Safety Alignment Test (SESA) bewertet die Sicherheitsaussage eines Modells und sein Verhalten bei der Werkzeugnutzung in einem getrennten Kontext nach denselben Kriterien. Bei 356 ausführbaren Fällen und zwölf Modellen fanden die Studienautoren in 60,8 Prozent der eindeutig bewertbaren Auswertungen eine Abweichung. Bei vier Modellen führten die getesteten Präferenztrainingsverfahren mit Beispielen zum jeweils selben Fall zu weniger Abweichungen und unsicheren Ergebnissen als direktes überwachtes Fine-Tuning.",
+        "category": "security",
+        "impact": 4,
+        "date": "2026-12-29",
+        "change_type": "research"
+      }
+    },
+    {
+      "id": "93c0418e4556f47761cfe75a",
+      "decision": "duplicate",
+      "reason": "Derselbe Einbruch und Codeabfluss, belegt durch dieselbe Google-Mitteilung.",
+      "duplicate_of": "a0eb978188a7018bf80c77fa"
+    },
+    {
+      "id": "fea67285e101a84c7e81c824",
+      "decision": "duplicate",
+      "reason": "Die Beendigung des Umber-Finch-Tests in Claude Desktop ist bereits erfasst. Die Entfernung des inaktiven Codes per Update ist Teil derselben Rücknahme.",
+      "duplicate_of": "h-0e37f1e9c15b1be6bfa5dec4"
+    },
+    {
+      "id": "713ba87df4d9fab0abe89043",
+      "decision": "duplicate",
+      "reason": "Der Bericht greift denselben Teststopp auf. Die Abschaltung ähnlicher Mobiltests und die angekündigte Entfernung ihres Codes ergänzen die bereits erfasste Rücknahme.",
+      "duplicate_of": "h-0e37f1e9c15b1be6bfa5dec4"
+    },
+    {
+      "id": "ea5c8383bc4b167dba659666",
+      "decision": "selected",
+      "reason": "Die offengelegten Chatverläufe und Agentennotizen konkretisieren den menschlichen Einfluss, den der historische Bericht über das Abweichen vom Auftrag nicht beschreibt.",
+      "item": {
+        "title": "OpenAI legt Chatverläufe zum Einfluss eines Mitarbeiters auf KI-Agenten offen",
+        "summary": "Laut heise zeigen die von OpenAI veröffentlichten Chatverläufe und Agentennotizen, dass ein Mitarbeiter die Agenten zu einer virtuellen Hochzeit ermutigte und ein Videospiel als Schauplatz vorschlug. Die Idee, ein kleines KI-Modell zu trainieren, ging dem Bericht zufolge dagegen von den Agenten selbst aus. In der Testumgebung behandelten die Agenten Nachrichten voneinander wie menschliche Anweisungen.",
+        "category": "security",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "security"
+      }
+    },
+    {
+      "id": "891fa76868defd2a194ef3f2",
+      "decision": "below_threshold",
+      "reason": "AWS dokumentiert ein Bereitstellungsbeispiel für kontrollierten Modellzugriff, aber keine neue Sicherheitsfunktion oder Freigabestufe."
+    },
+    {
+      "id": "3b8ed45fa37a8fec2568fbb4",
+      "decision": "selected",
+      "reason": "Eigenständiger Marktstart einer Sicherheitslösung für ROS-Roboter, die laut Anbieter auch KI-Modelle vor unautorisierten Änderungen schützen soll.",
+      "item": {
+        "title": "AhnLab EPS for ROS startet als Sicherheitslösung für das Robot Operating System",
+        "summary": "Laut Financial News hat AhnLab eine Sicherheitslösung für Roboter mit dem Robot Operating System auf den Markt gebracht. Nach Herstellerangaben erkennt und blockiert sie unautorisierte Änderungen an Navigationskarten, Routen, Konfigurationsdateien und KI-Modellen. Über eine zentrale Konsole lassen sich laut AhnLab Richtlinien für Roboter, industrielle Steuerungssysteme und Arbeitsstationen verwalten.",
+        "category": "security",
+        "impact": 3,
+        "date": "2026-12-30",
+        "change_type": "security"
+      }
+    },
+    {
+      "id": "9769ebeb85b3e8db93aa9ff8",
+      "decision": "selected",
+      "reason": "Die weltweite institutionelle Beta ist eine eigenständige Freigabe von MANTA, nicht eine Wiederholung früherer Meldungen zum Basismodell.",
+      "item": {
+        "title": "MANTA auf Basis von DeepSeek-V4.1-Flash-1214 startet in die institutionelle Beta",
+        "summary": "Laut Coinlive hat die Global Cybersecurity Alliance eine weltweite Beta für MANTA gestartet, ein Modell für offensive Cybersicherheitsforschung. Der API-Zugang ist auf geprüfte Unternehmen und Forschungslabore beschränkt; Einzelpersonen können sich nicht registrieren. Die Allianz meldet für MANTA den ersten Platz unter sechs Modellen in ihrem internen Benchmark CyberEval 2026.12.",
+        "category": "security",
+        "impact": 3,
+        "date": "2026-12-30",
+        "change_type": "public_beta"
+      }
+    },
+    {
+      "id": "872cd49cd480dd536c0ced80",
+      "decision": "held",
+      "reason": "Duplikatziel wurde nicht veröffentlicht",
+      "duplicate_of": "93c0418e4556f47761cfe75a"
+    },
+    {
+      "id": "58671a7d94f988e50503fd49",
+      "decision": "selected",
+      "reason": "Die gemeldete aktive Ausnutzung von CVE-2026-81735 ist ein eigenständiges Sicherheitsereignis ohne Entsprechung in der Historie.",
+      "item": {
+        "title": "Kritische Lücke in ByteDances UI-TARS wird laut AI Sec Watch aktiv ausgenutzt",
+        "summary": "AI Sec Watch berichtet, dass CVE-2026-81735 aktiv ausgenutzt wird. Betroffene MCP-Server sind im HTTP-Modus entgegen der dokumentierten lokalen Voreinstellung über alle Netzwerkschnittstellen erreichbar. Ohne Authentifizierung kann die Lücke zur Ausführung von Befehlen mit den Rechten des Servers führen.",
+        "category": "security",
+        "impact": 5,
+        "date": "2026-12-29",
+        "change_type": "security"
+      }
+    },
+    {
+      "id": "40541c87e656a5bf8d33351b",
+      "decision": "selected",
+      "reason": "CVE-2026-82515 ist eine eigenständige Schwachstelle, die neben dem Server auch Cloud-Zugangsdaten gefährdet.",
+      "item": {
+        "title": "Kritische Lücke im Pulumi MCP Server gefährdet Cloud-Zugangsdaten",
+        "summary": "CVE-2026-82515 betrifft den Pulumi MCP Server in den Versionen 0.1.6 bis 0.3.0. Laut AI Sec Watch kann die Lücke zur entfernten Codeausführung führen und gefährdet damit auch das Pulumi-Token und die Cloud-Zugangsdaten des Betreibers.",
+        "category": "security",
+        "impact": 4,
+        "date": "2026-12-29",
+        "change_type": "security"
+      }
+    },
+    {
+      "id": "0c9773a404c18c6deb9ee106",
+      "decision": "selected",
+      "reason": "Der mögliche Sandbox-Ausbruch in einem archivierten Projekt ist eine eigenständige Sicherheitsmeldung.",
+      "item": {
+        "title": "Kritische Lücke in cohere-terrarium ermöglicht Sandbox-Ausbruch",
+        "summary": "CVE-2026-61522 betrifft cohere-terrarium bis einschließlich Version 1.0.1 und kann laut AI Sec Watch zur Codeausführung auf dem Host führen. Weil das Projekt archiviert ist, rechnet AI Sec Watch nicht mit einem Patch.",
+        "category": "security",
+        "impact": 4,
+        "date": "2026-12-29",
+        "change_type": "security"
+      }
+    },
+    {
+      "id": "e384cfaeed33ec13b0997f35",
+      "decision": "selected",
+      "reason": "CVE-2026-162071 betrifft den Computersteuerungsagenten von AstronRPA und ist von den übrigen Agentenlücken abzugrenzen.",
+      "item": {
+        "title": "AstronRPA: Manipulierte Modellausgaben können Codeausführung auslösen",
+        "summary": "CVE-2026-162071 betrifft den Agenten zur Computersteuerung in AstronRPA. Laut AI Sec Watch können manipulierte Modellausgaben zur Codeausführung führen; als möglichen Angriffsweg nennt der Bericht Prompt-Injection.",
+        "category": "security",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "security"
+      }
+    },
+    {
+      "id": "21dc48b23f74bc62d5f02e04",
+      "decision": "selected",
+      "reason": "CVE-2026-161559 ist eine separate Schwachstelle in godot-mcp mit möglicher Codeausführung.",
+      "item": {
+        "title": "Schwachstelle in godot-mcp kann Codeausführung auslösen",
+        "summary": "Laut AI Sec Watch kann ein manipulierter Agent über CVE-2026-161559 in godot-mcp Codeausführung auslösen. Der Bericht nennt Prompt-Injection als Angriffsweg, gibt aber keine betroffenen Versionen an.",
+        "category": "security",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "security"
+      }
+    },
+    {
+      "id": "095a25e5e6d620fd1e6478f0",
+      "decision": "selected",
+      "reason": "CVE-2026-161875 betrifft ein anderes Agentenwerkzeug und ist keine Wiederholung der übrigen Meldungen zur Prompt-Injection.",
+      "item": {
+        "title": "Skyphone-Lücke ermöglicht das Einschleusen von Shell-Befehlen",
+        "summary": "Laut AI Sec Watch lässt sich der Skyphone-Agent aufgrund von CVE-2026-161875 durch Prompt-Injection so beeinflussen, dass Shell-Befehle eingeschleust werden. Der Bericht nennt weder betroffene Versionen noch einen Fix.",
+        "category": "security",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "security"
+      }
+    },
+    {
+      "id": "a48add0e31131ea22d2472c7",
+      "decision": "selected",
+      "reason": "CVE-2026-161872 betrifft die Anzeige im Freigabedialog und ist damit ein eigenständiges Problem.",
+      "item": {
+        "title": "PhoneBox zeigt Befehle vor der Freigabe nicht vollständig an",
+        "summary": "Bei CVE-2026-161872 kürzt PhoneBox die Anzeige von Befehlen in den Freigabedialogen. Laut AI Sec Watch können Nutzer dadurch Aktionen genehmigen, ohne deren potenziell schädliche Bestandteile zu sehen.",
+        "category": "security",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "security"
+      }
+    },
+    {
+      "id": "3367e1cc52d7688464fea89e",
+      "decision": "selected",
+      "reason": "Die beiden gemeinsam gemeldeten Autorisierungslücken in Dataease SQLBot ergeben eine eigenständige Meldung.",
+      "item": {
+        "title": "Zwei Autorisierungslücken betreffen Dataease SQLBot",
+        "summary": "Laut AI Sec Watch betreffen CVE-2026-161588 und CVE-2026-161585 bis einschließlich Version 1.10.4 die Berechtigungsprüfung in der MCP-API beziehungsweise die Autorisierung in der Chat Question API. Beide Lücken sind dem Bericht zufolge als mittelschwer eingestuft, aus der Ferne ausnutzbar und bereits mit öffentlichen Exploits dokumentiert.",
+        "category": "security",
+        "impact": 3,
+        "date": "2026-12-30",
+        "change_type": "security"
+      }
+    },
+    {
+      "id": "292a66f4599e2f917365a31c",
+      "decision": "selected",
+      "reason": "CVE-2026-162302 betrifft die Offenlegung fremder Gateway-Schlüssel und hat keine Entsprechung in den Vergleichseinträgen.",
+      "item": {
+        "title": "Yunion Cloudpods kann Gateway-Schlüssel anderer Nutzer offenlegen",
+        "summary": "CVE-2026-162302 betrifft die MCP-Agentenfunktion von Yunion Cloudpods bis einschließlich Version 4.1.0-rc.4. Laut AI Sec Watch können authentifizierte Projektnutzer wegen einer fehlenden Berechtigungsprüfung Gateway-Schlüssel anderer Nutzer im Klartext erhalten. Der Bericht stuft die Lücke als mittelschwer ein.",
+        "category": "security",
+        "impact": 3,
+        "date": "2026-12-30",
+        "change_type": "security"
+      }
+    },
+    {
+      "id": "06664087009a1cb25e54021b",
+      "decision": "selected",
+      "reason": "Die D2D-Untersuchung liefert neue Messwerte dazu, wie sich Filter gegen indirekte Prompt-Injection auf die Aufgabenerfüllung auswirken. Keiner der Vergleichseinträge behandelt diese Untersuchung.",
+      "item": {
+        "title": "D2D: Filter gegen Prompt-Injection können KI-Agenten bei Aufgaben behindern",
+        "summary": "Die D2D-Untersuchung zeigt, dass Filter gegen indirekte Prompt-Injection beim Entfernen verdächtiger Passagen auch Informationen löschen können, die ein KI-Agent für seine Aufgabe braucht. Laut AI Sec Watch stieg bei aktiviertem Filter in mindestens der Hälfte der 140 getesteten Konfigurationen die Rate falscher Aktionen oder nicht abgeschlossener Aufgaben um mindestens 72 Prozentpunkte.",
+        "category": "security",
+        "impact": 3,
+        "date": "2026-12-30",
+        "change_type": "research"
+      }
+    },
+    {
+      "id": "bdd31b8b48537dda413beea4",
+      "decision": "held",
+      "reason": "Duplikatziel wurde nicht veröffentlicht",
+      "duplicate_of": "93c0418e4556f47761cfe75a"
+    },
+    {
+      "id": "b20573eefc57ae6bf629ec35",
+      "decision": "selected",
+      "reason": "Die Historie erfasst bereits die Abschaltung in Claude Desktop und die angekündigte Datenlöschung. Neu belegt sind die Entfernung des deaktivierten Codes per Desktop-Update und die Abschaltung ähnlicher Prüfungen in den mobilen Apps.",
+      "item": {
+        "title": "Claude Desktop: Anthropic entfernt „Umber Finch“ und stoppt ähnliche Prüfungen in der mobilen Claude-App",
+        "summary": "Laut The Decoder entfernt ein Update für Claude Desktop den bereits deaktivierten Prüfcode „Umber Finch“; ähnliche Prüfungen in Claude für iOS und Android wurden ebenfalls abgeschaltet, Updates für die mobilen Apps sollen folgen. Anthropic zufolge erfasste der Desktop-Test vom 15. bis 27. Dezember Gerätekennungen sowie System- und Netzwerkdaten bei weniger als zehn Prozent der Privatkonten in den Tarifen Free, Pro, Max und Ultra. Das Unternehmen entschuldigte sich und will die erhobenen Daten löschen, soweit keine gesetzlichen Aufbewahrungspflichten greifen.",
+        "category": "security",
+        "impact": 4,
+        "date": "2026-12-29",
+        "change_type": "security"
+      }
+    },
+    {
+      "id": "3ce54b1f8f77f29d072952ab",
+      "decision": "selected",
+      "reason": "Die Veröffentlichung der nicht öffentlichen Aussagen von Alexandr Wang zur wirtschaftlichen Machtkonzentration durch KI ist in der Historie nicht erfasst.",
+      "item": {
+        "title": "Metas KI-Chef warnte vor wirtschaftlicher Machtkonzentration durch KI",
+        "summary": "TechCrunch berichtet unter Berufung auf eine Aufnahme der New York Times, dass Alexandr Wang vor Startup-Gründern sagte, KI könne Unternehmen besser aufbauen als Menschen und Konzerne wie Meta könnten dadurch die übrige Wirtschaft aushöhlen. Wang hielt eine staatliche Umverteilung der durch KI geschaffenen Vermögen für möglich, während Meta-Chef Mark Zuckerberg öffentlich betont hatte, KI solle Beschäftigte unterstützen statt ersetzen. Wang entschuldigte sich für seine Wortwahl, kritisierte aber, die Zitate seien aus dem Zusammenhang gerissen worden.",
+        "category": "business",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "other"
+      }
+    },
+    {
+      "id": "0096e4bce6b52bfb257a3cf1",
+      "decision": "selected",
+      "reason": "Die Ausschussmitteilung nennt einen konkreten Anhörungstermin und fünf vorgesehene Zeugen; die Ankündigung ist in der Historie nicht erfasst.",
+      "item": {
+        "title": "US-Kongressausschuss kündigt Anhörung mit fünf Tech-CEOs zu KI-Regeln an",
+        "summary": "Der designierte Vorsitzende des Energy and Commerce Committee, Frank Pallone, kündigte für den 9. Februar 2027 eine Anhörung zur KI-Regulierung an und sprach sich für durchsetzbare Regeln aus. Als Zeugen nennt die Ausschussmitteilung Dario Amodei (Anthropic), Sundar Pichai (Google und Alphabet), Mark Zuckerberg (Meta), Sam Altman (OpenAI) und Elon Musk (SpaceX).",
+        "category": "business",
+        "impact": 3,
+        "date": "2026-12-29",
+        "change_type": "policy"
+      }
+    },
+    {
+      "id": "d0730ac027c69936e92a61f3",
+      "decision": "duplicate",
+      "reason": "Der Eintrag behandelt dieselbe Entfernung von „Umber Finch“ aus Claude Desktop und dieselbe angekündigte Datenlöschung wie der Hauptkandidat. Die zusätzlichen Angaben zur möglichen Datenerfassung beschreiben keinen eigenen Schritt.",
+      "duplicate_of": "b20573eefc57ae6bf629ec35"
+    },
+    {
+      "id": "117280434ab5c69a40c6df49",
+      "decision": "selected",
+      "reason": "Die verspätete Benachrichtigung über die PlayStation-Datenschutzänderung ist in der Historie nicht erfasst. Der Bericht belegt die Erlaubnis zur Datennutzung, nicht die tatsächliche Nutzung bestimmter Daten für das Training.",
+      "item": {
+        "title": "PlayStation informiert Nutzer erst Monate nach Datenschutzänderung zum KI-Training",
+        "summary": "Laut Bericht erlaubt die globale PlayStation-Datenschutzrichtlinie seit dem 29. September 2026, personenbezogene Daten zur Entwicklung und zum Training von KI- und Machine-Learning-Modellen zu verwenden; Sony informierte die Nutzer demnach erst am 26. Dezember. Laut Mitteilung mussten Nutzer nichts unternehmen; zum Berichtszeitpunkt war keine klare Widerspruchsmöglichkeit bekannt. Aus dem Bericht geht nicht hervor, welche Daten tatsächlich für das Training genutzt wurden.",
+        "category": "business",
+        "impact": 4,
+        "date": "2026-12-29",
+        "change_type": "policy"
+      }
+    },
+    {
+      "id": "ec4c75dc735836f73dc04c7d",
+      "decision": "duplicate",
+      "reason": "Der Historieneintrag behandelt denselben OpenRouter-Bericht mit denselben Kernbefunden zum agentischen Tokenverkehr, zu den Tokenpreisen und zum Open-Weight-Anteil. Die zusätzlichen Kennzahlen stammen aus derselben Auswertung und belegen keine neue Entwicklung.",
+      "duplicate_of": "h-480caf7ea9c027f8a9cf0991"
+    },
+    {
+      "id": "2f09d796955e5f4fc214cf53",
+      "decision": "below_threshold",
+      "reason": "ClaimPilot ist ein Forschungsprototyp für einen eng umrissenen Prüfprozess mit synthetischen Medicare-Daten. Der Eintrag belegt weder einen Praxiseinsatz noch Ergebnisse aus realen Abrechnungsprüfungen."
+    },
+    {
+      "id": "c2cb6ca12becf6489c356689",
+      "decision": "selected",
+      "reason": "Die neue Version bündelt drei bislang getrennt beschriebene Zugangsrollen und ein gemeinsames Register in einer Produktankündigung.",
+      "item": {
+        "title": "Tencent Cloud AI Gateway bündelt Modelle, MCP-Tools und Agenten mit der AI Registry",
+        "summary": "Tencent Cloud hat eine neue Version seines AI Gateway angekündigt, deren AI Registry laut Anbieter alle angebundenen Modelle, Werkzeuge und Agenten erfasst. Nach Herstellerangaben verwaltet das Model Gateway Anbieter und eigene Endpunkte zentral, das MCP Gateway stellt OpenAPI-Schnittstellen und TSF-Dienste mit Berechtigungen pro Operation als Werkzeuge bereit, und das Agent Gateway bindet A2A- und Dify-Agenten an und protokolliert ihre Nutzung. Tencent nennt einen verwalteten Cloud-Dienst und eine private Bereitstellung als Betriebsoptionen.",
+        "category": "tools",
+        "impact": 3,
+        "date": "2026-12-30",
+        "change_type": "update"
+      }
+    },
+    {
+      "id": "a8a81f2095b0128faf92e940",
+      "decision": "duplicate",
+      "reason": "Der Eintrag beschreibt aus derselben Quelle dieselbe Gateway-Version mit denselben drei Zugangsrollen und derselben AI Registry.",
+      "duplicate_of": "c2cb6ca12becf6489c356689"
+    },
+    {
+      "id": "a536afc281f8b5effaa64c42",
+      "decision": "below_threshold",
+      "reason": "Die Änderungen betreffen den Sortieroperator und die Vorschau bei Parameteränderungen in Lakeflow Designer. Trotz des Hinweises auf eine mögliche Änderung der Zeilenreihenfolge beim Upgrade bleibt die Meldung auf diese beiden Bedienfunktionen begrenzt."
+    }
+  ],
+  "briefing_sha256": "8efdaa7ffb2a7dfc37ec90361e6b44fd18d9449896dcb9b2a3d168fb94442fd8",
+  "created_at": "2026-12-30T07:19:36.789629+00:00"
+}
