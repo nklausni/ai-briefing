@@ -1,9 +1,95 @@
 [
  {
-  "title": "Qwen Code 1.x: Vorabversionen von @qwen-code/qwen-code bieten Engine-Auswahl",
-  "summary": "Laut Qwens Changelog lässt sich in den 1.x-Vorabversionen des npm-Pakets mit `--engine=next|legacy` zwischen zwei Engines wählen. Der Eintrag nennt keine stabile Freigabe von Qwen Code 1.x.",
+  "title": "Tots-97M-Base erscheint nach Training auf einem einzelnen NVIDIA DGX Spark",
+  "summary": "TOTS-SLM stellt ein Basismodell mit rund 97 Millionen Parametern und einem Kontextfenster von 2.048 Tokens bereit. Nach Angaben der Autoren trainierten sie das Modell von Grund auf mit rund 665 Millionen Tokens aus Cosmopedia und Ultra-FineWeb und prüften es auf sechs Benchmarks ohne Lösungsbeispiele.",
+  "topic_id": "lokale-llms",
+  "topic": "Lokale LLMs",
+  "date": "2027-01-02",
+  "sources": [
+   {
+    "label": "huggingface.co",
+    "url": "https://huggingface.co/blog/TOTS-SLM/tots-97m-from-scratch"
+   }
+  ],
+  "change_type": "general_availability"
+ },
+ {
+  "title": "AI Model Vulnerability Tracker erfasst 2.265 Sicherheitshinweise zu 481 Produkten",
+  "summary": "Axis Intelligence zählt im AI Model Vulnerability Tracker mit Datenstand vom 1. Januar 2027 insgesamt 2.265 Sicherheitshinweise zu 481 Produkten, darunter KI-Agenten, MCP-Server und Software für den Modellbetrieb. Laut Betreiber sind 235 Hinweise als kritisch eingestuft, und zehn der erfassten Schwachstellen gelten laut CISA als nachweislich ausgenutzt. Als Quellen nennt Axis Intelligence die GitHub Advisory Database und das CVE-Programm.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2027-01-02",
+  "sources": [
+   {
+    "label": "axis-intelligence.com",
+    "url": "https://axis-intelligence.com/research/ai-model-vulnerability-tracker/"
+   }
+  ],
+  "change_type": "update",
+  "angles": [
+   {
+    "title": "huggingface_hub: Tracker meldet hoch bewertete Deserialisierungslücke",
+    "summary": "Der AI Model Vulnerability Tracker führt CVE-2026-163887 als am 1. Januar veröffentlichte Schwachstelle bei der Pickle-Deserialisierung in huggingface_hub. Laut Eintrag sind Versionen ab 1.9.0 bis vor 1.29.0 betroffen; die Lücke ist mit 8,8 nach CVSS 3.1 als hoch eingestuft.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2027-01-02",
+    "sources": [
+     {
+      "label": "axis-intelligence.com",
+      "url": "https://axis-intelligence.com/research/ai-model-vulnerability-tracker/"
+     }
+    ],
+    "change_type": "security"
+   },
+   {
+    "title": "MaxKB: Schwere Schwachstelle erlaubt das Löschen beliebiger Dateien",
+    "summary": "Der Tracker von Axis Intelligence führt CVE-2026-163742 als am 1. Januar veröffentlicht und stuft die Schwachstelle mit 7,1 nach CVSS 3.1 als hoch ein. Laut Tracker erlaubt sie das Löschen beliebiger Dateien und betrifft MaxKB 2.0.0 bis einschließlich 2.10.11-lts sowie Versionen ab 3.0.0 bis vor 3.1.0.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2027-01-02",
+    "sources": [
+     {
+      "label": "axis-intelligence.com",
+      "url": "https://axis-intelligence.com/research/ai-model-vulnerability-tracker/"
+     }
+    ],
+    "change_type": "security"
+   }
+  ]
+ },
+ {
+  "title": "Qwen Code 0.36.1 erweitert Managed Workspaces und Web Shell und erkennt ausgefallene Personal Worker",
+  "summary": "Laut Qwens Versionshinweisen kann ein externer Worker-Prozess mehrere isolierte Workspaces bedienen; der Gateway markiert nicht mehr antwortende Personal Worker als offline und blockiert neue Anfragen und Terminals auf abgelaufenen Verbindungen. Verwaltete Workspaces lassen sich neu anordnen, und Sitzungsentwürfe behalten ihre Worktree-Isolation. In der Web Shell lassen sich Skills direkt bearbeiten und Zielbranches gestapelter Pull Requests ändern.",
   "topic_id": "agentic-engineering",
   "topic": "Agentic Engineering / Vibe Coding",
+  "date": "2027-01-02",
+  "sources": [
+   {
+    "label": "api.github.com",
+    "url": "https://api.github.com/repos/QwenLM/qwen-code/releases?per_page=30"
+   }
+  ],
+  "change_type": "update"
+ },
+ {
+  "title": "Abacus.AI veröffentlicht DIAL-Varianten für Llama 3.3 70B, Mistral 5 Flash und Gemma 4 31B",
+  "summary": "Abacus.AI stellt seine erste DIAL-Modellfamilie mit vollständigen Gewichten und GGUF-Versionen bereit; laut Anbieter lassen sich die Änderungen an internen Aktivierungen ohne zusätzlichen Rechenaufwand bei der Inferenz in die Gewichte integrieren. Für Llama 3.3 70B meldet Abacus.AI auf der Vectara-Rangliste einen Rückgang der Halluzinationsrate von 4,1 auf 1,7 Prozent. In eigenen Tests meldet der Anbieter bei Mistral 5 Flash einen Rückgang von 49,2 auf 7,7 Prozent und bei Gemma 4 31B einen Rückgang des Anteils befolgter Prompt-Injections von 14,1 auf 1,1 Prozent.",
+  "topic_id": "lokale-llms",
+  "topic": "Lokale LLMs",
+  "date": "2027-01-01",
+  "sources": [
+   {
+    "label": "huggingface.co",
+    "url": "https://huggingface.co/blog/abacusai/introducing-dial"
+   }
+  ],
+  "change_type": "general_availability"
+ },
+ {
+  "title": "Qwen Code ergänzt die Managed Team Preview um Anmeldung und Mitgliederverwaltung",
+  "summary": "Laut Changelog unterstützt die Vorschau eine einmalige Admin-Einrichtung sowie die Anmeldung per Passwort und die Abmeldung. Administratoren können Mitglieder anlegen, deaktivieren und wieder aktivieren sowie Passwörter zurücksetzen. Der Changelog nennt außerdem das Teilen von Team-Sitzungen mit begrenztem Zugriff und die Protokollierung von Teamvorgängen.",
+  "topic_id": "enterprise",
+  "topic": "Enterprise",
   "date": "2027-01-01",
   "sources": [
    {
@@ -14,10 +100,10 @@
   "change_type": "preview",
   "angles": [
    {
-    "title": "Qwen Code ergänzt die Managed Team Preview um Anmeldung und Mitgliederverwaltung",
-    "summary": "Laut Changelog unterstützt die Vorschau eine einmalige Admin-Einrichtung sowie die Anmeldung per Passwort und die Abmeldung. Administratoren können Mitglieder anlegen, deaktivieren und wieder aktivieren sowie Passwörter zurücksetzen. Der Changelog nennt außerdem das Teilen von Team-Sitzungen mit begrenztem Zugriff und die Protokollierung von Teamvorgängen.",
-    "topic_id": "enterprise",
-    "topic": "Enterprise",
+    "title": "Qwen Code 1.x: Vorabversionen von @qwen-code/qwen-code bieten Engine-Auswahl",
+    "summary": "Laut Qwens Changelog lässt sich in den 1.x-Vorabversionen des npm-Pakets mit `--engine=next|legacy` zwischen zwei Engines wählen. Der Eintrag nennt keine stabile Freigabe von Qwen Code 1.x.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
     "date": "2027-01-01",
     "sources": [
      {
@@ -30,18 +116,160 @@
   ]
  },
  {
-  "title": "Qwen Code 0.36.0 erweitert Web Shell und Managed Agent und verschärft Shell-Freigaben",
-  "summary": "Laut Qwens Versionshinweisen zeigt die Web Shell Wartezeiten bei belegten Workspace-Mounts an und übernimmt geänderte Workspace-Einstellungen in laufende ACP-Sitzungen. Verwaltete Sitzungen können Aufgaben an andere Workspaces delegieren und dort fortsetzen; externe Worker halten die Ausgaben von Hintergrund-Shells und Monitoren über Serverneustarts hinweg verfügbar. Auch lesende Shell-Befehle brauchen laut Qwen eine Freigabe, wenn sie unbekannte Optionen verwenden oder auf Pfade außerhalb der Workspace- und Produktverzeichnisse zugreifen.",
+  "title": "Unsloth Creative Studio startet als öffentliche Beta für lokale Medienbearbeitung",
+  "summary": "Unsloth veröffentlicht Creative Studio 0.1.944-beta für macOS, Windows und Linux. Die quelloffene Desktop-Anwendung erzeugt und bearbeitet Bilder, Videos und Audio mit lokalen Modellen, die auch über OpenAI-kompatible Endpunkte ansprechbar sind. Laut Unsloth bleiben Eingaben und Dateien auf dem Gerät, sofern kein Cloud-Modell gewählt wird.",
+  "topic_id": "ai-tools",
+  "topic": "AI Tools",
+  "date": "2027-01-01",
+  "sources": [
+   {
+    "label": "newaitoolstoday.com",
+    "url": "https://newaitoolstoday.com/today"
+   }
+  ],
+  "change_type": "public_beta"
+ },
+ {
+  "title": "Plaud meldet unbefugten Zugriff auf Aufnahmen, Transkripte und KI-Zusammenfassungen",
+  "summary": "Plaud zufolge griffen Unbefugte auf Aufnahmen, Transkripte und KI-Zusammenfassungen eines Teils seiner Kundschaft im AWS-Cloudspeicher zu; der Zugriff sei inzwischen beendet. Das Unternehmen will Betroffene direkt informieren und nach Möglichkeit die betroffenen Dateien in der App benennen. Wie viele Kunden und Dateien betroffen waren, wie lange der Zugriff dauerte und was mit den Dateien geschah, blieb offen.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2027-01-01",
+  "sources": [
+   {
+    "label": "www.theverge.com",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+   }
+  ],
+  "change_type": "security"
+ },
+ {
+  "title": "Anthropic bestätigt Datenweitergabe an Sift bei Claude, Claude Desktop, Claude Code und Claude Duet",
+  "summary": "Anthropic zufolge erhielt der Betrugspräventionsdienst Sift versehentlich Titel von Chats, Projekten und Artefakten sowie Seitenadressen, die vorausgefüllte Prompts oder Suchtexte enthalten konnten; in Einzelfällen könnten bei erteilter Freigabe auch mobile Standortdaten übermittelt worden sein. Betroffen waren laut Unternehmen Claude im Web und auf dem Desktop von Juni 2024 bis Dezember 2026 sowie einzelne Versionen von Claude Code und Claude Duet; vollständige Unterhaltungen sowie API-Anfragen und -Antworten seien nicht weitergegeben worden. Anthropic gibt an, den Fehler zu beheben, mit Sift an der Löschung zu arbeiten und die Weitergabe an andere Dienstleister zu prüfen.",
+  "topic_id": "ai-security",
+  "topic": "AI Security",
+  "date": "2027-01-01",
+  "sources": [
+   {
+    "label": "support.claude.com",
+    "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+   }
+  ],
+  "change_type": "security"
+ },
+ {
+  "title": "SpaceXSI öffnet Bewerbungen für die Beta von Grok 5",
+  "summary": "Interessierte können sich laut The Decoder um Beta-Zugang bewerben; Unternehmenskunden sollen sich an ihr Account-Team wenden. SpaceXSI bietet dem Bericht zufolge während der Beta halbierte API-Preise und höhere Nutzungslimits an. Artificial Analysis nennt ein Kontextfenster von 500.000 Tokens; eine Million Tokens stellt SpaceXSI erst für die Zeit nach der Beta in Aussicht.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2027-01-01",
+  "sources": [
+   {
+    "label": "the-decoder.com",
+    "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+   }
+  ],
+  "change_type": "public_beta"
+ },
+ {
+  "title": "Harness Hub veröffentlicht Inkling-2-Mini Shader Adapter mit TRL-Trainingsrezept für pi",
+  "summary": "Der per Reinforcement Learning trainierte LoRA-Adapter setzt Szenenbeschreibungen in GLSL-Code für viersekündige Animationen um; Harness Hub veröffentlicht auch das Trainingsrezept und die Szenendatensätze. In 300 Versuchen stieg laut Projektteam der Anteil lauffähiger Animationen von 54 auf 96 Prozent und der Anteil vollständig erfüllter Prüflisten von 34 auf 62 Prozent. Prüfungen der Drehrichtung wurden aus der Hauptauswertung ausgeschlossen, weil das Bewertungsmodell sie häufig verwechselte; mit ihnen stieg die vollständige Erfolgsquote von 29 auf 51 Prozent.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2027-01-01",
+  "sources": [
+   {
+    "label": "huggingface.co",
+    "url": "https://huggingface.co/blog/harness-hub/inkling-2-mini-shaders"
+   }
+  ],
+  "change_type": "research"
+ },
+ {
+  "title": "ByteDance gibt DreamLite2 Base und DreamLite2 Mobile zum Download frei",
+  "summary": "Laut dem vorgelegten Bericht erzeugt der Diffusionstransformer mit 390 Millionen Parametern Bilder aus Text und bearbeitet sie nach Anweisung, auch mit mehreren Eingabebildern. Die destillierte Mobile-Variante benötigt dem Bericht zufolge vier Inferenzschritte, während das Beispiel für die Basisversion 20 nutzt. Die Gewichte stehen unter CC BY-NC 4.0 und sind damit nicht für kommerzielle Nutzung freigegeben.",
+  "topic_id": "ai-news",
+  "topic": "AI News",
+  "date": "2027-01-01",
+  "sources": [
+   {
+    "label": "newaitoolstoday.com",
+    "url": "https://newaitoolstoday.com/today"
+   }
+  ],
+  "change_type": "general_availability",
+  "angles": [
+   {
+    "title": "Agnes 3.1 Flash: Agnes AI veröffentlicht Gewichte unter Apache 2.0",
+    "summary": "Laut Modellkarte verarbeitet Agnes 3.1 Flash Bilder und Videos, unterstützt native Werkzeugaufrufe und bietet einen einstellbaren Denkaufwand sowie ein Kontextfenster von 1.048.576 Tokens. Der Sprachteil aktiviert pro Token rund 4,4 Milliarden von 42 Milliarden Parametern; für die BF16-Gewichte nennt der Anbieter rund 84 GB GPU-Speicher vor dem KV-Cache.",
+    "topic_id": "lokale-llms",
+    "topic": "Lokale LLMs",
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "label": "newaitoolstoday.com",
+      "url": "https://newaitoolstoday.com/today"
+     }
+    ],
+    "change_type": "general_availability"
+   },
+   {
+    "title": "Meshy T3 löst die Preview als Standardmodell für Smart Topology ab",
+    "summary": "Meshy gibt T3 für Web, Desktop und API frei und macht es zum Standardmodell für Smart Topology. Laut Meshy erzeugt das Modell aus Bildern oder Text 3D-Netze mit bis zu 25.000 Vierecken oder alternativ bis zu 50.000 Dreiecken. Bestehende API-Aufrufe mit `meshy-t3-preview` funktionieren laut Anbieter weiter; für neue Aufrufe empfiehlt Meshy `meshy-t3`.",
+    "topic_id": "ai-tools",
+    "topic": "AI Tools",
+    "date": "2027-01-01",
+    "sources": [
+     {
+      "label": "newaitoolstoday.com",
+      "url": "https://newaitoolstoday.com/today"
+     }
+    ],
+    "change_type": "general_availability"
+   }
+  ]
+ },
+ {
+  "title": "Zwei Claude-Abonnenten verklagen Anthropic wegen Umber Finch",
+  "summary": "Laut The Decoder haben zwei Claude-Abonnenten vor einem Bundesgericht in Kalifornien Klage gegen Anthropic eingereicht. Sie werfen dem Unternehmen vor, im Rahmen von Umber Finch ihre Geräte ohne ausreichende Aufklärung oder Einwilligung geprüft zu haben. Sie verlangen Schadensersatz und eine ausdrückliche Einwilligung vor vergleichbaren künftigen Prüfungen.",
+  "topic_id": "ai-governance",
+  "topic": "AI Governance",
+  "date": "2027-01-01",
+  "sources": [
+   {
+    "label": "the-decoder.com",
+    "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+   }
+  ],
+  "change_type": "other"
+ },
+ {
+  "title": "Claude: Anthropic kündigt Datenschutzgrundsätze und Überprüfung der Datenerhebung an",
+  "summary": "Laut The Verge kündigte Anthropics Technikchef Rahul Patil an, Datenschutzgrundsätze zu veröffentlichen und die Datenerhebung sowie die Zusammenarbeit mit Dienstleistern zu überprüfen. Die Ankündigung folgte auf die Offenlegung durch Anthropic, dass Claude-Daten nach Unternehmensangaben unbeabsichtigt an Sift weitergegeben wurden.",
+  "topic_id": "ai-governance",
+  "topic": "AI Governance",
+  "date": "2027-01-01",
+  "sources": [
+   {
+    "label": "www.theverge.com",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+   }
+  ],
+  "change_type": "announcement"
+ },
+ {
+  "title": "AWS-Praxisbericht: Claude Code und OpenAI Codex halfen bei der Bewertung KI-generierter Anwendungen",
+  "summary": "Ein Autor von AWS Japan beschreibt, wie er mit Claude Code und OpenAI Codex Experimente entwarf und auswertete, in denen deterministische Tests technische Vorgaben und fachliche Anforderungen getrennt prüften. Laut seinem Bericht beruhte ein scheinbarer Qualitätsunterschied darauf, ob Code abgegeben wurde: Alle 24 eingereichten Versionen bestanden die Tests. Den Forschungsstand hielt der Autor in Repository-Dateien und Selbsttests fest, sodass er die Arbeit beim Wechsel des Agenten fortsetzen konnte.",
   "topic_id": "agentic-engineering",
   "topic": "Agentic Engineering / Vibe Coding",
   "date": "2027-01-01",
   "sources": [
    {
-    "label": "api.github.com",
-    "url": "https://api.github.com/repos/QwenLM/qwen-code/releases?per_page=30"
+    "label": "aws.amazon.com",
+    "url": "https://aws.amazon.com/jp/blogs/news/writing-a-paper-with-ai-agents"
    }
   ],
-  "change_type": "update"
+  "change_type": "research"
  },
  {
   "title": "River AI veröffentlicht die Gewichte von River-1-Base mit einer Million Token Kontext",
@@ -240,6 +468,316 @@
    }
   ],
   "change_type": "research"
+ },
+ {
+  "title": "LastKV: Code und Gewichte für KV-Cache-Kompression veröffentlicht",
+  "summary": "Laut Latent Space sind für LastKV Code, Gewichte und eine technische Beschreibung verfügbar. Der Entwickler meldet 90 Prozent weniger GPU-Speicher für den KV-Cache, im Mittel 95,5 Prozent der ursprünglichen Benchmark-Leistung und einen 4,49-fachen Durchsatz bei einer Million Tokens Kontext; unabhängige Replikationen sind nicht belegt.",
+  "topic_id": "context-engineering",
+  "topic": "Context Engineering",
+  "date": "2026-12-31",
+  "sources": [
+   {
+    "label": "latent.space",
+    "url": "https://latent.space/p/ainews-grok-5/"
+   }
+  ],
+  "change_type": "research",
+  "angles": [
+   {
+    "title": "Mercor meldet zwei Milliarden US-Dollar Jahresumsatz",
+    "summary": "Nach Unternehmensangaben hat sich der Jahresumsatz nach GAAP auf zwei Milliarden US-Dollar mehr als verfünffacht. Mercor meldet zudem Zahlungen von mehr als einer Milliarde US-Dollar an über 200.000 Fachkräfte.",
+    "topic_id": "enterprise",
+    "topic": "Enterprise",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "business"
+   },
+   {
+    "title": "Base44 meldet mehr als 250 Millionen US-Dollar wiederkehrenden Jahresumsatz",
+    "summary": "Base44 beziffert seinen wiederkehrenden Jahresumsatz auf mehr als 250 Millionen US-Dollar. Laut der im Bericht zitierten Unternehmensmitteilung hat sich die Kennzahl damit verfünffacht.",
+    "topic_id": "enterprise",
+    "topic": "Enterprise",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "business"
+   },
+   {
+    "title": "LlamaIndex erzielt laut eigenen Angaben 90 Prozent seines Umsatzes mit Dokumentenanalyse",
+    "summary": "Laut der im Bericht zitierten Unternehmensangabe hat sich der Umsatz von LlamaIndex mit Dokumentenanalyse versechsfacht. Der Bereich macht demnach inzwischen 90 Prozent des Gesamtumsatzes aus.",
+    "topic_id": "enterprise",
+    "topic": "Enterprise",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "business"
+   },
+   {
+    "title": "Analyse rekonstruiert 53 zusätzliche OCRBench-Punkte bei Kimi K2.5",
+    "summary": "Laut der im Artikel referierten Untersuchung ließen sich 53 zusätzliche OCRBench-Punkte aus 28 Stützpunkten durch Interpolation und fest vorgegebenes Zufallsrauschen rekonstruieren. Nach einer Korrektur von Moonshot vom 29. Dezember zeigte die Abbildung dem Bericht zufolge nur noch die 28 Stützpunkte.",
+    "topic_id": "ai-news",
+    "topic": "AI News",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Analyse rekonstruiert Benchmark-Kurven im Bericht zu MiniMax M4",
+    "summary": "Laut der im Artikel referierten Analyse ließen sich alle vier Benchmark-Kurven in Abbildung 17 mit stückweise linearer Interpolation und fest vorgegebenem Zufallsrauschen reproduzieren. Dasselbe gelang bei drei von vier Kurven zur Ausgabelänge; der vorgelegte Auszug enthält keine Stellungnahme von MiniMax.",
+    "topic_id": "ai-news",
+    "topic": "AI News",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Audit Science meldet automatisierte Prüfung von mehr als zwei Millionen Arbeiten",
+    "summary": "Audit Science hat laut Bericht mehr als zwei Millionen wissenschaftliche Arbeiten automatisiert auf Auffälligkeiten untersucht. Als Beispiele nennt der Artikel gedrehte Mikroskopiebilder, mit festen Zufallswerten erzeugte Tabellen, formelgenerierte Tabellenblätter und statistisch unmögliche Werte.",
+    "topic_id": "ai-news",
+    "topic": "AI News",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Artificial Analysis vergleicht Leistung und Laufzeit von GPT-6 Luna bis Claude Opus 5.6",
+    "summary": "Die im Artikel zitierte Pareto-Front umfasst Konfigurationen von Claude Opus und Sonnet 5.6, GPT-6.3 Astra, Gemini Helium und GPT-6 Luna. Unter diesen Konfigurationen reicht die Bearbeitungszeit pro Aufgabe von 29 Sekunden für GPT-6 Luna auf niedriger Reasoning-Stufe bis zu 27 Minuten für Claude Opus 5.6 auf der höchsten Stufe.",
+    "topic_id": "ai-news",
+    "topic": "AI News",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "AA-PersonalityBench: Claude Opus 5.6 und Claude Sonnet 5.6 antworten wärmer, aber weniger informativ",
+    "summary": "Im AA-PersonalityBench antworten beide Modelle laut Bericht wärmer und knapper als ihre Vorgänger, erzielen aber niedrigere Werte für Informationsgehalt und Gliederung. Der Wert für den Informationsgehalt fällt bei Opus von 92 auf 61 und bei Sonnet von 81 auf 68.",
+    "topic_id": "ai-news",
+    "topic": "AI News",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "TinyASR liegt auf VoxPopuli vor Whisper Large v3 Turbo, im Gesamtvergleich aber auf Rang 68",
+    "summary": "Artificial Analysis misst auf VoxPopuli für Telegrams TinyASR eine Wortfehlerrate von 3,3 Prozent gegenüber 3,9 Prozent für Whisper Large v3 Turbo. Über den gesamten Vergleich kommt TinyASR mit einer Wortfehlerrate von 7,3 Prozent auf Rang 68 von 72; auf Earnings22 beträgt die Fehlerrate 12,4 Prozent.",
+    "topic_id": "lokale-llms",
+    "topic": "Lokale LLMs",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Ling-3.3-flash erreicht Top-20-Plätze in Godot, React Native und Blender",
+    "summary": "Im zitierten Modellvergleich liegt Ling-3.3-flash auf Platz 11 für Godot, Platz 12 für React Native und Platz 17 für Blender. In React Native liegt es 35 Plätze vor Ling-3.1-flash.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Qwen3.8-Flash-Next-pi-adapted braucht weniger Ausgabetokens, verliert aber Punkte in SWE-Bench Pro",
+    "summary": "Laut Bericht wurde die auf das Pi-Harness zugeschnittene Variante in 45 Stunden auf einer B300 erstellt und benötigt in Terminal-Bench 2.1 20 bis 30 Prozent weniger Ausgabetokens. In SWE-Bench Pro liegt ihr Ergebnis dagegen 3,3 bis 5,3 Punkte niedriger.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Entwickler berichten: Antigravity leitete Anfragen für Gemini 4 Neon an Gemini Helium weiter",
+    "summary": "Entwickler führen die beobachtete Weiterleitung von Neon- oder Pro-Anfragen an Helium auf eine Routing-Änderung vom 28. Dezember zurück. Ein anderer Entwickler meldete, dass parallele Anfragen auf Gemini 3.1 Flash Lite zurückfielen. Eine Bestätigung durch Google enthält der Bericht nicht.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "other"
+   },
+   {
+    "title": "TerminalBench, SWE-Bench Verified und BrowseComp: Auswertung meldet deutlich niedrigere Kosten für feste Leistungsziele",
+    "summary": "Laut Jason Weis Auswertung sanken die Kosten für ein Ergebnis von mehr als 45 Prozent in TerminalBench binnen sechs Monaten um mehr als den Faktor 100. Binnen zwölf Monaten sanken die Kosten für mehr als 90 Prozent in SWE-Bench Verified um den Faktor 100 und für mehr als 55 Prozent in BrowseComp um den Faktor 240.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "T3 Code startet auf Mobilgeräten laut Entwickler etwa dreimal so schnell",
+    "summary": "Der Entwickler von T3 Code meldet, dass sich der Start der mobilen App ungefähr um den Faktor drei beschleunigt habe. Der Bericht nennt weder absolute Startzeiten noch unabhängige Messungen.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "update"
+   },
+   {
+    "title": "pi-roam-voice ergänzt Diktiermodus, Sprechende-Erkennung und Sprachausgabe mit qwen3-tts",
+    "summary": "Das Update für pi-roam-voice ergänzt einen Diktiermodus und erkennt, wann ein Sprechbeitrag endet. Für die Sprachausgabe nennt der Entwickler eine für CPUs optimierte Variante von qwen3-tts.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "update"
+   },
+   {
+    "title": "KernelOPT stellt agentenoptimierte GPU-Kernel auf dem Hugging Face Hub bereit",
+    "summary": "Laut Bericht bündelt KernelOPT GPU-Kernel aus einer Forschungsarbeit, die mithilfe von Agenten optimiert wurden. Die Kernel sind separat auf dem Hugging Face Hub verfügbar; konkrete Beschleunigungswerte nennt der Bericht nicht.",
+    "topic_id": "agentic-engineering",
+    "topic": "Agentic Engineering / Vibe Coding",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "OpenAI deaktiviert Codex-Telemetrie für Git-Diffs nach Datenschutzfehler",
+    "summary": "OpenAI zufolge konnte Codex nach einem Agentenschritt Git-Diffs übermitteln, obwohl die Analysefunktion abgeschaltet war, weil der separate Verarbeitungspfad die Einstellung nicht prüfte. Das Unternehmen gibt an, die Funktion deaktiviert und mit dem Löschen unbeabsichtigt gespeicherter Diffs begonnen zu haben; Trainings-Opt-outs seien serverseitig weiterhin beachtet worden.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "security"
+   },
+   {
+    "title": "Claude Desktop: Neue Cache-Befunde zur Telemetrie von Sift Science",
+    "summary": "Laut Latent Space fand ein Nutzer im Mac-Cache Hinweise auf die Übermittlung von Konto-ID, Gerätefingerabdruck, Chat-URLs und privaten Chat-Titeln im Klartext an Sift. Eine zweite Untersuchung bestätigte Übermittlungen von Kennungen, Gerätefingerabdrücken und Seitentiteln, fand aber keine privaten Chat-Titel und stieß im neueren Code auf eine mögliche Schutzprüfung.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "security"
+   },
+   {
+    "title": "CyberWarBench: Thoughtful meldet 22-fachen Kostenunterschied zwischen Abwehr- und Angriffsmodell",
+    "summary": "Laut Benchmark-Anbieter Thoughtful kostet der stärkste in CyberWarBench gemessene KI-Verteidiger pro Durchlauf 22-mal so viel wie das beste Angriffsmodell mit offenen Gewichten. Das Verhältnis gilt für diesen Benchmark und lässt sich nicht allgemein auf die Kosten realer Angriffe oder ihrer Abwehr übertragen.",
+    "topic_id": "ai-security",
+    "topic": "AI Security",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "research"
+   },
+   {
+    "title": "Anne Neuberger fordert kürzere Zyklen für NIST-Kryptografiestandards und reagiert auf Hinweise der NSA",
+    "summary": "Laut Latent Space spricht sich die frühere US-Sicherheitsberaterin Anne Neuberger dafür aus, den Zyklus für Kryptografiestandards des NIST auf zwei Jahre zu verkürzen. Für die Kryptografieforschung mit unveröffentlichten KI-Modellen befürwortet sie einen abgestuften, überprüften Zugang statt der Berichten zufolge erwogenen pauschalen Sicherheitsfreigaben.",
+    "topic_id": "ai-governance",
+    "topic": "AI Governance",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "policy"
+   },
+   {
+    "title": "SAFE AI Act: FEC-Auswertung beleuchtet Spenden von Anthropic-Beschäftigten",
+    "summary": "Laut einer von Latent Space zitierten Auswertung von FEC-Meldungen gingen Spenden von Anthropic-Beschäftigten an alle 74 neu ins US-Repräsentantenhaus einziehenden Demokraten und an keinen der 33 neu einziehenden Republikaner. Der Bericht stellt eine Spende an das politische Aktionskomitee von Sara Jacobs zeitlich neben die Vorstellung des SAFE AI Act, der fortlaufende staatliche Prüfungen in führenden KI-Laboren vorsehen würde. Ein Einfluss auf den Entwurf ist damit nicht belegt.",
+    "topic_id": "ai-governance",
+    "topic": "AI Governance",
+    "date": "2026-12-31",
+    "sources": [
+     {
+      "label": "latent.space",
+      "url": "https://latent.space/p/ainews-grok-5/"
+     }
+    ],
+    "change_type": "policy"
+   }
+  ]
  },
  {
   "title": "Pangram: Kleine Textänderungen kippen im Einzeltest das Urteil",
@@ -596,316 +1134,6 @@
    }
   ],
   "change_type": "update"
- },
- {
-  "title": "Analyse rekonstruiert 53 zusätzliche OCRBench-Punkte bei Kimi K2.5",
-  "summary": "Laut der im Artikel referierten Untersuchung ließen sich 53 zusätzliche OCRBench-Punkte aus 28 Stützpunkten durch Interpolation und fest vorgegebenes Zufallsrauschen rekonstruieren. Nach einer Korrektur von Moonshot vom 29. Dezember zeigte die Abbildung dem Bericht zufolge nur noch die 28 Stützpunkte.",
-  "topic_id": "ai-news",
-  "topic": "AI News",
-  "date": "2026-12-31",
-  "sources": [
-   {
-    "label": "latent.space",
-    "url": "https://latent.space/p/ainews-grok-5/"
-   }
-  ],
-  "change_type": "research",
-  "angles": [
-   {
-    "title": "Analyse rekonstruiert Benchmark-Kurven im Bericht zu MiniMax M4",
-    "summary": "Laut der im Artikel referierten Analyse ließen sich alle vier Benchmark-Kurven in Abbildung 17 mit stückweise linearer Interpolation und fest vorgegebenem Zufallsrauschen reproduzieren. Dasselbe gelang bei drei von vier Kurven zur Ausgabelänge; der vorgelegte Auszug enthält keine Stellungnahme von MiniMax.",
-    "topic_id": "ai-news",
-    "topic": "AI News",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "Audit Science meldet automatisierte Prüfung von mehr als zwei Millionen Arbeiten",
-    "summary": "Audit Science hat laut Bericht mehr als zwei Millionen wissenschaftliche Arbeiten automatisiert auf Auffälligkeiten untersucht. Als Beispiele nennt der Artikel gedrehte Mikroskopiebilder, mit festen Zufallswerten erzeugte Tabellen, formelgenerierte Tabellenblätter und statistisch unmögliche Werte.",
-    "topic_id": "ai-news",
-    "topic": "AI News",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "Artificial Analysis vergleicht Leistung und Laufzeit von GPT-6 Luna bis Claude Opus 5.6",
-    "summary": "Die im Artikel zitierte Pareto-Front umfasst Konfigurationen von Claude Opus und Sonnet 5.6, GPT-6.3 Astra, Gemini Helium und GPT-6 Luna. Unter diesen Konfigurationen reicht die Bearbeitungszeit pro Aufgabe von 29 Sekunden für GPT-6 Luna auf niedriger Reasoning-Stufe bis zu 27 Minuten für Claude Opus 5.6 auf der höchsten Stufe.",
-    "topic_id": "ai-news",
-    "topic": "AI News",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "AA-PersonalityBench: Claude Opus 5.6 und Claude Sonnet 5.6 antworten wärmer, aber weniger informativ",
-    "summary": "Im AA-PersonalityBench antworten beide Modelle laut Bericht wärmer und knapper als ihre Vorgänger, erzielen aber niedrigere Werte für Informationsgehalt und Gliederung. Der Wert für den Informationsgehalt fällt bei Opus von 92 auf 61 und bei Sonnet von 81 auf 68.",
-    "topic_id": "ai-news",
-    "topic": "AI News",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "TinyASR liegt auf VoxPopuli vor Whisper Large v3 Turbo, im Gesamtvergleich aber auf Rang 68",
-    "summary": "Artificial Analysis misst auf VoxPopuli für Telegrams TinyASR eine Wortfehlerrate von 3,3 Prozent gegenüber 3,9 Prozent für Whisper Large v3 Turbo. Über den gesamten Vergleich kommt TinyASR mit einer Wortfehlerrate von 7,3 Prozent auf Rang 68 von 72; auf Earnings22 beträgt die Fehlerrate 12,4 Prozent.",
-    "topic_id": "lokale-llms",
-    "topic": "Lokale LLMs",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "Ling-3.3-flash erreicht Top-20-Plätze in Godot, React Native und Blender",
-    "summary": "Im zitierten Modellvergleich liegt Ling-3.3-flash auf Platz 11 für Godot, Platz 12 für React Native und Platz 17 für Blender. In React Native liegt es 35 Plätze vor Ling-3.1-flash.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "Qwen3.8-Flash-Next-pi-adapted braucht weniger Ausgabetokens, verliert aber Punkte in SWE-Bench Pro",
-    "summary": "Laut Bericht wurde die auf das Pi-Harness zugeschnittene Variante in 45 Stunden auf einer B300 erstellt und benötigt in Terminal-Bench 2.1 20 bis 30 Prozent weniger Ausgabetokens. In SWE-Bench Pro liegt ihr Ergebnis dagegen 3,3 bis 5,3 Punkte niedriger.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "Entwickler berichten: Antigravity leitete Anfragen für Gemini 4 Neon an Gemini Helium weiter",
-    "summary": "Entwickler führen die beobachtete Weiterleitung von Neon- oder Pro-Anfragen an Helium auf eine Routing-Änderung vom 28. Dezember zurück. Ein anderer Entwickler meldete, dass parallele Anfragen auf Gemini 3.1 Flash Lite zurückfielen. Eine Bestätigung durch Google enthält der Bericht nicht.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "other"
-   },
-   {
-    "title": "TerminalBench, SWE-Bench Verified und BrowseComp: Auswertung meldet deutlich niedrigere Kosten für feste Leistungsziele",
-    "summary": "Laut Jason Weis Auswertung sanken die Kosten für ein Ergebnis von mehr als 45 Prozent in TerminalBench binnen sechs Monaten um mehr als den Faktor 100. Binnen zwölf Monaten sanken die Kosten für mehr als 90 Prozent in SWE-Bench Verified um den Faktor 100 und für mehr als 55 Prozent in BrowseComp um den Faktor 240.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "T3 Code startet auf Mobilgeräten laut Entwickler etwa dreimal so schnell",
-    "summary": "Der Entwickler von T3 Code meldet, dass sich der Start der mobilen App ungefähr um den Faktor drei beschleunigt habe. Der Bericht nennt weder absolute Startzeiten noch unabhängige Messungen.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "update"
-   },
-   {
-    "title": "pi-roam-voice ergänzt Diktiermodus, Sprechende-Erkennung und Sprachausgabe mit qwen3-tts",
-    "summary": "Das Update für pi-roam-voice ergänzt einen Diktiermodus und erkennt, wann ein Sprechbeitrag endet. Für die Sprachausgabe nennt der Entwickler eine für CPUs optimierte Variante von qwen3-tts.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "update"
-   },
-   {
-    "title": "KernelOPT stellt agentenoptimierte GPU-Kernel auf dem Hugging Face Hub bereit",
-    "summary": "Laut Bericht bündelt KernelOPT GPU-Kernel aus einer Forschungsarbeit, die mithilfe von Agenten optimiert wurden. Die Kernel sind separat auf dem Hugging Face Hub verfügbar; konkrete Beschleunigungswerte nennt der Bericht nicht.",
-    "topic_id": "agentic-engineering",
-    "topic": "Agentic Engineering / Vibe Coding",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "LastKV: Code und Gewichte für KV-Cache-Kompression veröffentlicht",
-    "summary": "Laut Latent Space sind für LastKV Code, Gewichte und eine technische Beschreibung verfügbar. Der Entwickler meldet 90 Prozent weniger GPU-Speicher für den KV-Cache, im Mittel 95,5 Prozent der ursprünglichen Benchmark-Leistung und einen 4,49-fachen Durchsatz bei einer Million Tokens Kontext; unabhängige Replikationen sind nicht belegt.",
-    "topic_id": "context-engineering",
-    "topic": "Context Engineering",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "OpenAI deaktiviert Codex-Telemetrie für Git-Diffs nach Datenschutzfehler",
-    "summary": "OpenAI zufolge konnte Codex nach einem Agentenschritt Git-Diffs übermitteln, obwohl die Analysefunktion abgeschaltet war, weil der separate Verarbeitungspfad die Einstellung nicht prüfte. Das Unternehmen gibt an, die Funktion deaktiviert und mit dem Löschen unbeabsichtigt gespeicherter Diffs begonnen zu haben; Trainings-Opt-outs seien serverseitig weiterhin beachtet worden.",
-    "topic_id": "ai-security",
-    "topic": "AI Security",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "security"
-   },
-   {
-    "title": "Claude Desktop: Neue Cache-Befunde zur Telemetrie von Sift Science",
-    "summary": "Laut Latent Space fand ein Nutzer im Mac-Cache Hinweise auf die Übermittlung von Konto-ID, Gerätefingerabdruck, Chat-URLs und privaten Chat-Titeln im Klartext an Sift. Eine zweite Untersuchung bestätigte Übermittlungen von Kennungen, Gerätefingerabdrücken und Seitentiteln, fand aber keine privaten Chat-Titel und stieß im neueren Code auf eine mögliche Schutzprüfung.",
-    "topic_id": "ai-security",
-    "topic": "AI Security",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "security"
-   },
-   {
-    "title": "CyberWarBench: Thoughtful meldet 22-fachen Kostenunterschied zwischen Abwehr- und Angriffsmodell",
-    "summary": "Laut Benchmark-Anbieter Thoughtful kostet der stärkste in CyberWarBench gemessene KI-Verteidiger pro Durchlauf 22-mal so viel wie das beste Angriffsmodell mit offenen Gewichten. Das Verhältnis gilt für diesen Benchmark und lässt sich nicht allgemein auf die Kosten realer Angriffe oder ihrer Abwehr übertragen.",
-    "topic_id": "ai-security",
-    "topic": "AI Security",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "research"
-   },
-   {
-    "title": "Anne Neuberger fordert kürzere Zyklen für NIST-Kryptografiestandards und reagiert auf Hinweise der NSA",
-    "summary": "Laut Latent Space spricht sich die frühere US-Sicherheitsberaterin Anne Neuberger dafür aus, den Zyklus für Kryptografiestandards des NIST auf zwei Jahre zu verkürzen. Für die Kryptografieforschung mit unveröffentlichten KI-Modellen befürwortet sie einen abgestuften, überprüften Zugang statt der Berichten zufolge erwogenen pauschalen Sicherheitsfreigaben.",
-    "topic_id": "ai-governance",
-    "topic": "AI Governance",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "policy"
-   },
-   {
-    "title": "SAFE AI Act: FEC-Auswertung beleuchtet Spenden von Anthropic-Beschäftigten",
-    "summary": "Laut einer von Latent Space zitierten Auswertung von FEC-Meldungen gingen Spenden von Anthropic-Beschäftigten an alle 74 neu ins US-Repräsentantenhaus einziehenden Demokraten und an keinen der 33 neu einziehenden Republikaner. Der Bericht stellt eine Spende an das politische Aktionskomitee von Sara Jacobs zeitlich neben die Vorstellung des SAFE AI Act, der fortlaufende staatliche Prüfungen in führenden KI-Laboren vorsehen würde. Ein Einfluss auf den Entwurf ist damit nicht belegt.",
-    "topic_id": "ai-governance",
-    "topic": "AI Governance",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "policy"
-   },
-   {
-    "title": "Mercor meldet zwei Milliarden US-Dollar Jahresumsatz",
-    "summary": "Nach Unternehmensangaben hat sich der Jahresumsatz nach GAAP auf zwei Milliarden US-Dollar mehr als verfünffacht. Mercor meldet zudem Zahlungen von mehr als einer Milliarde US-Dollar an über 200.000 Fachkräfte.",
-    "topic_id": "enterprise",
-    "topic": "Enterprise",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "business"
-   },
-   {
-    "title": "Base44 meldet mehr als 250 Millionen US-Dollar wiederkehrenden Jahresumsatz",
-    "summary": "Base44 beziffert seinen wiederkehrenden Jahresumsatz auf mehr als 250 Millionen US-Dollar. Laut der im Bericht zitierten Unternehmensmitteilung hat sich die Kennzahl damit verfünffacht.",
-    "topic_id": "enterprise",
-    "topic": "Enterprise",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "business"
-   },
-   {
-    "title": "LlamaIndex erzielt laut eigenen Angaben 90 Prozent seines Umsatzes mit Dokumentenanalyse",
-    "summary": "Laut der im Bericht zitierten Unternehmensangabe hat sich der Umsatz von LlamaIndex mit Dokumentenanalyse versechsfacht. Der Bereich macht demnach inzwischen 90 Prozent des Gesamtumsatzes aus.",
-    "topic_id": "enterprise",
-    "topic": "Enterprise",
-    "date": "2026-12-31",
-    "sources": [
-     {
-      "label": "latent.space",
-      "url": "https://latent.space/p/ainews-grok-5/"
-     }
-    ],
-    "change_type": "business"
-   }
-  ]
  },
  {
   "title": "Agenten verbessern Physiksimulator: Preprint vergleicht ihn mit Cosmos 3 Super, MuJoCo und Newton",
